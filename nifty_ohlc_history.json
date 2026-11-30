@@ -2676,9 +2676,8 @@
       "close": 25607.2,
       "volume": null,
       "volume_status": "NOT_PROVIDED",
+      "source": "Tickjournal NIFTY 50 daily YTD",
       "volume_usable_for_analysis": false,
-      "source": "NSE official daily index CSV",
-      "source_url": "https://nsearchives.nseindia.com/content/indices/ind_close_all_27112026.csv",
       "close_consistency": "MATCH"
     }
   ],
@@ -2686,8 +2685,8 @@
     {
       "source": "Tickjournal",
       "status": "ok",
-      "rows": 223,
-      "last_date": "2026-11-26"
+      "rows": 224,
+      "last_date": "2026-11-27"
     }
   ]
 }
