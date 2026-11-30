@@ -1,69 +1,54 @@
 {
-  "generated_at_utc": "2026-11-30T05:04:54+00:00",
-  "generated_at_jst": "2026-11-30T14:04:54+09:00",
+  "generated_at_utc": "2026-11-30T16:16:59+00:00",
+  "generated_at_jst": "2026-12-01T01:16:59+09:00",
   "status": "ok",
   "source": "Zero-cost provider priority: NIFTY current=Google Finance; NIFTY daily history=persistent local cache seeded from public GitHub mirrors + Tickjournal recent bridge, then self-maintained from Google previous/post-close values; official NSE sources are validation/gap-fill; USD/INR=Twelve Data free FX -> Google Finance; Brent=Google Finance; Yahoo Finance last-resort",
   "nifty": {
     "symbol": "^NSEI",
     "provider_symbol": "NIFTY_50:INDEXNSE",
     "provider": "Google Finance + NSE Indices",
-    "price": 25843.9,
-    "as_of_jst": "2026-11-30T13:54+09:00",
+    "price": 26150.55,
+    "as_of_jst": "2026-11-30T19:01+09:00",
     "previous_close": 25607.2,
-    "change_pct": 0.924,
-    "technical_close": 25607.2,
-    "technical_date": "2026-11-27",
-    "ma5": 25692.24,
-    "ma25": 24527.3,
-    "ma75": 23803.21,
-    "rsi14": 65.47,
-    "rsi14_prev": 71.82,
-    "macd": 622.231,
-    "macd_signal": 601.724,
-    "macd_hist": 20.507,
-    "macd_hist_prev": 50.478,
-    "ret5_pct": 0.36,
-    "ret20_pct": 11.64,
-    "vol20_annualized_pct": 16.61,
-    "price_vs_ma5_pct": 0.59,
-    "price_vs_ma25_pct": 5.37,
-    "price_vs_ma75_pct": 8.57,
+    "change_pct": 2.122,
+    "technical_close": 26150.55,
+    "technical_date": "2026-11-30",
+    "ma5": 25762.23,
+    "ma25": 24669.32,
+    "ma75": 23825.59,
+    "rsi14": 70.9,
+    "rsi14_prev": 65.47,
+    "macd": 639.02,
+    "macd_signal": 609.183,
+    "macd_hist": 29.837,
+    "macd_hist_prev": 20.507,
+    "ret5_pct": 1.36,
+    "ret20_pct": 13.44,
+    "vol20_annualized_pct": 17.47,
+    "price_vs_ma5_pct": 1.51,
+    "price_vs_ma25_pct": 6.0,
+    "price_vs_ma75_pct": 9.76,
     "technical_basis": "前営業日までの確定日足",
     "provisional": {
-      "available": true,
-      "basis": "14:00時点価格を当日終値と仮定した暫定計算",
-      "date": "2026-11-30",
-      "price": 25843.9,
-      "ma5": 25700.9,
-      "ma25": 24657.06,
-      "ma75": 23821.5,
-      "rsi14": 68.07,
-      "rsi14_prev": 65.47,
-      "macd": 614.558,
-      "macd_signal": 604.29,
-      "macd_hist": 10.267,
-      "macd_hist_prev": 20.507,
-      "ret5_pct": 0.17,
-      "vol20_annualized_pct": 16.66,
-      "price_vs_ma5_pct": 0.56,
-      "price_vs_ma25_pct": 4.81,
-      "price_vs_ma75_pct": 8.49
+      "available": false,
+      "basis": "休場・時間外のため14:00暫定テクニカルは使用しません。確定日足を参照します。",
+      "date": "2026-11-30"
     }
   },
   "usdinr": {
     "symbol": "INR=X",
     "provider_symbol": "USD-INR",
     "provider": "Google Finance",
-    "price": 92.753,
-    "as_of_jst": "2026-11-30T14:04+09:00",
+    "price": 92.4022,
+    "as_of_jst": "2026-12-01T01:15+09:00",
     "change_5d_pct": null
   },
   "brent": {
     "symbol": "BZ=F",
     "provider_symbol": "BZW00:NYMEX",
     "provider": "Google Finance",
-    "price": 96.33,
-    "as_of_jst": "2026-11-30T13:42+09:00",
+    "price": 96.17,
+    "as_of_jst": "2026-12-01T00:58+09:00",
     "change_5d_pct": null,
     "formal_5d": {
       "code": "UNKNOWN",
@@ -78,8 +63,8 @@
   "india_vix": {
     "symbol": "^INDIAVIX",
     "provider": "Google Finance",
-    "price": 15.97,
-    "as_of_jst": "2026-11-30T13:58+09:00",
+    "price": 16.16,
+    "as_of_jst": "2026-11-30T19:13+09:00",
     "change_5d_pct": null,
     "data_status": "fresh"
   },
@@ -101,120 +86,125 @@
     "NSE session: HTTP Error 403: Forbidden"
   ],
   "signals": {
-    "buy_setup_score": 10,
-    "sell_setup_score": 30,
-    "technical_buy_score": 10,
-    "technical_sell_score": 30,
+    "buy_setup_score": 24,
+    "sell_setup_score": 34,
+    "technical_buy_score": 24,
+    "technical_sell_score": 34,
     "buy_setup_label": "弱い",
     "sell_setup_label": "弱い",
     "buy_factors": [
       {
+        "points": 14,
+        "label": "MACDヒストグラム改善",
+        "detail": "20.51 → 29.84"
+      },
+      {
         "points": 10,
         "label": "5日線を上回る",
-        "detail": "価格 25844 / 5日線 25701"
+        "detail": "価格 26151 / 5日線 25762"
       }
     ],
     "sell_factors": [
       {
-        "points": 16,
-        "label": "RSI高位",
-        "detail": "RSI 68.1"
+        "points": 22,
+        "label": "RSI過熱圏",
+        "detail": "RSI 70.9"
       },
       {
-        "points": 14,
-        "label": "MACDヒストグラム悪化",
-        "detail": "20.51 → 10.27"
+        "points": 12,
+        "label": "25日線から上方乖離",
+        "detail": "乖離 +6.0%"
       }
     ],
-    "technical_basis_used": "14:00暫定テクニカル",
+    "technical_basis_used": "確定日足テクニカル",
     "definition": "0〜100は条件一致度であり、将来の上昇・下落確率ではありません。",
     "backtest_scope": "検証タブはNIFTY日足だけで再現できるテクニカル中核スコアを検証します。",
     "available": true,
-    "decision_eligible": true,
+    "decision_eligible": false,
     "status": "fresh",
-    "display_note": "最新判断に使用可能"
+    "display_note": "参考表示。データ品質ゲートにより売買判断は保留。"
   },
   "outlook_1m": {
     "available": true,
     "method_version": "4.7-stat-1",
     "window_years": 10,
-    "window_start": "2016-11-28",
-    "window_end": "2026-11-27",
+    "window_start": "2016-11-30",
+    "window_end": "2026-11-30",
     "label": "やや上向き",
     "statistical_reference": "中",
     "sample_adequacy": "中",
-    "basis_date": "2026-11-27",
+    "basis_date": "2026-11-30",
     "horizon": "20営業日（約1か月）",
     "analog_count": 30,
-    "up_rate_pct": 63.3,
-    "mean_return_pct": 1.25,
-    "median_return_pct": 1.07,
-    "q25_return_pct": -0.87,
-    "q75_return_pct": 2.11,
-    "median_max_drawdown_pct": -1.09,
-    "median_similarity_distance": 1.04,
+    "up_rate_pct": 66.7,
+    "mean_return_pct": 1.37,
+    "median_return_pct": 1.67,
+    "q25_return_pct": -1.4,
+    "q75_return_pct": 3.38,
+    "median_max_drawdown_pct": -1.43,
+    "median_similarity_distance": 1.39,
     "method": "直近10年から、RSI・25日線乖離・25/75日線関係・MACDヒストグラム・5日騰落率・20日ボラティリティが近い局面を検索。",
     "warning": "過去類似局面の上昇割合は将来の上昇確率ではありません。平均より中央値・分布・最大下落を優先して確認してください。",
     "examples": [
       {
-        "date": "2025-05-19",
-        "distance": 0.507,
-        "return_20d_pct": 0.0,
-        "max_drawdown_20d_pct": -1.62
+        "date": "2020-11-23",
+        "distance": 0.7,
+        "return_20d_pct": 4.18,
+        "max_drawdown_20d_pct": -0.53
       },
       {
-        "date": "2020-10-21",
-        "distance": 0.685,
-        "return_20d_pct": 6.99,
-        "max_drawdown_20d_pct": -2.47
+        "date": "2025-05-12",
+        "distance": 0.73,
+        "return_20d_pct": 0.72,
+        "max_drawdown_20d_pct": -1.53
       },
       {
-        "date": "2025-05-07",
-        "distance": 0.733,
-        "return_20d_pct": 0.84,
-        "max_drawdown_20d_pct": -1.66
+        "date": "2020-06-19",
+        "distance": 0.904,
+        "return_20d_pct": 6.42,
+        "max_drawdown_20d_pct": 0.43
       },
       {
         "date": "2024-07-03",
-        "distance": 0.761,
+        "distance": 0.934,
         "return_20d_pct": 2.98,
         "max_drawdown_20d_pct": 0.06
       },
       {
-        "date": "2020-11-25",
-        "distance": 0.793,
-        "return_20d_pct": 6.93,
-        "max_drawdown_20d_pct": 0.86
+        "date": "2023-12-27",
+        "distance": 1.066,
+        "return_20d_pct": -1.4,
+        "max_drawdown_20d_pct": -1.92
       },
       {
-        "date": "2023-12-21",
-        "distance": 0.814,
-        "return_20d_pct": 1.73,
-        "max_drawdown_20d_pct": 0.44
+        "date": "2022-08-19",
+        "distance": 1.128,
+        "return_20d_pct": -0.77,
+        "max_drawdown_20d_pct": -2.51
       },
       {
-        "date": "2019-06-04",
-        "distance": 0.866,
-        "return_20d_pct": -0.87,
-        "max_drawdown_20d_pct": -2.91
+        "date": "2019-06-03",
+        "distance": 1.138,
+        "return_20d_pct": -1.47,
+        "max_drawdown_20d_pct": -3.44
       },
       {
-        "date": "2024-09-02",
-        "distance": 0.878,
-        "return_20d_pct": 2.11,
-        "max_drawdown_20d_pct": -1.69
+        "date": "2020-12-04",
+        "distance": 1.172,
+        "return_20d_pct": 6.59,
+        "max_drawdown_20d_pct": 0.53
       },
       {
-        "date": "2021-06-10",
-        "distance": 0.887,
-        "return_20d_pct": -0.06,
-        "max_drawdown_20d_pct": -0.37
+        "date": "2021-06-08",
+        "distance": 1.272,
+        "return_20d_pct": 0.5,
+        "max_drawdown_20d_pct": -0.67
       },
       {
-        "date": "2019-10-29",
-        "distance": 0.959,
-        "return_20d_pct": 2.66,
-        "max_drawdown_20d_pct": 0.45
+        "date": "2020-10-21",
+        "distance": 1.289,
+        "return_20d_pct": 6.99,
+        "max_drawdown_20d_pct": -2.47
       }
     ],
     "_data_status": "fresh"
@@ -223,39 +213,39 @@
     "available": true,
     "method_version": "4.7-stat-1",
     "window_years": 10,
-    "window_start": "2016-11-28",
-    "window_end": "2026-11-27",
-    "basis": "NIFTY 50 日足・直近10年（最終 2026-11-27）",
+    "window_start": "2016-11-30",
+    "window_end": "2026-11-30",
+    "basis": "NIFTY 50 日足・直近10年（最終 2026-11-30）",
     "baseline": {
-      "sample_count": 2473,
+      "sample_count": 2472,
       "avg_return_pct": 0.05,
-      "up_rate_pct": 54.1,
+      "up_rate_pct": 54.0,
       "monthly_sample_count": 121,
-      "monthly_avg_return_pct": 1.02
+      "monthly_avg_return_pct": 1.04
     },
     "weekday": [
       {
         "weekday": "月",
-        "sample_count": 492,
+        "sample_count": 493,
         "sample_adequacy": "高",
         "avg_return_pct": -0.03,
-        "up_rate_pct": 57.5,
-        "excess_vs_baseline_pct": -0.09
+        "up_rate_pct": 57.6,
+        "excess_vs_baseline_pct": -0.08
       },
       {
         "weekday": "火",
-        "sample_count": 494,
+        "sample_count": 493,
         "sample_adequacy": "高",
         "avg_return_pct": 0.14,
-        "up_rate_pct": 55.1,
+        "up_rate_pct": 55.0,
         "excess_vs_baseline_pct": 0.09
       },
       {
         "weekday": "水",
-        "sample_count": 498,
+        "sample_count": 497,
         "sample_adequacy": "高",
         "avg_return_pct": 0.09,
-        "up_rate_pct": 53.0,
+        "up_rate_pct": 52.9,
         "excess_vs_baseline_pct": 0.04
       },
       {
@@ -283,7 +273,7 @@
         "avg_return_pct": -0.14,
         "median_return_pct": -0.43,
         "up_rate_pct": 20.0,
-        "excess_vs_baseline_pct": -1.16
+        "excess_vs_baseline_pct": -1.18
       },
       {
         "month": 2,
@@ -292,7 +282,7 @@
         "avg_return_pct": -1.17,
         "median_return_pct": -1.29,
         "up_rate_pct": 30.0,
-        "excess_vs_baseline_pct": -2.19
+        "excess_vs_baseline_pct": -2.21
       },
       {
         "month": 3,
@@ -301,7 +291,7 @@
         "avg_return_pct": -1.39,
         "median_return_pct": 1.34,
         "up_rate_pct": 70.0,
-        "excess_vs_baseline_pct": -2.4
+        "excess_vs_baseline_pct": -2.42
       },
       {
         "month": 4,
@@ -310,7 +300,7 @@
         "avg_return_pct": 3.71,
         "median_return_pct": 2.44,
         "up_rate_pct": 80.0,
-        "excess_vs_baseline_pct": 2.69
+        "excess_vs_baseline_pct": 2.67
       },
       {
         "month": 5,
@@ -319,7 +309,7 @@
         "avg_return_pct": 0.76,
         "median_return_pct": 0.73,
         "up_rate_pct": 50.0,
-        "excess_vs_baseline_pct": -0.26
+        "excess_vs_baseline_pct": -0.28
       },
       {
         "month": 6,
@@ -328,7 +318,7 @@
         "avg_return_pct": 1.58,
         "median_return_pct": 1.12,
         "up_rate_pct": 60.0,
-        "excess_vs_baseline_pct": 0.56
+        "excess_vs_baseline_pct": 0.54
       },
       {
         "month": 7,
@@ -337,7 +327,7 @@
         "avg_return_pct": 2.87,
         "median_return_pct": 3.43,
         "up_rate_pct": 80.0,
-        "excess_vs_baseline_pct": 1.85
+        "excess_vs_baseline_pct": 1.83
       },
       {
         "month": 8,
@@ -346,7 +336,7 @@
         "avg_return_pct": 1.14,
         "median_return_pct": 0.14,
         "up_rate_pct": 50.0,
-        "excess_vs_baseline_pct": 0.12
+        "excess_vs_baseline_pct": 0.1
       },
       {
         "month": 9,
@@ -355,7 +345,7 @@
         "avg_return_pct": -0.68,
         "median_return_pct": -0.24,
         "up_rate_pct": 50.0,
-        "excess_vs_baseline_pct": -1.7
+        "excess_vs_baseline_pct": -1.72
       },
       {
         "month": 10,
@@ -364,16 +354,16 @@
         "avg_return_pct": 1.07,
         "median_return_pct": 2.71,
         "up_rate_pct": 70.0,
-        "excess_vs_baseline_pct": 0.05
+        "excess_vs_baseline_pct": 0.03
       },
       {
         "month": 11,
         "sample_count": 11,
         "sample_adequacy": "不足",
-        "avg_return_pct": 2.76,
+        "avg_return_pct": 2.97,
         "median_return_pct": 1.87,
         "up_rate_pct": 63.6,
-        "excess_vs_baseline_pct": 1.74
+        "excess_vs_baseline_pct": 1.93
       },
       {
         "month": 12,
@@ -382,7 +372,7 @@
         "avg_return_pct": 1.55,
         "median_return_pct": 0.4,
         "up_rate_pct": 50.0,
-        "excess_vs_baseline_pct": 0.53
+        "excess_vs_baseline_pct": 0.51
       }
     ],
     "month_definition": "月末終値から翌月末終値までの月次騰落率。日次平均ではありません。",
@@ -390,17 +380,17 @@
       "definition": "各月の最初3営業日と最後3営業日",
       "current_applicable": true,
       "turn_days": {
-        "sample_count": 722,
+        "sample_count": 720,
         "sample_adequacy": "高",
         "avg_return_pct": 0.1,
-        "up_rate_pct": 53.9,
+        "up_rate_pct": 53.8,
         "excess_vs_baseline_pct": 0.05
       },
       "other_days": {
-        "sample_count": 1751,
+        "sample_count": 1752,
         "sample_adequacy": "高",
         "avg_return_pct": 0.03,
-        "up_rate_pct": 54.1,
+        "up_rate_pct": 54.2,
         "excess_vs_baseline_pct": -0.02
       }
     },
@@ -447,29 +437,29 @@
     "available": true,
     "method_version": "4.7-stat-1",
     "window_years": 10,
-    "window_start": "2016-11-28",
-    "window_end": "2026-11-27",
-    "basis": "NIFTY 50 日足・直近10年、重複局面を5営業日間隔で間引き（最終 2026-11-27）",
+    "window_start": "2016-11-30",
+    "window_end": "2026-11-30",
+    "basis": "NIFTY 50 日足・直近10年、重複局面を5営業日間隔で間引き（最終 2026-11-30）",
     "baseline": {
-      "sample_count": 2454,
+      "sample_count": 2453,
       "up_rate_pct": 63.7,
       "down_rate_pct": 36.3,
-      "avg_return_20d_pct": 1.03,
-      "median_return_20d_pct": 1.16
+      "avg_return_20d_pct": 1.04,
+      "median_return_20d_pct": 1.17
     },
     "buy": [
       {
         "threshold": 35,
-        "sample_count": 48,
+        "sample_count": 47,
         "sample_adequacy": "中",
         "calibration": "WEAK_OR_CONTRADICTORY",
-        "success_rate_20d_pct": 58.3,
-        "success_rate_lift_vs_baseline_pctpt": -5.4,
+        "success_rate_20d_pct": 59.6,
+        "success_rate_lift_vs_baseline_pctpt": -4.1,
         "avg_return_5d_pct": 0.05,
-        "avg_return_20d_pct": 0.63,
-        "median_return_20d_pct": 1.05,
-        "median_max_drawdown_20d_pct": -2.43,
-        "median_max_upside_20d_pct": 2.97,
+        "avg_return_20d_pct": 0.7,
+        "median_return_20d_pct": 1.46,
+        "median_max_drawdown_20d_pct": -2.33,
+        "median_max_upside_20d_pct": 3.32,
         "recent_examples": [
           {
             "date": "2026-04-02",
@@ -713,14 +703,14 @@
     "_data_status": "fresh"
   },
   "data_quality": {
-    "freshness": "FRESH",
+    "freshness": "EXPECTED_NONLIVE",
     "decision_gate": {
-      "code": "READY",
-      "label": "売買ルール判定可",
-      "allow_rule": true
+      "code": "HOLD",
+      "label": "売買ルール判定保留",
+      "allow_rule": false
     },
     "reasons": [
-      "NIFTY判断データは最新状態です。"
+      "通常取引時間中ではないため、第1弾購入ルールは自動確定しません。"
     ],
     "core_sources": {
       "nifty": {
@@ -729,8 +719,8 @@
         "fetched_this_run": true,
         "provider": "Google Finance + NSE Indices",
         "provider_symbol": "NIFTY_50:INDEXNSE",
-        "as_of_jst": "2026-11-30T13:54+09:00",
-        "age_minutes": 10.9,
+        "as_of_jst": "2026-11-30T19:01+09:00",
+        "age_minutes": 376.0,
         "error": null
       },
       "usdinr": {
@@ -739,8 +729,8 @@
         "fetched_this_run": true,
         "provider": "Google Finance",
         "provider_symbol": "USD-INR",
-        "as_of_jst": "2026-11-30T14:04+09:00",
-        "age_minutes": 0.9,
+        "as_of_jst": "2026-12-01T01:15+09:00",
+        "age_minutes": 2.0,
         "error": null
       },
       "brent": {
@@ -749,8 +739,8 @@
         "fetched_this_run": true,
         "provider": "Google Finance",
         "provider_symbol": "BZW00:NYMEX",
-        "as_of_jst": "2026-11-30T13:42+09:00",
-        "age_minutes": 22.9,
+        "as_of_jst": "2026-12-01T00:58+09:00",
+        "age_minutes": 19.0,
         "error": null
       }
     },
@@ -769,54 +759,54 @@
     "previous_price_as_of_jst": "2026-11-27T13:58:00+09:00",
     "values": {
       "nifty_price": {
-        "current": 25843.9,
+        "current": 26150.55,
         "previous": 25767.05,
-        "delta": 76.85,
-        "delta_pct": 0.298
+        "delta": 383.5,
+        "delta_pct": 1.488
       },
       "usdinr": {
-        "current": 92.753,
+        "current": 92.4022,
         "previous": 92.7654,
-        "delta": -0.0124,
-        "delta_pct": -0.013
+        "delta": -0.3632,
+        "delta_pct": -0.392
       },
       "brent": {
-        "current": 96.33,
+        "current": 96.17,
         "previous": 96.53,
-        "delta": -0.2,
-        "delta_pct": -0.207
+        "delta": -0.36,
+        "delta_pct": -0.373
       },
       "rsi14_confirmed": {
-        "current": 65.47,
+        "current": 70.9,
         "previous": 71.82,
-        "delta": -6.35,
-        "delta_pct": null
-      },
-      "rsi14_provisional": {
-        "current": 68.07,
-        "previous": 68.99,
         "delta": -0.92,
         "delta_pct": null
       },
+      "rsi14_provisional": {
+        "current": 70.9,
+        "previous": 68.99,
+        "delta": 1.91,
+        "delta_pct": null
+      },
       "macd_hist_confirmed": {
-        "current": 20.507,
+        "current": 29.837,
         "previous": 50.478,
-        "delta": -29.971,
+        "delta": -20.641,
         "delta_pct": null
       },
       "macd_hist_provisional": {
-        "current": 10.267,
+        "current": 29.837,
         "previous": 30.709,
-        "delta": -20.442,
+        "delta": -0.872,
         "delta_pct": null
       }
     }
   },
-  "summary": "短期は5日線を上回っています。25日線・75日線より上です。RSIは68.1で高位です。過去類似局面の20営業日見通しは「やや上向き」です。データ判定は「判断データ良好」です。",
+  "summary": "短期は5日線を上回っています。25日線・75日線より上です。RSIは70.9で高位です。過去類似局面の20営業日見通しは「やや上向き」です。データ判定は「売買ルール判定保留」です。",
   "market_state": {
-    "code": "LIVE",
-    "label": "取引中",
-    "detail": "NIFTY最新取得値は 13:54 JST 時点です。",
+    "code": "PREVIOUS_SESSION",
+    "label": "前営業日データ",
+    "detail": "NIFTY価格は 2026/11/30 19:01 JST 時点です。",
     "calendar_source": "NSE 2026 holiday calendar"
   },
   "app_version": "5.7",
@@ -824,16 +814,16 @@
     "nifty": {
       "status": "fresh",
       "fetched_this_run": true,
-      "as_of_jst": "2026-11-30T13:54+09:00",
+      "as_of_jst": "2026-11-30T19:01+09:00",
       "provider": "Google Finance + NSE Indices",
       "provider_symbol": "NIFTY_50:INDEXNSE",
       "technical_status": "fresh",
-      "technical_date": "2026-11-27",
+      "technical_date": "2026-11-30",
       "technical_error": null,
-      "history_source": "Tickjournal recent-history bridge",
-      "history_cache_rows": 6537,
+      "history_source": "Tickjournal recent-history bridge + self-maintained Google close",
+      "history_cache_rows": 6538,
       "history_cache_first_date": "2000-01-03",
-      "history_cache_last_date": "2026-11-27",
+      "history_cache_last_date": "2026-11-30",
       "history_bootstrap_reports": [],
       "history_tickjournal_report": {
         "source": "Tickjournal NIFTY 50 daily YTD",
@@ -843,15 +833,21 @@
       },
       "history_yahoo_html_report": {
         "status": "error",
-        "error": "finance.yahoo.com: Yahoo history HTML too short (0 rows); uk.finance.yahoo.com: Yahoo history HTML too short (0 rows); ca.finance.yahoo.com: Yahoo history HTML too short (0 rows)"
+        "error": "finance.yahoo.com: Yahoo history HTML too short (0 rows); uk.finance.yahoo.com: HTTP Error 404: Not Found; ca.finance.yahoo.com: Yahoo history HTML too short (0 rows)"
       },
       "history_recent_contiguous": true,
       "history_continuity": {
-        "latest": "2026-11-27",
-        "rows_120d": 81,
+        "latest": "2026-11-30",
+        "rows_120d": 82,
         "max_gap_days": 4
       },
-      "history_self_updates": [],
+      "history_self_updates": [
+        {
+          "date": "2026-11-30",
+          "close": 26150.55,
+          "basis": "Google Finance post-close quote"
+        }
+      ],
       "history_direct_error": null,
       "history_archive_errors": [
         "NSE Archives probe failed for recent trading days"
@@ -861,7 +857,7 @@
     "usdinr": {
       "status": "fresh",
       "fetched_this_run": true,
-      "as_of_jst": "2026-11-30T14:04+09:00",
+      "as_of_jst": "2026-12-01T01:15+09:00",
       "provider": "Google Finance",
       "provider_symbol": "USD-INR",
       "error": null
@@ -869,7 +865,7 @@
     "usdjpy": {
       "status": "fresh",
       "fetched_this_run": true,
-      "as_of_jst": "2026-11-30T13:55+09:00",
+      "as_of_jst": "2026-12-01T01:14+09:00",
       "provider": "Google Finance",
       "provider_symbol": "USD-JPY",
       "error": null
@@ -877,7 +873,7 @@
     "brent": {
       "status": "fresh",
       "fetched_this_run": true,
-      "as_of_jst": "2026-11-30T13:42+09:00",
+      "as_of_jst": "2026-12-01T00:58+09:00",
       "provider": "Google Finance",
       "provider_symbol": "BZW00:NYMEX",
       "error": null
@@ -900,19 +896,19 @@
       "series": {
         "usdinr": {
           "label": "USD/INR",
-          "observation_count": 62,
+          "observation_count": 63,
           "invalid_or_duplicate_count": 0,
           "first_date": "2026-09-20",
-          "latest_date": "2026-11-30",
-          "latest_as_of_jst": "2026-11-30T14:04:00+09:00",
-          "observed_reference_change_5obs_pct": -0.0247,
+          "latest_date": "2026-12-01",
+          "latest_as_of_jst": "2026-12-01T01:15:00+09:00",
+          "observed_reference_change_5obs_pct": -0.2145,
           "reference_window": {
-            "start_date": "2026-11-24",
-            "start_as_of_jst": "2026-11-24T13:53:00+09:00",
-            "start_value": 92.7759,
-            "end_date": "2026-11-30",
-            "end_as_of_jst": "2026-11-30T14:04:00+09:00",
-            "end_value": 92.753,
+            "start_date": "2026-11-25",
+            "start_as_of_jst": "2026-11-25T14:02:00+09:00",
+            "start_value": 92.6008,
+            "end_date": "2026-12-01",
+            "end_as_of_jst": "2026-12-01T01:15:00+09:00",
+            "end_value": 92.4022,
             "observation_count": 6
           },
           "ready_for_5obs_reference": true,
@@ -922,19 +918,19 @@
         },
         "usdjpy": {
           "label": "USD/JPY",
-          "observation_count": 55,
+          "observation_count": 56,
           "invalid_or_duplicate_count": 0,
           "first_date": "2026-09-29",
-          "latest_date": "2026-11-30",
-          "latest_as_of_jst": "2026-11-30T13:55:00+09:00",
-          "observed_reference_change_5obs_pct": 0.3047,
+          "latest_date": "2026-12-01",
+          "latest_as_of_jst": "2026-12-01T01:14:00+09:00",
+          "observed_reference_change_5obs_pct": 0.2033,
           "reference_window": {
-            "start_date": "2026-11-24",
-            "start_as_of_jst": "2026-11-24T14:01:00+09:00",
-            "start_value": 158.999,
-            "end_date": "2026-11-30",
-            "end_as_of_jst": "2026-11-30T13:55:00+09:00",
-            "end_value": 159.4835,
+            "start_date": "2026-11-25",
+            "start_as_of_jst": "2026-11-25T14:02:00+09:00",
+            "start_value": 159.383,
+            "end_date": "2026-12-01",
+            "end_as_of_jst": "2026-12-01T01:14:00+09:00",
+            "end_value": 159.707,
             "observation_count": 6
           },
           "ready_for_5obs_reference": true,
@@ -944,19 +940,19 @@
         },
         "brent": {
           "label": "Brent",
-          "observation_count": 55,
+          "observation_count": 56,
           "invalid_or_duplicate_count": 0,
           "first_date": "2026-09-19",
-          "latest_date": "2026-11-30",
-          "latest_as_of_jst": "2026-11-30T13:42:00+09:00",
-          "observed_reference_change_5obs_pct": 8.5653,
+          "latest_date": "2026-12-01",
+          "latest_as_of_jst": "2026-12-01T00:58:00+09:00",
+          "observed_reference_change_5obs_pct": 3.2199,
           "reference_window": {
-            "start_date": "2026-11-24",
-            "start_as_of_jst": "2026-11-24T13:49:00+09:00",
-            "start_value": 88.73,
-            "end_date": "2026-11-30",
-            "end_as_of_jst": "2026-11-30T13:42:00+09:00",
-            "end_value": 96.33,
+            "start_date": "2026-11-25",
+            "start_as_of_jst": "2026-11-25T23:49:00+09:00",
+            "start_value": 93.17,
+            "end_date": "2026-12-01",
+            "end_as_of_jst": "2026-12-01T00:58:00+09:00",
+            "end_value": 96.17,
             "observation_count": 6
           },
           "ready_for_5obs_reference": true,
@@ -970,15 +966,15 @@
           "invalid_or_duplicate_count": 0,
           "first_date": "2026-09-18",
           "latest_date": "2026-11-30",
-          "latest_as_of_jst": "2026-11-30T13:58:00+09:00",
-          "observed_reference_change_5obs_pct": -7.7945,
+          "latest_as_of_jst": "2026-11-30T19:13:00+09:00",
+          "observed_reference_change_5obs_pct": -6.6975,
           "reference_window": {
             "start_date": "2026-11-20",
             "start_as_of_jst": "2026-11-20T19:13:00+09:00",
             "start_value": 17.32,
             "end_date": "2026-11-30",
-            "end_as_of_jst": "2026-11-30T13:58:00+09:00",
-            "end_value": 15.97,
+            "end_as_of_jst": "2026-11-30T19:13:00+09:00",
+            "end_value": 16.16,
             "observation_count": 6
           },
           "ready_for_5obs_reference": true,
@@ -1000,9 +996,9 @@
     "execution_plan_version": "5.8-execution-2"
   },
   "data_lineage": {
-    "fetched_at_jst": "2026-11-30T14:04:54+09:00",
-    "market_open": true,
-    "market_state": "LIVE",
+    "fetched_at_jst": "2026-12-01T01:16:59+09:00",
+    "market_open": false,
+    "market_state": "PREVIOUS_SESSION",
     "calendar_source": "NSE 2026 holiday calendar",
     "analytics_method_version": "4.8-stat-1",
     "analytics_window_years": 10,
@@ -1010,52 +1006,52 @@
       "nifty": {
         "source": "Google Finance + NSE Indices",
         "provider_symbol": "NIFTY_50:INDEXNSE",
-        "quote_time_jst": "2026-11-30T13:54+09:00",
-        "fetched_at_jst": "2026-11-30T14:04:54+09:00",
-        "data_age_minutes": 10.9,
+        "quote_time_jst": "2026-11-30T19:01+09:00",
+        "fetched_at_jst": "2026-12-01T01:16:59+09:00",
+        "data_age_minutes": 376.0,
         "status": "fresh",
         "fallback_used": false,
-        "provisional": true,
-        "market_open": true
+        "provisional": false,
+        "market_open": false
       },
       "usdinr": {
         "source": "Google Finance",
         "provider_symbol": "USD-INR",
-        "quote_time_jst": "2026-11-30T14:04+09:00",
-        "fetched_at_jst": "2026-11-30T14:04:54+09:00",
-        "data_age_minutes": 0.9,
+        "quote_time_jst": "2026-12-01T01:15+09:00",
+        "fetched_at_jst": "2026-12-01T01:16:59+09:00",
+        "data_age_minutes": 2.0,
         "status": "fresh",
         "fallback_used": false,
         "provisional": false,
-        "market_open": true
+        "market_open": false
       },
       "brent": {
         "source": "Google Finance",
         "provider_symbol": "BZW00:NYMEX",
-        "quote_time_jst": "2026-11-30T13:42+09:00",
-        "fetched_at_jst": "2026-11-30T14:04:54+09:00",
-        "data_age_minutes": 22.9,
+        "quote_time_jst": "2026-12-01T00:58+09:00",
+        "fetched_at_jst": "2026-12-01T01:16:59+09:00",
+        "data_age_minutes": 19.0,
         "status": "fresh",
         "fallback_used": false,
         "provisional": false,
-        "market_open": true
+        "market_open": false
       }
     },
     "nifty_technicals": {
-      "technical_date": "2026-11-27",
+      "technical_date": "2026-11-30",
       "technical_status": "fresh",
       "technical_basis": "前営業日までの確定日足",
-      "provisional_available": true
+      "provisional_available": false
     },
     "history": {
-      "source": "Tickjournal recent-history bridge",
-      "rows": 6537,
+      "source": "Tickjournal recent-history bridge + self-maintained Google close",
+      "rows": 6538,
       "first_date": "2000-01-03",
-      "last_date": "2026-11-27",
+      "last_date": "2026-11-30",
       "recent_contiguous": true,
       "continuity": {
-        "latest": "2026-11-27",
-        "rows_120d": 81,
+        "latest": "2026-11-30",
+        "rows_120d": 82,
         "max_gap_days": 4
       },
       "ready_for_current_technicals": true
@@ -1066,10 +1062,10 @@
     "method_version": "4.8-stat-1",
     "window_years": 10,
     "basis_date": "2026-11-30",
-    "basis_price": 25843.9,
-    "basis": "当日暫定テクニカル（同一時点）",
+    "basis_price": 26150.55,
+    "basis": "確定日足テクニカル（同一時点）",
     "analog_count": 40,
-    "median_similarity_distance": 1.15,
+    "median_similarity_distance": 1.37,
     "consensus": "中立混在",
     "horizons": {
       "1": {
@@ -1078,15 +1074,15 @@
         "sample_count": 40,
         "sample_adequacy": "中",
         "statistical_reference": "中",
-        "median_return_pct": 0.05,
-        "mean_return_pct": -0.14,
-        "q25_return_pct": -0.53,
-        "q75_return_pct": 0.44,
-        "historical_up_share_pct": 60.0,
-        "median_price": 25857.96,
-        "q25_price": 25707.77,
-        "q75_price": 25958.62,
-        "median_max_drawdown_pct": 0.05
+        "median_return_pct": -0.26,
+        "mean_return_pct": -0.29,
+        "q25_return_pct": -0.64,
+        "q75_return_pct": 0.21,
+        "historical_up_share_pct": 47.5,
+        "median_price": 26082.91,
+        "q25_price": 25983.38,
+        "q75_price": 26204.26,
+        "median_max_drawdown_pct": -0.26
       },
       "3": {
         "trading_days": 3,
@@ -1094,31 +1090,31 @@
         "sample_count": 40,
         "sample_adequacy": "中",
         "statistical_reference": "中",
-        "median_return_pct": 0.09,
-        "mean_return_pct": 0.08,
-        "q25_return_pct": -0.78,
-        "q75_return_pct": 0.72,
+        "median_return_pct": 0.11,
+        "mean_return_pct": -0.05,
+        "q25_return_pct": -0.82,
+        "q75_return_pct": 0.55,
         "historical_up_share_pct": 52.5,
-        "median_price": 25868.16,
-        "q25_price": 25641.55,
-        "q75_price": 26031.18,
-        "median_max_drawdown_pct": -0.39
+        "median_price": 26178.16,
+        "q25_price": 25936.47,
+        "q75_price": 26294.71,
+        "median_max_drawdown_pct": -0.47
       },
       "14": {
         "trading_days": 14,
-        "label": "上向き",
+        "label": "中立",
         "sample_count": 40,
         "sample_adequacy": "中",
         "statistical_reference": "中",
-        "median_return_pct": 0.86,
-        "mean_return_pct": 0.93,
-        "q25_return_pct": -0.84,
-        "q75_return_pct": 1.84,
-        "historical_up_share_pct": 65.0,
-        "median_price": 26066.2,
-        "q25_price": 25627.92,
-        "q75_price": 26320.71,
-        "median_max_drawdown_pct": -0.92
+        "median_return_pct": 0.67,
+        "mean_return_pct": 0.89,
+        "q25_return_pct": -0.99,
+        "q75_return_pct": 2.02,
+        "historical_up_share_pct": 70.0,
+        "median_price": 26325.49,
+        "q25_price": 25892.58,
+        "q75_price": 26677.64,
+        "median_max_drawdown_pct": -1.22
       }
     },
     "method": "直近10年の類似テクニカル局面を使い、1・3・14営業日後の分布を集計。",
@@ -1126,17 +1122,17 @@
     "_data_status": "fresh",
     "basis_consistency": "OK",
     "basis_snapshot_version": "5.2-basis-1",
-    "basis_source": "NIFTY現在値＋確定日足"
+    "basis_source": "Tickjournal recent-history bridge + self-maintained Google close"
   },
   "trade_guide": {
     "available": true,
-    "decision_eligible": true,
-    "action_code": "SELL_CAUTION",
-    "action_label": "売り・利益確定を点検",
+    "decision_eligible": false,
+    "action_code": "HOLD",
+    "action_label": "判定保留",
     "market_stage_code": "SELL_CAUTION",
     "market_stage_label": "売り・過熱注意",
-    "technical_basis_used": "当日暫定テクニカル（同一時点）",
-    "buy_condition_count": 3,
+    "technical_basis_used": "確定日足テクニカル（同一時点）",
+    "buy_condition_count": 4,
     "buy_condition_total": 5,
     "sell_condition_count": 2,
     "sell_condition_total": 4,
@@ -1145,31 +1141,31 @@
         "key": "low_zone",
         "label": "調整・低位",
         "met": false,
-        "detail": "RSI 68.1 / 25日線乖離 +4.8%"
+        "detail": "RSI 70.9 / 25日線乖離 +6.0%"
       },
       {
         "key": "rsi_improving",
         "label": "RSI改善",
         "met": true,
-        "detail": "65.5 → 68.1"
+        "detail": "65.5 → 70.9"
       },
       {
         "key": "macd_improving",
         "label": "MACD改善",
-        "met": false,
-        "detail": "Hist +20.51 → +10.27"
+        "met": true,
+        "detail": "Hist +20.51 → +29.84"
       },
       {
         "key": "above_ma5",
         "label": "5日線回復",
         "met": true,
-        "detail": "25844 / MA5 25701"
+        "detail": "26151 / MA5 25762"
       },
       {
         "key": "above_ma25",
         "label": "25日線回復",
         "met": true,
-        "detail": "25844 / MA25 24657"
+        "detail": "26151 / MA25 24669"
       }
     ],
     "sell_conditions": [
@@ -1177,42 +1173,42 @@
         "key": "rsi_high",
         "label": "RSI高位",
         "met": true,
-        "detail": "RSI 68.1"
+        "detail": "RSI 70.9"
       },
       {
         "key": "ma25_extended",
         "label": "25日線上方乖離",
-        "met": false,
-        "detail": "+4.8%"
+        "met": true,
+        "detail": "+6.0%"
       },
       {
         "key": "macd_worsening",
         "label": "MACD悪化",
-        "met": true,
-        "detail": "Hist +20.51 → +10.27"
+        "met": false,
+        "detail": "Hist +20.51 → +29.84"
       },
       {
         "key": "below_ma5",
         "label": "5日線割れ",
         "met": false,
-        "detail": "25844 / MA5 25701"
+        "detail": "26151 / MA5 25762"
       }
     ],
     "external_risk": "NORMAL",
     "external_risk_factors": [],
     "forecast_consensus": "中立混在",
-    "forecast_14d_label": "上向き",
+    "forecast_14d_label": "中立",
     "caution": false,
     "reasons": [
-      "○ RSI改善：65.5 → 68.1",
-      "○ 5日線回復：25844 / MA5 25701",
-      "○ 25日線回復：25844 / MA25 24657",
-      "△ RSI高位：RSI 68.1",
-      "△ MACD悪化：Hist +20.51 → +10.27"
+      "○ RSI改善：65.5 → 70.9",
+      "○ MACD改善：Hist +20.51 → +29.84",
+      "○ 5日線回復：26151 / MA5 25762",
+      "○ 25日線回復：26151 / MA25 24669",
+      "△ RSI高位：RSI 70.9"
     ],
     "rule_note": "3分割の市場段階を示す目安です。実際の注文は、既に実施した購入段階・資金配分・投信締切を確認して決定してください。",
     "basis_date": "2026-11-30",
-    "basis_price": 25843.9,
+    "basis_price": 26150.55,
     "basis_consistency": "OK",
     "basis_snapshot_version": "5.2-basis-1",
     "external_data_state": "OK",
@@ -1226,13 +1222,6 @@
       "available": true,
       "window_trading_days": 30,
       "price": [
-        {
-          "date": "2026-10-15",
-          "close": 22997.35,
-          "ma5": 22645.16,
-          "ma25": 22943.43,
-          "ma75": 23778.69
-        },
         {
           "date": "2026-10-16",
           "close": 23146.15,
@@ -1435,13 +1424,16 @@
           "ma5": 25692.24,
           "ma25": 24527.3,
           "ma75": 23803.21
+        },
+        {
+          "date": "2026-11-30",
+          "close": 26150.55,
+          "ma5": 25762.23,
+          "ma25": 24669.32,
+          "ma75": 23825.59
         }
       ],
       "rsi14": [
-        {
-          "date": "2026-10-15",
-          "value": 49.94
-        },
         {
           "date": "2026-10-16",
           "value": 52.81
@@ -1557,13 +1549,13 @@
         {
           "date": "2026-11-27",
           "value": 65.47
+        },
+        {
+          "date": "2026-11-30",
+          "value": 70.9
         }
       ],
       "macd_hist": [
-        {
-          "date": "2026-10-15",
-          "value": 55.555
-        },
         {
           "date": "2026-10-16",
           "value": 87.203
@@ -1679,17 +1671,15 @@
         {
           "date": "2026-11-27",
           "value": 20.507
+        },
+        {
+          "date": "2026-11-30",
+          "value": 29.837
         }
       ]
     },
     "external": {
       "usdinr": [
-        {
-          "date": "2026-10-27",
-          "value": 95.1276,
-          "as_of_jst": "2026-10-27T19:11+09:00",
-          "provider": "Google Finance"
-        },
         {
           "date": "2026-10-28",
           "value": 95.153,
@@ -1863,15 +1853,15 @@
           "value": 92.753,
           "as_of_jst": "2026-11-30T14:04+09:00",
           "provider": "Google Finance"
+        },
+        {
+          "date": "2026-12-01",
+          "value": 92.4022,
+          "as_of_jst": "2026-12-01T01:15+09:00",
+          "provider": "Google Finance"
         }
       ],
       "brent": [
-        {
-          "date": "2026-10-20",
-          "value": 111.54,
-          "as_of_jst": "2026-10-20T18:36+09:00",
-          "provider": "Google Finance"
-        },
         {
           "date": "2026-10-21",
           "value": 110.13,
@@ -2044,6 +2034,12 @@
           "date": "2026-11-30",
           "value": 96.33,
           "as_of_jst": "2026-11-30T13:42+09:00",
+          "provider": "Google Finance"
+        },
+        {
+          "date": "2026-12-01",
+          "value": 96.17,
+          "as_of_jst": "2026-12-01T00:58+09:00",
           "provider": "Google Finance"
         }
       ],
@@ -2224,8 +2220,8 @@
         },
         {
           "date": "2026-11-30",
-          "value": 15.97,
-          "as_of_jst": "2026-11-30T13:58+09:00",
+          "value": 16.16,
+          "as_of_jst": "2026-11-30T19:13+09:00",
           "provider": "Google Finance"
         }
       ]
@@ -2235,23 +2231,23 @@
   "source_summary": {
     "nifty_current": {
       "provider": "Google Finance + NSE Indices",
-      "as_of_jst": "2026-11-30T13:54+09:00"
+      "as_of_jst": "2026-11-30T19:01+09:00"
     },
     "nifty_history": {
-      "provider": "Tickjournal recent-history bridge",
-      "last_date": "2026-11-27",
-      "rows": 6537
+      "provider": "Tickjournal recent-history bridge + self-maintained Google close",
+      "last_date": "2026-11-30",
+      "rows": 6538
     }
   },
   "reference_data": {
     "version": "5.1-ref-2",
-    "generated_at_jst": "2026-11-30T14:04:54+09:00",
+    "generated_at_jst": "2026-12-01T01:16:59+09:00",
     "items": [
       {
         "key": "generated",
         "label": "判定生成",
         "role": "生成時刻",
-        "as_of_jst": "2026-11-30T14:04:54+09:00",
+        "as_of_jst": "2026-12-01T01:16:59+09:00",
         "date": null,
         "provider": "GitHub Actions",
         "age_minutes": 0,
@@ -2264,75 +2260,62 @@
         "key": "nifty_current",
         "label": "NIFTY現在値",
         "role": "判断主体",
-        "as_of_jst": "2026-11-30T13:54+09:00",
+        "as_of_jst": "2026-11-30T19:01+09:00",
         "date": null,
         "provider": "Google Finance + NSE Indices",
-        "age_minutes": 10,
-        "freshness": "最新",
+        "age_minutes": 375,
+        "freshness": "参考",
         "basis": "現在値",
-        "freshness_code": "LATEST",
-        "status_note": "取引中の判断主体"
-      },
-      {
-        "key": "nifty_provisional",
-        "label": "本日テクニカル",
-        "role": "判断主体",
-        "as_of_jst": "2026-11-30T13:54+09:00",
-        "date": "2026-11-30",
-        "provider": "NIFTY現在値＋確定日足",
-        "age_minutes": 10,
-        "freshness": "最新",
-        "basis": "本日価格を終値と仮定した暫定計算",
-        "freshness_code": "LATEST",
-        "status_note": "当日暫定テクニカル"
+        "freshness_code": "REFERENCE",
+        "status_note": "直近セッションの取得値"
       },
       {
         "key": "nifty_confirmed",
         "label": "NIFTY確定日足",
         "role": "基準履歴",
         "as_of_jst": null,
-        "date": "2026-11-27",
-        "provider": "Tickjournal recent-history bridge",
+        "date": "2026-11-30",
+        "provider": "Tickjournal recent-history bridge + self-maintained Google close",
         "age_minutes": null,
         "freshness": "最新",
         "basis": "移動平均・RSI・MACDの確定基準",
         "freshness_code": "LATEST",
-        "status_note": "最新確定日足 2026-11-27"
+        "status_note": "最新確定日足 2026-11-30"
       },
       {
         "key": "usdinr",
         "label": "USD/INR",
         "role": "外部参考",
-        "as_of_jst": "2026-11-30T14:04+09:00",
+        "as_of_jst": "2026-12-01T01:15+09:00",
         "date": null,
         "provider": "Google Finance",
-        "age_minutes": 0,
+        "age_minutes": 1,
         "freshness": "最新",
         "basis": null,
         "freshness_code": "LATEST",
-        "status_note": "0分前"
+        "status_note": "1分前"
       },
       {
         "key": "usdjpy",
         "label": "USD/JPY",
         "role": "円換算参考",
-        "as_of_jst": "2026-11-30T13:55+09:00",
+        "as_of_jst": "2026-12-01T01:14+09:00",
         "date": null,
         "provider": "Google Finance",
-        "age_minutes": 9,
+        "age_minutes": 2,
         "freshness": "最新",
         "basis": null,
         "freshness_code": "LATEST",
-        "status_note": "9分前"
+        "status_note": "2分前"
       },
       {
         "key": "inrjpy",
         "label": "INR/JPY",
         "role": "円換算参考",
-        "as_of_jst": "2026-11-30T13:55+09:00",
+        "as_of_jst": "2026-12-01T01:14+09:00",
         "date": null,
         "provider": "Derived: USD/JPY ÷ USD/INR",
-        "age_minutes": 9,
+        "age_minutes": 2,
         "freshness": "最新",
         "basis": "円換算参考。2つの為替レートのうち古い時刻を基準時刻として表示。",
         "freshness_code": "LATEST",
@@ -2342,37 +2325,37 @@
         "key": "brent",
         "label": "Brent",
         "role": "外部参考",
-        "as_of_jst": "2026-11-30T13:42+09:00",
+        "as_of_jst": "2026-12-01T00:58+09:00",
         "date": null,
         "provider": "Google Finance",
-        "age_minutes": 22,
+        "age_minutes": 18,
         "freshness": "最新",
         "basis": null,
         "freshness_code": "LATEST",
-        "status_note": "22分前"
+        "status_note": "18分前"
       },
       {
         "key": "india_vix",
         "label": "India VIX",
         "role": "外部参考",
-        "as_of_jst": "2026-11-30T13:58+09:00",
+        "as_of_jst": "2026-11-30T19:13+09:00",
         "date": null,
         "provider": "Google Finance",
-        "age_minutes": 6,
-        "freshness": "最新",
+        "age_minutes": 363,
+        "freshness": "参考",
         "basis": null,
-        "freshness_code": "LATEST",
-        "status_note": "6分前"
+        "freshness_code": "REFERENCE",
+        "status_note": "363分前"
       }
     ],
     "note": "時刻はすべてJST。NIFTYを判断主体、USD/JPY・INR/JPYを円換算参考、USD/INR・原油・VIXを外部参考として表示します。",
     "prediction_basis": {
       "date": "2026-11-30",
-      "price": 25843.9,
-      "type": "provisional",
-      "label": "当日暫定テクニカル（同一時点）",
-      "source": "NIFTY現在値＋確定日足",
-      "quote_as_of_jst": "2026-11-30T13:54+09:00",
+      "price": 26150.55,
+      "type": "confirmed",
+      "label": "確定日足テクニカル（同一時点）",
+      "source": "Tickjournal recent-history bridge + self-maintained Google close",
+      "quote_as_of_jst": null,
       "consistency": "OK"
     },
     "status_version": "5.4-status-2",
@@ -2386,79 +2369,76 @@
   "technical_basis_snapshot": {
     "available": true,
     "version": "5.2-basis-1",
-    "type": "provisional",
-    "label": "当日暫定テクニカル（同一時点）",
+    "type": "confirmed",
+    "label": "確定日足テクニカル（同一時点）",
     "date": "2026-11-30",
-    "price": 25843.9,
-    "quote_as_of_jst": "2026-11-30T13:54+09:00",
-    "source": "NIFTY現在値＋確定日足",
-    "ma5": 25700.9,
-    "ma25": 24657.06,
-    "ma75": 23821.5,
-    "rsi14": 68.07,
+    "price": 26150.55,
+    "quote_as_of_jst": null,
+    "source": "Tickjournal recent-history bridge + self-maintained Google close",
+    "ma5": 25762.23,
+    "ma25": 24669.32,
+    "ma75": 23825.59,
+    "rsi14": 70.9,
     "rsi_method": "Wilder smoothed RSI14 (initial 14-difference mean)",
-    "macd_hist": 10.267,
-    "ret5_pct": 0.17,
-    "vol20_annualized_pct": 16.66,
+    "macd_hist": 29.837,
+    "ret5_pct": 1.36,
+    "vol20_annualized_pct": 17.47,
     "consistency": "price / MA / RSI / MACD / forecast all use this snapshot"
   },
   "history_1400": {
     "version": "5.3-history-2",
-    "saved": true,
+    "saved": false,
     "replaced_existing": false,
     "record_count": 36,
-    "date_jst": "2026-11-30",
-    "current_date_has_record": true,
-    "current_date_selected_price_as_of_jst": "2026-11-30T13:54:00+09:00",
-    "message": "本日の14:00代表値を保存しました。",
-    "selected_price_as_of_jst": "2026-11-30T13:54:00+09:00",
-    "distance_from_1400_seconds": 360,
-    "selection_quality": "GOOD"
+    "date_jst": "2026-12-01",
+    "current_date_has_record": false,
+    "current_date_selected_price_as_of_jst": null,
+    "message": "14:00保存時間帯外です。"
   },
   "operational_state": {
     "version": "5.4-status-2",
-    "code": "LIVE",
-    "label": "取引中",
-    "detail": "NIFTY最新取得値は 13:54 JST 時点です。",
-    "raw_code": "LIVE",
-    "raw_label": "取引中",
+    "code": "CONFIRMED",
+    "label": "確定済",
+    "detail": "最新確定日足 2026-11-30 を利用しています。",
+    "raw_code": "PREVIOUS_SESSION",
+    "raw_label": "前営業日データ",
     "regular_trading_day": true,
-    "technical_date": "2026-11-27"
+    "technical_date": "2026-11-30"
   },
   "quality_state": {
     "version": "5.4-status-2",
-    "code": "OK",
-    "label": "正常",
+    "code": "PARTIAL",
+    "label": "一部参考",
     "data": {
       "nifty_current": {
-        "code": "LATEST",
-        "label": "最新",
-        "note": "取引中の判断主体"
+        "code": "REFERENCE",
+        "label": "参考",
+        "note": "直近セッションの取得値"
       },
       "nifty_confirmed": {
         "code": "LATEST",
         "label": "最新",
-        "note": "最新確定日足 2026-11-27"
+        "note": "最新確定日足 2026-11-30"
       },
       "nifty_provisional": {
-        "code": "LATEST",
-        "label": "最新",
-        "note": "当日暫定テクニカル"
+        "code": "UNAVAILABLE",
+        "label": "利用不可",
+        "note": "取引時間外は暫定値を使用しません。"
       },
       "usdinr": {
         "code": "LATEST",
         "label": "最新",
-        "note": "0分前"
+        "note": "1分前"
       },
       "usdjpy": {
         "code": "LATEST",
         "label": "最新",
-        "note": "9分前"
+        "note": "2分前"
       },
       "brent": {
         "code": "LATEST",
         "label": "最新",
-        "note": "22分前"
+        "note": "18分前"
       },
       "inrjpy": {
         "code": "LATEST",
@@ -2466,9 +2446,9 @@
         "note": "USD/JPY ÷ USD/INR"
       },
       "india_vix": {
-        "code": "LATEST",
-        "label": "最新",
-        "note": "6分前"
+        "code": "REFERENCE",
+        "label": "参考",
+        "note": "363分前"
       }
     },
     "principle": "NIFTY判断主体、円換算FX、その他外部参考を分離し、最新・参考・古い・利用不可の4分類で表示。"
@@ -2476,53 +2456,53 @@
   "forecast_verification": {
     "method_version": "5.6-eval-2",
     "forecast_count": 33,
-    "pending_count": 15,
+    "pending_count": 14,
     "horizons": {
       "1": {
-        "evaluated_count": 31,
+        "evaluated_count": 32,
         "sample_adequacy": "中",
-        "median_absolute_return_error_pct": 0.968,
-        "mean_absolute_return_error_pct": 1.068,
-        "median_price_error_pct": 0.971,
-        "range_25_75_hit_pct": 16.1,
-        "direction_match_pct": 19.4
+        "median_absolute_return_error_pct": 0.978,
+        "mean_absolute_return_error_pct": 1.08,
+        "median_price_error_pct": 0.978,
+        "range_25_75_hit_pct": 15.6,
+        "direction_match_pct": 18.8
       },
       "3": {
-        "evaluated_count": 29,
-        "sample_adequacy": "低",
-        "median_absolute_return_error_pct": 1.595,
-        "mean_absolute_return_error_pct": 2.019,
-        "median_price_error_pct": 1.591,
-        "range_25_75_hit_pct": 44.8,
-        "direction_match_pct": 31.0
+        "evaluated_count": 30,
+        "sample_adequacy": "中",
+        "median_absolute_return_error_pct": 1.587,
+        "mean_absolute_return_error_pct": 1.992,
+        "median_price_error_pct": 1.587,
+        "range_25_75_hit_pct": 43.3,
+        "direction_match_pct": 30.0
       },
       "14": {
-        "evaluated_count": 18,
+        "evaluated_count": 19,
         "sample_adequacy": "低",
-        "median_absolute_return_error_pct": 8.079,
-        "mean_absolute_return_error_pct": 8.194,
-        "median_price_error_pct": 8.079,
-        "range_25_75_hit_pct": 5.6,
-        "direction_match_pct": 33.3
+        "median_absolute_return_error_pct": 7.889,
+        "mean_absolute_return_error_pct": 8.017,
+        "median_price_error_pct": 7.886,
+        "range_25_75_hit_pct": 5.3,
+        "direction_match_pct": 36.8
       }
     },
     "note": "誤差・レンジ内率・方向一致率は過去予測の検証指標であり、将来の上昇確率ではありません。",
     "evaluation_states": {
       "1": {
-        "EVALUATED": 31,
-        "PENDING": 2,
+        "EVALUATED": 32,
+        "PENDING": 1,
         "MISSING_DATA": 0,
         "UNEVALUABLE": 0
       },
       "3": {
-        "EVALUATED": 29,
-        "PENDING": 4,
+        "EVALUATED": 30,
+        "PENDING": 3,
         "MISSING_DATA": 0,
         "UNEVALUABLE": 0
       },
       "14": {
-        "EVALUATED": 18,
-        "PENDING": 15,
+        "EVALUATED": 19,
+        "PENDING": 14,
         "MISSING_DATA": 0,
         "UNEVALUABLE": 0
       }
@@ -2543,30 +2523,30 @@
       }
     ],
     "latest_evaluated": {
-      "forecast_id": "2026-11-26",
-      "snapshot_date_jst": "2026-11-26",
+      "forecast_id": "2026-11-27",
+      "snapshot_date_jst": "2026-11-27",
       "results": {
         "1": {
           "status": "EVALUATED",
-          "target_date": "2026-11-27",
-          "actual_close": 25607.2,
-          "actual_return_pct": -1.183,
-          "actual_direction": "下向き",
+          "target_date": "2026-11-30",
+          "actual_close": 26150.55,
+          "actual_return_pct": 1.488,
+          "actual_direction": "上向き",
           "forecast_direction": "中立",
           "direction_match": false,
-          "median_return_error_pct": -1.093,
-          "absolute_median_return_error_pct": 1.093,
-          "median_price_error_pct": 1.091,
+          "median_return_error_pct": 1.448,
+          "absolute_median_return_error_pct": 1.448,
+          "median_price_error_pct": 1.447,
           "range_25_75_hit": false
         },
         "3": {
           "status": "PENDING",
-          "target_date": "2026-12-01",
+          "target_date": "2026-12-02",
           "reason": "NOT_DUE"
         },
         "14": {
           "status": "PENDING",
-          "target_date": "2026-12-16",
+          "target_date": "2026-12-17",
           "reason": "NOT_DUE"
         }
       }
@@ -2577,21 +2557,10 @@
     "method_version": "5.7-candle-4",
     "type": "daily_candlestick",
     "display_trading_days": 60,
-    "latest_ohlc_date": "2026-11-27",
-    "latest_confirmed_date": "2026-11-27",
+    "latest_ohlc_date": "2026-11-30",
+    "latest_confirmed_date": "2026-11-30",
     "lag_calendar_days": 0,
     "candles": [
-      {
-        "date": "2026-08-31",
-        "open": 24117.55,
-        "high": 24128.7,
-        "low": 23993.6,
-        "close": 24080.4,
-        "ma5": 24177.84,
-        "ma25": 24340.92,
-        "ma75": 24018.02,
-        "source": "Tickjournal NIFTY 50 daily YTD"
-      },
       {
         "date": "2026-09-01",
         "open": 24077.55,
@@ -3240,6 +3209,17 @@
         "ma25": 24435.35,
         "ma75": 23797.84,
         "source": "Tickjournal NIFTY 50 daily YTD"
+      },
+      {
+        "date": "2026-11-30",
+        "open": 25785.7,
+        "high": 26150.55,
+        "low": 25729.65,
+        "close": 26150.55,
+        "ma5": 25762.23,
+        "ma25": 24573.87,
+        "ma75": 23818.73,
+        "source": "NSE official daily index CSV"
       }
     ],
     "source_reports": [
@@ -3248,6 +3228,12 @@
         "status": "ok",
         "rows": 224,
         "last_date": "2026-11-27"
+      },
+      {
+        "source": "NSE official daily index CSV",
+        "status": "ok",
+        "rows": 1,
+        "last_date": "2026-11-30"
       }
     ],
     "quality": {
@@ -3264,22 +3250,22 @@
     "symbol": "JPY=X",
     "provider_symbol": "USD-JPY",
     "provider": "Google Finance",
-    "price": 159.4835,
-    "as_of_jst": "2026-11-30T13:55+09:00",
+    "price": 159.707,
+    "as_of_jst": "2026-12-01T01:14+09:00",
     "change_5d_pct": null
   },
   "inrjpy": {
     "symbol": "INR/JPY",
     "provider": "Derived: USD/JPY ÷ USD/INR",
-    "price": 1.71944,
-    "as_of_jst": "2026-11-30T13:55+09:00",
+    "price": 1.72839,
+    "as_of_jst": "2026-12-01T01:14+09:00",
     "change_5d_pct": null,
     "basis": "円換算参考。2つの為替レートのうち古い時刻を基準時刻として表示。"
   },
   "yen_effect": {
     "available": false,
     "horizon": "5営業日概算",
-    "stock_return_pct": 0.36,
+    "stock_return_pct": 1.36,
     "fx_return_pct": null,
     "combined_return_pct": null,
     "fx_contribution_pt": null,
@@ -3294,18 +3280,18 @@
   "execution_plan": {
     "version": "5.8-execution-2",
     "basis_date": "2026-11-30",
-    "generated_at_jst": "2026-11-30T14:04:54+09:00",
+    "generated_at_jst": "2026-12-01T01:16:59+09:00",
     "market_stage_code": "SELL_CAUTION",
     "market_stage_label": "売り・過熱注意",
-    "decision_gate_allow_rule": true,
+    "decision_gate_allow_rule": false,
     "mode": "decision_support",
     "qualification": {
       "market_conditions": "各段階のstatusは市場条件のみ",
-      "data_quality": "OK",
-      "decision_eligible": true,
-      "final_status": "REQUIRES_PERSONAL_CONFIRMATION",
+      "data_quality": "PARTIAL",
+      "decision_eligible": false,
+      "final_status": "HOLD",
       "reasons": [
-        "NIFTY判断データは最新状態です。"
+        "通常取引時間中ではないため、第1弾購入ルールは自動確定しません。"
       ],
       "personal_progress": "NOT_INCLUDED",
       "allocation": "NOT_INCLUDED",
@@ -3324,7 +3310,7 @@
             "label": "NIFTY 25,700～25,800 回復",
             "state": "met",
             "met": true,
-            "detail": "現在 25,844 / MA5 25,701を100pt幅で丸めた回復ゾーン",
+            "detail": "現在 26,151 / MA5 25,762を100pt幅で丸めた回復ゾーン",
             "source": "NIFTY/MA5"
           },
           {
@@ -3332,7 +3318,7 @@
             "label": "USD/INR 96未満",
             "state": "met",
             "met": true,
-            "detail": "現在 92.7530",
+            "detail": "現在 92.4022",
             "source": "USD/INR"
           },
           {
@@ -3348,16 +3334,16 @@
       {
         "stage": 2,
         "label": "第2弾・短期反転",
-        "status": "WAIT",
-        "next_condition": "MACD改善",
-        "hold_reason": "未達：MACD改善",
+        "status": "READY",
+        "next_condition": "条件充足",
+        "hold_reason": "表示条件はすべて充足",
         "conditions": [
           {
             "key": "above_ma5",
             "label": "5日線回復",
             "state": "met",
             "met": true,
-            "detail": "現在 25,844 / MA5 25,701",
+            "detail": "現在 26,151 / MA5 25,762",
             "source": "NIFTY technical"
           },
           {
@@ -3365,15 +3351,15 @@
             "label": "RSI改善",
             "state": "met",
             "met": true,
-            "detail": "65.5 → 68.1",
+            "detail": "65.5 → 70.9",
             "source": "NIFTY RSI14"
           },
           {
             "key": "macd_improving",
             "label": "MACD改善",
-            "state": "pending",
-            "met": false,
-            "detail": "Hist +20.51 → +10.27",
+            "state": "met",
+            "met": true,
+            "detail": "Hist +20.51 → +29.84",
             "source": "NIFTY MACD histogram"
           }
         ]
@@ -3390,7 +3376,7 @@
             "label": "25日線回復",
             "state": "met",
             "met": true,
-            "detail": "現在 25,844 / MA25 24,657",
+            "detail": "現在 26,151 / MA25 24,669",
             "source": "NIFTY technical"
           },
           {
@@ -3398,7 +3384,7 @@
             "label": "5日線維持",
             "state": "met",
             "met": true,
-            "detail": "現在 25,844 / MA5 25,701",
+            "detail": "現在 26,151 / MA5 25,762",
             "source": "NIFTY technical"
           },
           {
@@ -3406,7 +3392,7 @@
             "label": "MACDヒストグラム0以上",
             "state": "met",
             "met": true,
-            "detail": "Hist +10.27",
+            "detail": "Hist +29.84",
             "source": "NIFTY MACD histogram"
           }
         ]
@@ -3423,22 +3409,17 @@
   },
   "acquisition_status": {
     "version": "acquisition-status-1",
-    "date_jst": "2026-11-30",
-    "code": "CAPTURED",
-    "label": "取得済み",
-    "detail": "14:00代表値を保存済み（外部冗長）。",
+    "date_jst": "2026-12-01",
+    "code": "WAITING_WINDOW",
+    "label": "取得前",
+    "detail": "14:00定点の保存時間帯前です。",
     "window_jst": "13:45-14:20",
     "record_count": 36,
-    "same_date_row_count": 1,
-    "selected_price_as_of_jst": "2026-11-30T13:54:00+09:00",
-    "selected_generated_at_jst": "2026-11-30T14:04:54+09:00",
-    "selection_quality": "GOOD",
-    "capture_origin": {
-      "code": "EXTERNAL_TRIGGER",
-      "label": "外部冗長",
-      "event": "workflow_dispatch",
-      "schedule_expression": null
-    },
+    "same_date_row_count": 0,
+    "selected_price_as_of_jst": null,
+    "selected_generated_at_jst": null,
+    "selection_quality": null,
+    "capture_origin": null,
     "synthetic_backfill": false,
     "affects_trading_rules": false,
     "principle": "14:00定点取得の運用状態のみ。売買条件・データ品質ゲートには接続しません。"

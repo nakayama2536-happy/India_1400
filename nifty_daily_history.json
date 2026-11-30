@@ -2,8 +2,8 @@
   "schema_version": 1,
   "index": "NIFTY 50",
   "basis": "Official NSE price-index daily close cache for technicals/backtests",
-  "source": "Tickjournal recent-history bridge",
-  "updated_at_jst": "2026-11-30T14:05:00+09:00",
+  "source": "Tickjournal recent-history bridge + self-maintained Google close",
+  "updated_at_jst": "2026-12-01T01:17:07+09:00",
   "records": [
     {
       "date": "2000-01-03",
@@ -26152,6 +26152,10 @@
     {
       "date": "2026-11-27",
       "close": 25607.2
+    },
+    {
+      "date": "2026-11-30",
+      "close": 26150.55
     }
   ]
 }
