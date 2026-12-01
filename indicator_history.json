@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at_jst": "2026-12-01T14:04:54+09:00",
+  "updated_at_jst": "2026-12-02T08:15:29+09:00",
   "series": {
     "usdinr": [
       {
@@ -380,6 +380,12 @@
         "value": 91.8662,
         "as_of_jst": "2026-12-01T14:01+09:00",
         "provider": "Google Finance"
+      },
+      {
+        "date": "2026-12-02",
+        "value": 92.5052,
+        "as_of_jst": "2026-12-02T08:05+09:00",
+        "provider": "Google Finance"
       }
     ],
     "brent": [
@@ -718,6 +724,12 @@
         "value": 95.82,
         "as_of_jst": "2026-12-01T10:24+09:00",
         "provider": "Google Finance"
+      },
+      {
+        "date": "2026-12-02",
+        "value": 95.82,
+        "as_of_jst": "2026-12-02T00:21+09:00",
+        "provider": "Google Finance"
       }
     ],
     "india_vix": [
@@ -1011,8 +1023,8 @@
       },
       {
         "date": "2026-12-01",
-        "value": 16.08,
-        "as_of_jst": "2026-12-01T14:04+09:00",
+        "value": 15.77,
+        "as_of_jst": "2026-12-01T19:14+09:00",
         "provider": "Google Finance"
       }
     ],
@@ -1463,6 +1475,14 @@
         "as_of_jst": "2026-12-01T13:58+09:00",
         "provider": "Google Finance",
         "recorded_at_jst": "2026-12-01T14:04:54+09:00",
+        "basis": "observed_reference_quote_not_session_close"
+      },
+      {
+        "date": "2026-12-02",
+        "value": 160.778,
+        "as_of_jst": "2026-12-02T08:04+09:00",
+        "provider": "Google Finance",
+        "recorded_at_jst": "2026-12-02T08:15:29+09:00",
         "basis": "observed_reference_quote_not_session_close"
       }
     ]
