@@ -7088,12 +7088,79 @@
           "reason": "NOT_DUE"
         }
       }
+    },
+    {
+      "forecast_id": "2026-12-02",
+      "snapshot_date_jst": "2026-12-02",
+      "generated_at_jst": "2026-12-02T14:05:01+09:00",
+      "price_as_of_jst": "2026-12-02T14:01:00+09:00",
+      "basis_date": "2026-12-02",
+      "basis_price": 25605.95,
+      "basis": "当日暫定テクニカル（同一時点）",
+      "basis_consistency": "OK",
+      "source_history_method_version": "5.3-history-2",
+      "source_forecast_method_version": "4.8-stat-1",
+      "forecast": {
+        "1": {
+          "label": "中立",
+          "median_return_pct": -0.08,
+          "q25_return_pct": -1.05,
+          "q75_return_pct": 0.44,
+          "median_price": 25586.47,
+          "q25_price": 25337.47,
+          "q75_price": 25719.61,
+          "historical_up_share_pct": 47.5,
+          "sample_count": 40,
+          "statistical_reference": "中"
+        },
+        "3": {
+          "label": "中立",
+          "median_return_pct": -0.01,
+          "q25_return_pct": -1.35,
+          "q75_return_pct": 0.8,
+          "median_price": 25603.58,
+          "q25_price": 25261.31,
+          "q75_price": 25811.2,
+          "historical_up_share_pct": 50.0,
+          "sample_count": 40,
+          "statistical_reference": "中"
+        },
+        "14": {
+          "label": "中立",
+          "median_return_pct": 0.38,
+          "q25_return_pct": -1.25,
+          "q75_return_pct": 2.18,
+          "median_price": 25702.61,
+          "q25_price": 25285.82,
+          "q75_price": 26165.06,
+          "historical_up_share_pct": 60.0,
+          "sample_count": 40,
+          "statistical_reference": "中"
+        }
+      },
+      "results": {
+        "1": {
+          "status": "PENDING",
+          "target_date": "2026-12-03",
+          "reason": "NOT_DUE"
+        },
+        "3": {
+          "status": "PENDING",
+          "target_date": "2026-12-07",
+          "reason": "NOT_DUE"
+        },
+        "14": {
+          "status": "PENDING",
+          "target_date": "2026-12-22",
+          "reason": "NOT_DUE"
+        }
+      }
     }
   ],
   "summary": {
     "method_version": "5.6-eval-2",
-    "forecast_count": 34,
-    "pending_count": 14,
+    "forecast_count": 35,
+    "pending_count": 15,
     "horizons": {
       "1": {
         "evaluated_count": 33,
@@ -7127,24 +7194,24 @@
     "evaluation_states": {
       "1": {
         "EVALUATED": 33,
-        "PENDING": 1,
+        "PENDING": 2,
         "MISSING_DATA": 0,
         "UNEVALUABLE": 0
       },
       "3": {
         "EVALUATED": 31,
-        "PENDING": 3,
+        "PENDING": 4,
         "MISSING_DATA": 0,
         "UNEVALUABLE": 0
       },
       "14": {
         "EVALUATED": 20,
-        "PENDING": 14,
+        "PENDING": 15,
         "MISSING_DATA": 0,
         "UNEVALUABLE": 0
       }
     },
-    "history_record_count": 37,
+    "history_record_count": 38,
     "excluded_history_records": [
       {
         "snapshot_date_jst": "2026-10-05",

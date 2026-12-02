@@ -4,8 +4,8 @@
   "market": "INDIA",
   "adapter_status": "PARALLEL_SHADOW",
   "market_state": {
-    "state": "CONFIRMED",
-    "legacy_code": "CONFIRMED"
+    "state": "OPEN",
+    "legacy_code": "LIVE"
   },
   "incident": {
     "level": "WARNING",
@@ -19,32 +19,22 @@
   },
   "decision": {
     "mode": "SHADOW",
-    "phase": null,
-    "eligibility": "NOT_ELIGIBLE",
-    "strategy_action": "SELL_CAUTION",
+    "phase": "PREVIEW",
+    "eligibility": "ELIGIBLE",
+    "strategy_action": "WAIT",
     "reason_summary": [
-      "○ 5日線回復：25893 / MA5 25871",
-      "○ 25日線回復：25893 / MA25 24795",
-      "△ RSI高位：RSI 65.6",
-      "△ MACD悪化：Hist +29.84 → +12.15"
+      "○ 25日線回復：25606 / MA25 24909",
+      "△ MACD悪化：Hist +12.15 → -23.50",
+      "△ 5日線割れ：25606 / MA5 25828"
     ],
     "passed_conditions": [
-      {
-        "id": "above_ma5",
-        "category": "TECHNICAL",
-        "label": "5日線回復",
-        "status": "PASS",
-        "impact": "POSITIVE",
-        "observed": "25893 / MA5 25871",
-        "source_group": "buy_condition"
-      },
       {
         "id": "above_ma25",
         "category": "TECHNICAL",
         "label": "25日線回復",
         "status": "PASS",
         "impact": "POSITIVE",
-        "observed": "25893 / MA25 24795",
+        "observed": "25606 / MA25 24909",
         "source_group": "buy_condition"
       }
     ],
@@ -55,7 +45,7 @@
         "label": "調整・低位",
         "status": "PENDING",
         "impact": "NEUTRAL",
-        "observed": "RSI 65.6 / 25日線乖離 +4.4%",
+        "observed": "RSI 60.3 / 25日線乖離 +2.8%",
         "source_group": "buy_condition"
       },
       {
@@ -64,7 +54,7 @@
         "label": "RSI改善",
         "status": "PENDING",
         "impact": "NEUTRAL",
-        "observed": "70.9 → 65.6",
+        "observed": "65.6 → 60.3",
         "source_group": "buy_condition"
       },
       {
@@ -73,27 +63,36 @@
         "label": "MACD改善",
         "status": "PENDING",
         "impact": "NEUTRAL",
-        "observed": "Hist +29.84 → +12.15",
+        "observed": "Hist +12.15 → -23.50",
+        "source_group": "buy_condition"
+      },
+      {
+        "id": "above_ma5",
+        "category": "TECHNICAL",
+        "label": "5日線回復",
+        "status": "PENDING",
+        "impact": "NEUTRAL",
+        "observed": "25606 / MA5 25828",
         "source_group": "buy_condition"
       }
     ],
     "risk_conditions": [
-      {
-        "id": "rsi_high",
-        "category": "TECHNICAL",
-        "label": "RSI高位",
-        "status": "WARN",
-        "impact": "NEGATIVE",
-        "observed": "RSI 65.6",
-        "source_group": "sell_condition"
-      },
       {
         "id": "macd_worsening",
         "category": "TECHNICAL",
         "label": "MACD悪化",
         "status": "WARN",
         "impact": "NEGATIVE",
-        "observed": "Hist +29.84 → +12.15",
+        "observed": "Hist +12.15 → -23.50",
+        "source_group": "sell_condition"
+      },
+      {
+        "id": "below_ma5",
+        "category": "TECHNICAL",
+        "label": "5日線割れ",
+        "status": "WARN",
+        "impact": "NEGATIVE",
+        "observed": "25606 / MA5 25828",
         "source_group": "sell_condition"
       }
     ],
@@ -101,18 +100,18 @@
     "change_conditions": []
   },
   "timestamps": {
-    "market_as_of": "2026-12-01T19:01+09:00",
-    "fetched_at": "2026-12-02T08:37:26+09:00",
-    "calculated_at": "2026-12-02T08:37:26+09:00"
+    "market_as_of": "2026-12-02T14:01+09:00",
+    "fetched_at": "2026-12-02T14:05:01+09:00",
+    "calculated_at": "2026-12-02T14:05:01+09:00"
   },
   "market_specific": {
-    "strategy_stage": "SELL_CAUTION",
-    "strategy_stage_label": "売り・過熱注意",
-    "decision_gate": "HOLD",
-    "buy_condition_count": 2,
+    "strategy_stage": "WAIT",
+    "strategy_stage_label": "待機",
+    "decision_gate": "READY",
+    "buy_condition_count": 1,
     "buy_condition_total": 5,
     "sell_condition_count": 2,
     "sell_condition_total": 4,
-    "external_data_state": "OK"
+    "external_data_state": "PARTIAL"
   }
 }
