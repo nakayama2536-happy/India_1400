@@ -23,9 +23,9 @@
     "eligibility": "ELIGIBLE",
     "strategy_action": "WAIT",
     "reason_summary": [
-      "○ 25日線回復：25596 / MA25 24909",
-      "△ MACD悪化：Hist +12.15 → -24.10",
-      "△ 5日線割れ：25596 / MA5 25826"
+      "○ 25日線回復：25593 / MA25 24909",
+      "△ MACD悪化：Hist +12.15 → -24.34",
+      "△ 5日線割れ：25593 / MA5 25826"
     ],
     "passed_conditions": [
       {
@@ -34,7 +34,7 @@
         "label": "25日線回復",
         "status": "PASS",
         "impact": "POSITIVE",
-        "observed": "25596 / MA25 24909",
+        "observed": "25593 / MA25 24909",
         "source_group": "buy_condition"
       }
     ],
@@ -45,7 +45,7 @@
         "label": "調整・低位",
         "status": "PENDING",
         "impact": "NEUTRAL",
-        "observed": "RSI 60.1 / 25日線乖離 +2.8%",
+        "observed": "RSI 60.0 / 25日線乖離 +2.8%",
         "source_group": "buy_condition"
       },
       {
@@ -54,7 +54,7 @@
         "label": "RSI改善",
         "status": "PENDING",
         "impact": "NEUTRAL",
-        "observed": "65.6 → 60.1",
+        "observed": "65.6 → 60.0",
         "source_group": "buy_condition"
       },
       {
@@ -63,7 +63,7 @@
         "label": "MACD改善",
         "status": "PENDING",
         "impact": "NEUTRAL",
-        "observed": "Hist +12.15 → -24.10",
+        "observed": "Hist +12.15 → -24.34",
         "source_group": "buy_condition"
       },
       {
@@ -72,7 +72,7 @@
         "label": "5日線回復",
         "status": "PENDING",
         "impact": "NEUTRAL",
-        "observed": "25596 / MA5 25826",
+        "observed": "25593 / MA5 25826",
         "source_group": "buy_condition"
       }
     ],
@@ -83,7 +83,7 @@
         "label": "MACD悪化",
         "status": "WARN",
         "impact": "NEGATIVE",
-        "observed": "Hist +12.15 → -24.10",
+        "observed": "Hist +12.15 → -24.34",
         "source_group": "sell_condition"
       },
       {
@@ -92,7 +92,7 @@
         "label": "5日線割れ",
         "status": "WARN",
         "impact": "NEGATIVE",
-        "observed": "25596 / MA5 25826",
+        "observed": "25593 / MA5 25826",
         "source_group": "sell_condition"
       }
     ],
@@ -100,9 +100,9 @@
     "change_conditions": []
   },
   "timestamps": {
-    "market_as_of": "2026-12-03T13:50+09:00",
-    "fetched_at": "2026-12-03T14:01:34+09:00",
-    "calculated_at": "2026-12-03T14:01:34+09:00"
+    "market_as_of": "2026-12-03T13:54+09:00",
+    "fetched_at": "2026-12-03T14:04:48+09:00",
+    "calculated_at": "2026-12-03T14:04:48+09:00"
   },
   "market_specific": {
     "strategy_stage": "WAIT",
