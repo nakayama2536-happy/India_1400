@@ -2760,12 +2760,6 @@
       "status": "ok",
       "rows": 229,
       "last_date": "2026-12-04"
-    },
-    {
-      "source": "NSE official daily index CSV",
-      "status": "ok",
-      "rows": 1,
-      "last_date": "2026-12-07"
     }
   ]
 }
