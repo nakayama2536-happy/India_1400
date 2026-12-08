@@ -1,6 +1,6 @@
 {
-  "generated_at_utc": "2026-12-07T16:46:56+00:00",
-  "generated_at_jst": "2026-12-08T01:46:56+09:00",
+  "generated_at_utc": "2026-12-08T00:01:57+00:00",
+  "generated_at_jst": "2026-12-08T09:01:57+09:00",
   "status": "ok",
   "source": "Zero-cost provider priority: NIFTY current=Google Finance; NIFTY daily history=persistent local cache seeded from public GitHub mirrors + Tickjournal recent bridge, then self-maintained from Google previous/post-close values; official NSE sources are validation/gap-fill; USD/INR=Twelve Data free FX -> Google Finance; Brent=Google Finance; Yahoo Finance last-resort",
   "nifty": {
@@ -39,16 +39,16 @@
     "symbol": "INR=X",
     "provider_symbol": "USD-INR",
     "provider": "Google Finance",
-    "price": 92.73,
-    "as_of_jst": "2026-12-08T01:45+09:00",
+    "price": 92.7276,
+    "as_of_jst": "2026-12-08T08:02+09:00",
     "change_5d_pct": null
   },
   "brent": {
     "symbol": "BZ=F",
     "provider_symbol": "BZW00:NYMEX",
     "provider": "Google Finance",
-    "price": 89.05,
-    "as_of_jst": "2026-12-08T01:15+09:00",
+    "price": 87.27,
+    "as_of_jst": "2026-12-08T08:15+09:00",
     "change_5d_pct": null,
     "formal_5d": {
       "code": "UNKNOWN",
@@ -715,7 +715,7 @@
         "provider": "Google Finance + NSE Indices",
         "provider_symbol": "NIFTY_50:INDEXNSE",
         "as_of_jst": "2026-12-07T19:11+09:00",
-        "age_minutes": 395.9,
+        "age_minutes": 831.0,
         "error": null
       },
       "usdinr": {
@@ -724,8 +724,8 @@
         "fetched_this_run": true,
         "provider": "Google Finance",
         "provider_symbol": "USD-INR",
-        "as_of_jst": "2026-12-08T01:45+09:00",
-        "age_minutes": 1.9,
+        "as_of_jst": "2026-12-08T08:02+09:00",
+        "age_minutes": 60.0,
         "error": null
       },
       "brent": {
@@ -734,8 +734,8 @@
         "fetched_this_run": true,
         "provider": "Google Finance",
         "provider_symbol": "BZW00:NYMEX",
-        "as_of_jst": "2026-12-08T01:15+09:00",
-        "age_minutes": 31.9,
+        "as_of_jst": "2026-12-08T08:15+09:00",
+        "age_minutes": 47.0,
         "error": null
       }
     },
@@ -760,16 +760,16 @@
         "delta_pct": 0.927
       },
       "usdinr": {
-        "current": 92.73,
+        "current": 92.7276,
         "previous": 92.8162,
-        "delta": -0.0862,
-        "delta_pct": -0.093
+        "delta": -0.0886,
+        "delta_pct": -0.095
       },
       "brent": {
-        "current": 89.05,
+        "current": 87.27,
         "previous": 89.45,
-        "delta": -0.4,
-        "delta_pct": -0.447
+        "delta": -2.18,
+        "delta_pct": -2.437
       },
       "rsi14_confirmed": {
         "current": 64.42,
@@ -852,7 +852,7 @@
     "usdinr": {
       "status": "fresh",
       "fetched_this_run": true,
-      "as_of_jst": "2026-12-08T01:45+09:00",
+      "as_of_jst": "2026-12-08T08:02+09:00",
       "provider": "Google Finance",
       "provider_symbol": "USD-INR",
       "error": null
@@ -860,7 +860,7 @@
     "usdjpy": {
       "status": "fresh",
       "fetched_this_run": true,
-      "as_of_jst": "2026-12-08T01:40+09:00",
+      "as_of_jst": "2026-12-08T08:54+09:00",
       "provider": "Google Finance",
       "provider_symbol": "USD-JPY",
       "error": null
@@ -868,7 +868,7 @@
     "brent": {
       "status": "fresh",
       "fetched_this_run": true,
-      "as_of_jst": "2026-12-08T01:15+09:00",
+      "as_of_jst": "2026-12-08T08:15+09:00",
       "provider": "Google Finance",
       "provider_symbol": "BZW00:NYMEX",
       "error": null
@@ -895,15 +895,15 @@
           "invalid_or_duplicate_count": 0,
           "first_date": "2026-09-20",
           "latest_date": "2026-12-08",
-          "latest_as_of_jst": "2026-12-08T01:45:00+09:00",
-          "observed_reference_change_5obs_pct": -0.4567,
+          "latest_as_of_jst": "2026-12-08T08:02:00+09:00",
+          "observed_reference_change_5obs_pct": -0.4592,
           "reference_window": {
             "start_date": "2026-12-02",
             "start_as_of_jst": "2026-12-02T17:09:00+09:00",
             "start_value": 93.1554,
             "end_date": "2026-12-08",
-            "end_as_of_jst": "2026-12-08T01:45:00+09:00",
-            "end_value": 92.73,
+            "end_as_of_jst": "2026-12-08T08:02:00+09:00",
+            "end_value": 92.7276,
             "observation_count": 6
           },
           "ready_for_5obs_reference": true,
@@ -917,15 +917,15 @@
           "invalid_or_duplicate_count": 0,
           "first_date": "2026-09-29",
           "latest_date": "2026-12-08",
-          "latest_as_of_jst": "2026-12-08T01:40:00+09:00",
-          "observed_reference_change_5obs_pct": -0.3744,
+          "latest_as_of_jst": "2026-12-08T08:54:00+09:00",
+          "observed_reference_change_5obs_pct": -0.3961,
           "reference_window": {
             "start_date": "2026-12-02",
             "start_as_of_jst": "2026-12-02T17:14:00+09:00",
             "start_value": 160.943,
             "end_date": "2026-12-08",
-            "end_as_of_jst": "2026-12-08T01:40:00+09:00",
-            "end_value": 160.3405,
+            "end_as_of_jst": "2026-12-08T08:54:00+09:00",
+            "end_value": 160.3055,
             "observation_count": 6
           },
           "ready_for_5obs_reference": true,
@@ -939,15 +939,15 @@
           "invalid_or_duplicate_count": 0,
           "first_date": "2026-09-19",
           "latest_date": "2026-12-08",
-          "latest_as_of_jst": "2026-12-08T01:15:00+09:00",
-          "observed_reference_change_5obs_pct": -7.0653,
+          "latest_as_of_jst": "2026-12-08T08:15:00+09:00",
+          "observed_reference_change_5obs_pct": -8.923,
           "reference_window": {
             "start_date": "2026-12-02",
             "start_as_of_jst": "2026-12-02T00:21:00+09:00",
             "start_value": 95.82,
             "end_date": "2026-12-08",
-            "end_as_of_jst": "2026-12-08T01:15:00+09:00",
-            "end_value": 89.05,
+            "end_as_of_jst": "2026-12-08T08:15:00+09:00",
+            "end_value": 87.27,
             "observation_count": 6
           },
           "ready_for_5obs_reference": true,
@@ -991,7 +991,7 @@
     "execution_plan_version": "5.8-execution-2"
   },
   "data_lineage": {
-    "fetched_at_jst": "2026-12-08T01:46:56+09:00",
+    "fetched_at_jst": "2026-12-08T09:01:57+09:00",
     "market_open": false,
     "market_state": "PREVIOUS_SESSION",
     "calendar_source": "NSE 2026 holiday calendar",
@@ -1002,8 +1002,8 @@
         "source": "Google Finance + NSE Indices",
         "provider_symbol": "NIFTY_50:INDEXNSE",
         "quote_time_jst": "2026-12-07T19:11+09:00",
-        "fetched_at_jst": "2026-12-08T01:46:56+09:00",
-        "data_age_minutes": 395.9,
+        "fetched_at_jst": "2026-12-08T09:01:57+09:00",
+        "data_age_minutes": 831.0,
         "status": "fresh",
         "fallback_used": false,
         "provisional": false,
@@ -1012,9 +1012,9 @@
       "usdinr": {
         "source": "Google Finance",
         "provider_symbol": "USD-INR",
-        "quote_time_jst": "2026-12-08T01:45+09:00",
-        "fetched_at_jst": "2026-12-08T01:46:56+09:00",
-        "data_age_minutes": 1.9,
+        "quote_time_jst": "2026-12-08T08:02+09:00",
+        "fetched_at_jst": "2026-12-08T09:01:57+09:00",
+        "data_age_minutes": 60.0,
         "status": "fresh",
         "fallback_used": false,
         "provisional": false,
@@ -1023,9 +1023,9 @@
       "brent": {
         "source": "Google Finance",
         "provider_symbol": "BZW00:NYMEX",
-        "quote_time_jst": "2026-12-08T01:15+09:00",
-        "fetched_at_jst": "2026-12-08T01:46:56+09:00",
-        "data_age_minutes": 31.9,
+        "quote_time_jst": "2026-12-08T08:15+09:00",
+        "fetched_at_jst": "2026-12-08T09:01:57+09:00",
+        "data_age_minutes": 47.0,
         "status": "fresh",
         "fallback_used": false,
         "provisional": false,
@@ -1850,8 +1850,8 @@
         },
         {
           "date": "2026-12-08",
-          "value": 92.73,
-          "as_of_jst": "2026-12-08T01:45+09:00",
+          "value": 92.7276,
+          "as_of_jst": "2026-12-08T08:02+09:00",
           "provider": "Google Finance"
         }
       ],
@@ -2032,8 +2032,8 @@
         },
         {
           "date": "2026-12-08",
-          "value": 89.05,
-          "as_of_jst": "2026-12-08T01:15+09:00",
+          "value": 87.27,
+          "as_of_jst": "2026-12-08T08:15+09:00",
           "provider": "Google Finance"
         }
       ],
@@ -2235,13 +2235,13 @@
   },
   "reference_data": {
     "version": "5.1-ref-2",
-    "generated_at_jst": "2026-12-08T01:46:56+09:00",
+    "generated_at_jst": "2026-12-08T09:01:57+09:00",
     "items": [
       {
         "key": "generated",
         "label": "判定生成",
         "role": "生成時刻",
-        "as_of_jst": "2026-12-08T01:46:56+09:00",
+        "as_of_jst": "2026-12-08T09:01:57+09:00",
         "date": null,
         "provider": "GitHub Actions",
         "age_minutes": 0,
@@ -2257,7 +2257,7 @@
         "as_of_jst": "2026-12-07T19:11+09:00",
         "date": null,
         "provider": "Google Finance + NSE Indices",
-        "age_minutes": 395,
+        "age_minutes": 830,
         "freshness": "参考",
         "basis": "現在値",
         "freshness_code": "REFERENCE",
@@ -2280,36 +2280,36 @@
         "key": "usdinr",
         "label": "USD/INR",
         "role": "外部参考",
-        "as_of_jst": "2026-12-08T01:45+09:00",
+        "as_of_jst": "2026-12-08T08:02+09:00",
         "date": null,
         "provider": "Google Finance",
-        "age_minutes": 1,
+        "age_minutes": 59,
         "freshness": "最新",
         "basis": null,
         "freshness_code": "LATEST",
-        "status_note": "1分前"
+        "status_note": "59分前"
       },
       {
         "key": "usdjpy",
         "label": "USD/JPY",
         "role": "円換算参考",
-        "as_of_jst": "2026-12-08T01:40+09:00",
+        "as_of_jst": "2026-12-08T08:54+09:00",
         "date": null,
         "provider": "Google Finance",
-        "age_minutes": 6,
+        "age_minutes": 7,
         "freshness": "最新",
         "basis": null,
         "freshness_code": "LATEST",
-        "status_note": "6分前"
+        "status_note": "7分前"
       },
       {
         "key": "inrjpy",
         "label": "INR/JPY",
         "role": "円換算参考",
-        "as_of_jst": "2026-12-08T01:40+09:00",
+        "as_of_jst": "2026-12-08T08:02+09:00",
         "date": null,
         "provider": "Derived: USD/JPY ÷ USD/INR",
-        "age_minutes": 6,
+        "age_minutes": 59,
         "freshness": "最新",
         "basis": "円換算参考。2つの為替レートのうち古い時刻を基準時刻として表示。",
         "freshness_code": "LATEST",
@@ -2319,14 +2319,14 @@
         "key": "brent",
         "label": "Brent",
         "role": "外部参考",
-        "as_of_jst": "2026-12-08T01:15+09:00",
+        "as_of_jst": "2026-12-08T08:15+09:00",
         "date": null,
         "provider": "Google Finance",
-        "age_minutes": 31,
+        "age_minutes": 46,
         "freshness": "最新",
         "basis": null,
         "freshness_code": "LATEST",
-        "status_note": "31分前"
+        "status_note": "46分前"
       },
       {
         "key": "india_vix",
@@ -2335,11 +2335,11 @@
         "as_of_jst": "2026-12-07T19:14+09:00",
         "date": null,
         "provider": "Google Finance",
-        "age_minutes": 392,
-        "freshness": "参考",
+        "age_minutes": 827,
+        "freshness": "古い",
         "basis": null,
-        "freshness_code": "REFERENCE",
-        "status_note": "392分前"
+        "freshness_code": "STALE",
+        "status_note": "827分前"
       }
     ],
     "note": "時刻はすべてJST。NIFTYを判断主体、USD/JPY・INR/JPYを円換算参考、USD/INR・原油・VIXを外部参考として表示します。",
@@ -2422,17 +2422,17 @@
       "usdinr": {
         "code": "LATEST",
         "label": "最新",
-        "note": "1分前"
+        "note": "59分前"
       },
       "usdjpy": {
         "code": "LATEST",
         "label": "最新",
-        "note": "6分前"
+        "note": "7分前"
       },
       "brent": {
         "code": "LATEST",
         "label": "最新",
-        "note": "31分前"
+        "note": "46分前"
       },
       "inrjpy": {
         "code": "LATEST",
@@ -2440,9 +2440,9 @@
         "note": "USD/JPY ÷ USD/INR"
       },
       "india_vix": {
-        "code": "REFERENCE",
-        "label": "参考",
-        "note": "392分前"
+        "code": "STALE",
+        "label": "古い",
+        "note": "827分前"
       }
     },
     "principle": "NIFTY判断主体、円換算FX、その他外部参考を分離し、最新・参考・古い・利用不可の4分類で表示。"
@@ -3238,15 +3238,15 @@
     "symbol": "JPY=X",
     "provider_symbol": "USD-JPY",
     "provider": "Google Finance",
-    "price": 160.3405,
-    "as_of_jst": "2026-12-08T01:40+09:00",
+    "price": 160.3055,
+    "as_of_jst": "2026-12-08T08:54+09:00",
     "change_5d_pct": null
   },
   "inrjpy": {
     "symbol": "INR/JPY",
     "provider": "Derived: USD/JPY ÷ USD/INR",
-    "price": 1.72911,
-    "as_of_jst": "2026-12-08T01:40+09:00",
+    "price": 1.72878,
+    "as_of_jst": "2026-12-08T08:02+09:00",
     "change_5d_pct": null,
     "basis": "円換算参考。2つの為替レートのうち古い時刻を基準時刻として表示。"
   },
@@ -3268,7 +3268,7 @@
   "execution_plan": {
     "version": "5.8-execution-2",
     "basis_date": "2026-12-07",
-    "generated_at_jst": "2026-12-08T01:46:56+09:00",
+    "generated_at_jst": "2026-12-08T09:01:57+09:00",
     "market_stage_code": "TRANCHE2",
     "market_stage_label": "第2弾相当・短期反転",
     "decision_gate_allow_rule": false,
@@ -3290,8 +3290,8 @@
         "stage": 1,
         "label": "第1弾・反転初期",
         "status": "CHECK",
-        "next_condition": "Brent低下",
-        "hold_reason": "未確認：Brent低下",
+        "next_condition": "USD/INR 96未満",
+        "hold_reason": "未確認：USD/INR 96未満 / Brent低下",
         "conditions": [
           {
             "key": "nifty_recovery_zone",
@@ -3304,9 +3304,9 @@
           {
             "key": "usdinr_below_96",
             "label": "USD/INR 96未満",
-            "state": "met",
-            "met": true,
-            "detail": "現在 92.7300",
+            "state": "unknown",
+            "met": null,
+            "detail": "為替データ不足",
             "source": "USD/INR"
           },
           {
