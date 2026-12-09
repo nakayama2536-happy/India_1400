@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at_jst": "2026-12-10T03:31:54+09:00",
+  "updated_at_jst": "2026-12-10T03:45:12+09:00",
   "series": {
     "usdinr": [
       {
@@ -425,8 +425,8 @@
       },
       {
         "date": "2026-12-10",
-        "value": 92.5955,
-        "as_of_jst": "2026-12-10T03:28+09:00",
+        "value": 92.5845,
+        "as_of_jst": "2026-12-10T03:33+09:00",
         "provider": "Google Finance"
       }
     ],
@@ -1655,10 +1655,10 @@
       },
       {
         "date": "2026-12-10",
-        "value": 161.2605,
-        "as_of_jst": "2026-12-10T03:25+09:00",
+        "value": 161.3125,
+        "as_of_jst": "2026-12-10T03:43+09:00",
         "provider": "Google Finance",
-        "recorded_at_jst": "2026-12-10T03:31:54+09:00",
+        "recorded_at_jst": "2026-12-10T03:45:12+09:00",
         "basis": "observed_reference_quote_not_session_close"
       }
     ]
