@@ -4,56 +4,37 @@
   "market": "INDIA",
   "adapter_status": "PARALLEL_SHADOW",
   "market_state": {
-    "state": "CONFIRMED",
-    "legacy_code": "CONFIRMED"
+    "state": "OPEN",
+    "legacy_code": "LIVE"
   },
   "incident": {
-    "level": "WARNING",
+    "level": "NORMAL",
     "error_codes": []
   },
   "data_quality": {
-    "data_state": "PARTIAL",
-    "qc_state": "WARN",
+    "data_state": "FRESH",
+    "qc_state": "PASS",
     "completeness_pct": null,
-    "legacy_quality_code": "PARTIAL"
+    "legacy_quality_code": "OK"
   },
   "decision": {
     "mode": "SHADOW",
-    "phase": null,
-    "eligibility": "NOT_ELIGIBLE",
+    "phase": "PREVIEW",
+    "eligibility": "ELIGIBLE",
     "strategy_action": "WAIT",
     "reason_summary": [
-      "○ RSI改善：64.6 → 65.0",
-      "○ 5日線回復：25963 / MA5 25833",
-      "○ 25日線回復：25963 / MA25 25441",
-      "△ MACD悪化：Hist -58.78 → -58.85"
+      "○ 25日線回復：25873 / MA25 25517",
+      "△ MACD悪化：Hist -58.85 → -66.45",
+      "△ 5日線割れ：25873 / MA5 25878"
     ],
     "passed_conditions": [
-      {
-        "id": "rsi_improving",
-        "category": "TECHNICAL",
-        "label": "RSI改善",
-        "status": "PASS",
-        "impact": "POSITIVE",
-        "observed": "64.6 → 65.0",
-        "source_group": "buy_condition"
-      },
-      {
-        "id": "above_ma5",
-        "category": "TECHNICAL",
-        "label": "5日線回復",
-        "status": "PASS",
-        "impact": "POSITIVE",
-        "observed": "25963 / MA5 25833",
-        "source_group": "buy_condition"
-      },
       {
         "id": "above_ma25",
         "category": "TECHNICAL",
         "label": "25日線回復",
         "status": "PASS",
         "impact": "POSITIVE",
-        "observed": "25963 / MA25 25441",
+        "observed": "25873 / MA25 25517",
         "source_group": "buy_condition"
       }
     ],
@@ -64,7 +45,16 @@
         "label": "調整・低位",
         "status": "PENDING",
         "impact": "NEUTRAL",
-        "observed": "RSI 65.0 / 25日線乖離 +2.0%",
+        "observed": "RSI 62.7 / 25日線乖離 +1.4%",
+        "source_group": "buy_condition"
+      },
+      {
+        "id": "rsi_improving",
+        "category": "TECHNICAL",
+        "label": "RSI改善",
+        "status": "PENDING",
+        "impact": "NEUTRAL",
+        "observed": "65.0 → 62.7",
         "source_group": "buy_condition"
       },
       {
@@ -73,7 +63,16 @@
         "label": "MACD改善",
         "status": "PENDING",
         "impact": "NEUTRAL",
-        "observed": "Hist -58.78 → -58.85",
+        "observed": "Hist -58.85 → -66.45",
+        "source_group": "buy_condition"
+      },
+      {
+        "id": "above_ma5",
+        "category": "TECHNICAL",
+        "label": "5日線回復",
+        "status": "PENDING",
+        "impact": "NEUTRAL",
+        "observed": "25873 / MA5 25878",
         "source_group": "buy_condition"
       }
     ],
@@ -84,7 +83,16 @@
         "label": "MACD悪化",
         "status": "WARN",
         "impact": "NEGATIVE",
-        "observed": "Hist -58.78 → -58.85",
+        "observed": "Hist -58.85 → -66.45",
+        "source_group": "sell_condition"
+      },
+      {
+        "id": "below_ma5",
+        "category": "TECHNICAL",
+        "label": "5日線割れ",
+        "status": "WARN",
+        "impact": "NEGATIVE",
+        "observed": "25873 / MA5 25878",
         "source_group": "sell_condition"
       }
     ],
@@ -92,17 +100,17 @@
     "change_conditions": []
   },
   "timestamps": {
-    "market_as_of": "2026-12-09T19:11+09:00",
-    "fetched_at": "2026-12-10T10:06:07+09:00",
-    "calculated_at": "2026-12-10T10:06:07+09:00"
+    "market_as_of": "2026-12-10T13:59+09:00",
+    "fetched_at": "2026-12-10T14:04:37+09:00",
+    "calculated_at": "2026-12-10T14:04:37+09:00"
   },
   "market_specific": {
     "strategy_stage": "WAIT",
     "strategy_stage_label": "待機",
-    "decision_gate": "HOLD",
-    "buy_condition_count": 3,
+    "decision_gate": "READY",
+    "buy_condition_count": 1,
     "buy_condition_total": 5,
-    "sell_condition_count": 1,
+    "sell_condition_count": 2,
     "sell_condition_total": 4,
     "external_data_state": "OK"
   }
