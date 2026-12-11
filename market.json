@@ -1,7 +1,7 @@
 {
-  "generated_at_utc": "2026-12-11T21:31:22+00:00",
-  "generated_at_jst": "2026-12-12T06:31:22+09:00",
-  "status": "ok",
+  "generated_at_utc": "2026-12-11T21:49:32+00:00",
+  "generated_at_jst": "2026-12-12T06:49:32+09:00",
+  "status": "partial",
   "source": "Zero-cost provider priority: NIFTY current=Google Finance; NIFTY daily history=persistent local cache seeded from public GitHub mirrors + Tickjournal recent bridge, then self-maintained from Google previous/post-close values; official NSE sources are validation/gap-fill; USD/INR=Twelve Data free FX -> Google Finance; Brent=Google Finance; Yahoo Finance last-resort",
   "nifty": {
     "symbol": "^NSEI",
@@ -53,12 +53,15 @@
     "formal_5d": {
       "code": "UNKNOWN",
       "change_pct": null,
-      "reason": "NO_VERIFIED_SETTLEMENT_HISTORY",
+      "reason": "CURRENT_QUOTE_NOT_ELIGIBLE",
       "method_version": "settlement-5session-1",
       "used_for_trading_rules": false
     }
   },
-  "errors": [],
+  "errors": [
+    "NIFTY: Google/NSE Indices: Google Finance valid price not found for NIFTY_50:INDEXNSE within sanity range (5000.0, 100000.0); Yahoo Finance: HTTP 429; Retry-After=unspecified",
+    "USD/INR: Twelve Data: HTTP 401: authentication/access rejected; Google Finance: Google Finance valid price not found for USD-INR within sanity range (40.0, 200.0); Yahoo Finance: HTTP 429; Retry-After=unspecified"
+  ],
   "note": "v5.4 reliability: market-state-aware freshness; closed-day values remain reference data instead of aging into false stale warnings.",
   "india_vix": {
     "symbol": "^INDIAVIX",
@@ -89,38 +92,16 @@
   "schema_version": 4,
   "optional_errors": [],
   "signals": {
-    "buy_setup_score": 24,
-    "sell_setup_score": 8,
-    "technical_buy_score": 24,
-    "technical_sell_score": 8,
-    "buy_setup_label": "弱い",
-    "sell_setup_label": "弱い",
-    "buy_factors": [
-      {
-        "points": 14,
-        "label": "MACDヒストグラム改善",
-        "detail": "-76.26 → -74.99"
-      },
-      {
-        "points": 10,
-        "label": "5日線を上回る",
-        "detail": "価格 25922 / 5日線 25892"
-      }
-    ],
-    "sell_factors": [
-      {
-        "points": 8,
-        "label": "RSIやや高位",
-        "detail": "RSI 62.2"
-      }
-    ],
-    "technical_basis_used": "確定日足テクニカル",
-    "definition": "0〜100は条件一致度であり、将来の上昇・下落確率ではありません。",
-    "backtest_scope": "検証タブはNIFTY日足だけで再現できるテクニカル中核スコアを検証します。",
-    "available": true,
+    "available": false,
     "decision_eligible": false,
-    "status": "fresh",
-    "display_note": "参考表示。データ品質ゲートにより売買判断は保留。"
+    "status": "not_updated",
+    "message": "NIFTYの最新取得に失敗したため、前兆スコアを今回は更新していません。",
+    "last_valid_score": {
+      "buy_setup_score": 24,
+      "sell_setup_score": 8,
+      "generated_at_jst": "2026-12-12T06:31:22+09:00"
+    },
+    "definition": "前回スコアは参考情報としてのみ保持し、最新判断には使用しません。"
   },
   "outlook_1m": {
     "available": true,
@@ -205,7 +186,8 @@
         "max_drawdown_20d_pct": -3.09
       }
     ],
-    "_data_status": "fresh"
+    "_data_status": "fallback",
+    "_message": "今回NIFTY履歴を更新できなかったため前回計算結果を表示"
   },
   "anomalies": {
     "available": true,
@@ -429,7 +411,8 @@
       }
     },
     "warning": "アノマリーは因果関係ではありません。直近10年に限定し、月別季節性は月次リターンで評価します。件数の少ない結果は参考度を下げてください。",
-    "_data_status": "fresh"
+    "_data_status": "fallback",
+    "_message": "今回NIFTY履歴を更新できなかったため前回計算結果を表示"
   },
   "score_backtest": {
     "available": true,
@@ -698,38 +681,42 @@
       }
     ],
     "warning": "テクニカル中核スコアのみの過去検証です。サンプル30未満は『不足』として扱い、現在の総合スコアの的中率とは解釈しません。",
-    "_data_status": "fresh"
+    "_data_status": "fallback",
+    "_message": "今回NIFTY履歴を更新できなかったため前回計算結果を表示"
   },
   "data_quality": {
-    "freshness": "EXPECTED_NONLIVE",
+    "freshness": "FALLBACK",
     "decision_gate": {
       "code": "HOLD",
       "label": "売買ルール判定保留",
       "allow_rule": false
     },
     "reasons": [
+      "NIFTYは今回取得できず、前回取得値を表示しています。",
+      "USD/INRは今回取得できず、前回取得値を表示しています。",
+      "主要3データが今回すべて更新できていないため、前兆・購入ルールを最新判断として確定しません。",
       "通常取引時間中ではないため、第1弾購入ルールは自動確定しません。"
     ],
     "core_sources": {
       "nifty": {
         "label": "NIFTY",
-        "status": "fresh",
-        "fetched_this_run": true,
+        "status": "fallback",
+        "fetched_this_run": false,
         "provider": "Google Finance + NSE Indices",
         "provider_symbol": "NIFTY_50:INDEXNSE",
         "as_of_jst": "2026-12-11T19:11+09:00",
-        "age_minutes": 680.4,
-        "error": null
+        "age_minutes": 698.5,
+        "error": "Google/NSE Indices: Google Finance valid price not found for NIFTY_50:INDEXNSE within sanity range (5000.0, 100000.0); Yahoo Finance: HTTP 429; Retry-After=unspecified"
       },
       "usdinr": {
         "label": "USD/INR",
-        "status": "fresh",
-        "fetched_this_run": true,
+        "status": "fallback",
+        "fetched_this_run": false,
         "provider": "Google Finance",
         "provider_symbol": "USD-INR",
         "as_of_jst": "2026-12-12T03:29+09:00",
-        "age_minutes": 182.4,
-        "error": null
+        "age_minutes": 200.5,
+        "error": "Twelve Data: HTTP 401: authentication/access rejected; Google Finance: Google Finance valid price not found for USD-INR within sanity range (40.0, 200.0); Yahoo Finance: HTTP 429; Retry-After=unspecified"
       },
       "brent": {
         "label": "Brent",
@@ -738,11 +725,11 @@
         "provider": "Google Finance",
         "provider_symbol": "BZW00:NYMEX",
         "as_of_jst": "2026-12-12T06:15+09:00",
-        "age_minutes": 16.4,
+        "age_minutes": 34.5,
         "error": null
       }
     },
-    "all_core_fresh_this_run": true,
+    "all_core_fresh_this_run": false,
     "optional_context_available_count": 1,
     "official_holiday_calendar_loaded": true,
     "policy": "前回値は表示継続しても、今回取得に失敗した主要データを使って最新の売買判断を確定しない。",
@@ -751,54 +738,9 @@
     "external_data_warnings": []
   },
   "comparison": {
-    "available": true,
+    "available": false,
     "basis": "前回14:00保存値",
-    "previous_date_jst": "2026-12-10",
-    "previous_price_as_of_jst": "2026-12-10T13:59:00+09:00",
-    "values": {
-      "nifty_price": {
-        "current": 25921.8,
-        "previous": 25873.15,
-        "delta": 48.65,
-        "delta_pct": 0.188
-      },
-      "usdinr": {
-        "current": 92.3994,
-        "previous": 92.6656,
-        "delta": -0.2662,
-        "delta_pct": -0.287
-      },
-      "brent": {
-        "current": 82.93,
-        "previous": 87.76,
-        "delta": -4.83,
-        "delta_pct": -5.504
-      },
-      "rsi14_confirmed": {
-        "current": 62.17,
-        "previous": 64.97,
-        "delta": -2.8,
-        "delta_pct": null
-      },
-      "rsi14_provisional": {
-        "current": 62.17,
-        "previous": 62.68,
-        "delta": -0.51,
-        "delta_pct": null
-      },
-      "macd_hist_confirmed": {
-        "current": -74.987,
-        "previous": -58.847,
-        "delta": -16.14,
-        "delta_pct": null
-      },
-      "macd_hist_provisional": {
-        "current": -74.987,
-        "previous": -66.454,
-        "delta": -8.533,
-        "delta_pct": null
-      }
-    }
+    "message": "主要データに前回値が含まれるため、今回の前回比較は保留しています。"
   },
   "summary": "短期は5日線を上回っています。25日線・75日線より上です。RSIは62.2で中立圏です。過去類似局面の20営業日見通しは「やや上向き」です。データ判定は「売買ルール判定保留」です。",
   "market_state": {
@@ -810,55 +752,18 @@
   "app_version": "5.7",
   "core_fetch": {
     "nifty": {
-      "status": "fresh",
-      "fetched_this_run": true,
-      "as_of_jst": "2026-12-11T19:11+09:00",
-      "provider": "Google Finance + NSE Indices",
-      "provider_symbol": "NIFTY_50:INDEXNSE",
-      "technical_status": "fresh",
-      "technical_date": "2026-12-11",
-      "technical_error": null,
-      "history_source": "Tickjournal recent-history bridge + self-maintained Google close",
-      "history_cache_rows": 6547,
-      "history_cache_first_date": "2000-01-03",
-      "history_cache_last_date": "2026-12-11",
-      "history_bootstrap_reports": [],
-      "history_tickjournal_report": {
-        "source": "Tickjournal NIFTY 50 daily YTD",
-        "rows": 232,
-        "first_date": "2026-01-01",
-        "last_date": "2026-12-09"
-      },
-      "history_yahoo_html_report": {
-        "status": "error",
-        "error": "finance.yahoo.com: Yahoo history HTML too short (0 rows); uk.finance.yahoo.com: Yahoo history HTML too short (0 rows); ca.finance.yahoo.com: Yahoo history HTML too short (0 rows)"
-      },
-      "history_recent_contiguous": true,
-      "history_continuity": {
-        "latest": "2026-12-11",
-        "rows_120d": 83,
-        "max_gap_days": 4
-      },
-      "history_self_updates": [
-        {
-          "date": "2026-12-11",
-          "close": 25921.8,
-          "basis": "Google Finance post-close quote"
-        }
-      ],
-      "history_direct_error": null,
-      "history_archive_errors": [
-        "NSE Archives probe failed for recent trading days"
-      ],
-      "error": null
+      "status": "fallback",
+      "fetched_this_run": false,
+      "reused_previous_value": true,
+      "previous_as_of_jst": "2026-12-11T19:11+09:00",
+      "error": "Google/NSE Indices: Google Finance valid price not found for NIFTY_50:INDEXNSE within sanity range (5000.0, 100000.0); Yahoo Finance: HTTP 429; Retry-After=unspecified"
     },
     "usdinr": {
-      "status": "fresh",
-      "fetched_this_run": true,
-      "as_of_jst": "2026-12-12T03:29+09:00",
-      "provider": "Google Finance",
-      "provider_symbol": "USD-INR",
-      "error": null
+      "status": "fallback",
+      "fetched_this_run": false,
+      "reused_previous_value": true,
+      "previous_as_of_jst": "2026-12-12T03:29+09:00",
+      "error": "Twelve Data: HTTP 401: authentication/access rejected; Google Finance: Google Finance valid price not found for USD-INR within sanity range (40.0, 200.0); Yahoo Finance: HTTP 429; Retry-After=unspecified"
     },
     "usdjpy": {
       "status": "fresh",
@@ -994,7 +899,7 @@
     "execution_plan_version": "5.8-execution-2"
   },
   "data_lineage": {
-    "fetched_at_jst": "2026-12-12T06:31:22+09:00",
+    "fetched_at_jst": "2026-12-12T06:49:32+09:00",
     "market_open": false,
     "market_state": "CLOSED",
     "calendar_source": "NSE 2026 holiday calendar",
@@ -1005,10 +910,10 @@
         "source": "Google Finance + NSE Indices",
         "provider_symbol": "NIFTY_50:INDEXNSE",
         "quote_time_jst": "2026-12-11T19:11+09:00",
-        "fetched_at_jst": "2026-12-12T06:31:22+09:00",
-        "data_age_minutes": 680.4,
-        "status": "fresh",
-        "fallback_used": false,
+        "fetched_at_jst": "2026-12-12T06:49:32+09:00",
+        "data_age_minutes": 698.5,
+        "status": "fallback",
+        "fallback_used": true,
         "provisional": false,
         "market_open": false
       },
@@ -1016,10 +921,10 @@
         "source": "Google Finance",
         "provider_symbol": "USD-INR",
         "quote_time_jst": "2026-12-12T03:29+09:00",
-        "fetched_at_jst": "2026-12-12T06:31:22+09:00",
-        "data_age_minutes": 182.4,
-        "status": "fresh",
-        "fallback_used": false,
+        "fetched_at_jst": "2026-12-12T06:49:32+09:00",
+        "data_age_minutes": 200.5,
+        "status": "fallback",
+        "fallback_used": true,
         "provisional": false,
         "market_open": false
       },
@@ -1027,8 +932,8 @@
         "source": "Google Finance",
         "provider_symbol": "BZW00:NYMEX",
         "quote_time_jst": "2026-12-12T06:15+09:00",
-        "fetched_at_jst": "2026-12-12T06:31:22+09:00",
-        "data_age_minutes": 16.4,
+        "fetched_at_jst": "2026-12-12T06:49:32+09:00",
+        "data_age_minutes": 34.5,
         "status": "fresh",
         "fallback_used": false,
         "provisional": false,
@@ -1037,22 +942,18 @@
     },
     "nifty_technicals": {
       "technical_date": "2026-12-11",
-      "technical_status": "fresh",
+      "technical_status": null,
       "technical_basis": "前営業日までの確定日足",
       "provisional_available": false
     },
     "history": {
-      "source": "Tickjournal recent-history bridge + self-maintained Google close",
-      "rows": 6547,
-      "first_date": "2000-01-03",
-      "last_date": "2026-12-11",
-      "recent_contiguous": true,
-      "continuity": {
-        "latest": "2026-12-11",
-        "rows_120d": 83,
-        "max_gap_days": 4
-      },
-      "ready_for_current_technicals": true
+      "source": null,
+      "rows": null,
+      "first_date": null,
+      "last_date": null,
+      "recent_contiguous": null,
+      "continuity": null,
+      "ready_for_current_technicals": false
     }
   },
   "technical_forecast": {
@@ -1120,7 +1021,7 @@
     "_data_status": "fresh",
     "basis_consistency": "OK",
     "basis_snapshot_version": "5.2-basis-1",
-    "basis_source": "Tickjournal recent-history bridge + self-maintained Google close"
+    "basis_source": "nifty_daily_history.json"
   },
   "trade_guide": {
     "available": true,
@@ -2231,20 +2132,20 @@
       "as_of_jst": "2026-12-11T19:11+09:00"
     },
     "nifty_history": {
-      "provider": "Tickjournal recent-history bridge + self-maintained Google close",
-      "last_date": "2026-12-11",
-      "rows": 6547
+      "provider": null,
+      "last_date": null,
+      "rows": null
     }
   },
   "reference_data": {
     "version": "5.1-ref-2",
-    "generated_at_jst": "2026-12-12T06:31:22+09:00",
+    "generated_at_jst": "2026-12-12T06:49:32+09:00",
     "items": [
       {
         "key": "generated",
         "label": "判定生成",
         "role": "生成時刻",
-        "as_of_jst": "2026-12-12T06:31:22+09:00",
+        "as_of_jst": "2026-12-12T06:49:32+09:00",
         "date": null,
         "provider": "GitHub Actions",
         "age_minutes": 0,
@@ -2260,11 +2161,11 @@
         "as_of_jst": "2026-12-11T19:11+09:00",
         "date": null,
         "provider": "Google Finance + NSE Indices",
-        "age_minutes": 680,
-        "freshness": "参考",
+        "age_minutes": 698,
+        "freshness": "利用不可",
         "basis": "現在値",
-        "freshness_code": "REFERENCE",
-        "status_note": "直近セッションの取得値"
+        "freshness_code": "UNAVAILABLE",
+        "status_note": "NIFTY現在値を今回取得できていません。"
       },
       {
         "key": "nifty_confirmed",
@@ -2272,7 +2173,7 @@
         "role": "基準履歴",
         "as_of_jst": null,
         "date": "2026-12-11",
-        "provider": "Tickjournal recent-history bridge + self-maintained Google close",
+        "provider": null,
         "age_minutes": null,
         "freshness": "最新",
         "basis": "移動平均・RSI・MACDの確定基準",
@@ -2286,11 +2187,11 @@
         "as_of_jst": "2026-12-12T03:29+09:00",
         "date": null,
         "provider": "Google Finance",
-        "age_minutes": 182,
-        "freshness": "参考",
+        "age_minutes": 200,
+        "freshness": "利用不可",
         "basis": null,
-        "freshness_code": "REFERENCE",
-        "status_note": "休場中の直近取得値"
+        "freshness_code": "UNAVAILABLE",
+        "status_note": "USD/INRを今回取得できていません。"
       },
       {
         "key": "usdjpy",
@@ -2299,7 +2200,7 @@
         "as_of_jst": "2026-12-11T23:59+09:00",
         "date": null,
         "provider": "Google Finance",
-        "age_minutes": 392,
+        "age_minutes": 410,
         "freshness": "参考",
         "basis": null,
         "freshness_code": "REFERENCE",
@@ -2312,11 +2213,11 @@
         "as_of_jst": "2026-12-11T23:59+09:00",
         "date": null,
         "provider": "Derived: USD/JPY ÷ USD/INR",
-        "age_minutes": 392,
-        "freshness": "参考",
+        "age_minutes": 410,
+        "freshness": "利用不可",
         "basis": "円換算参考。2つの為替レートのうち古い時刻を基準時刻として表示。",
-        "freshness_code": "REFERENCE",
-        "status_note": "休場中の為替参考値から算出"
+        "freshness_code": "UNAVAILABLE",
+        "status_note": "USD/INRまたはUSD/JPYが利用不可です。"
       },
       {
         "key": "brent",
@@ -2325,7 +2226,7 @@
         "as_of_jst": "2026-12-12T06:15+09:00",
         "date": null,
         "provider": "Google Finance",
-        "age_minutes": 16,
+        "age_minutes": 34,
         "freshness": "参考",
         "basis": null,
         "freshness_code": "REFERENCE",
@@ -2338,7 +2239,7 @@
         "as_of_jst": "2026-12-11T19:18+09:00",
         "date": null,
         "provider": "Google Finance",
-        "age_minutes": 673,
+        "age_minutes": 691,
         "freshness": "参考",
         "basis": null,
         "freshness_code": "REFERENCE",
@@ -2351,7 +2252,7 @@
       "price": 25921.8,
       "type": "confirmed",
       "label": "確定日足テクニカル（同一時点）",
-      "source": "Tickjournal recent-history bridge + self-maintained Google close",
+      "source": "nifty_daily_history.json",
       "quote_as_of_jst": null,
       "consistency": "OK"
     },
@@ -2371,7 +2272,7 @@
     "date": "2026-12-11",
     "price": 25921.8,
     "quote_as_of_jst": null,
-    "source": "Tickjournal recent-history bridge + self-maintained Google close",
+    "source": "nifty_daily_history.json",
     "ma5": 25892.23,
     "ma25": 25566.58,
     "ma75": 24011.59,
@@ -2408,9 +2309,9 @@
     "label": "一部参考",
     "data": {
       "nifty_current": {
-        "code": "REFERENCE",
-        "label": "参考",
-        "note": "直近セッションの取得値"
+        "code": "UNAVAILABLE",
+        "label": "利用不可",
+        "note": "NIFTY現在値を今回取得できていません。"
       },
       "nifty_confirmed": {
         "code": "LATEST",
@@ -2423,9 +2324,9 @@
         "note": "取引時間外は暫定値を使用しません。"
       },
       "usdinr": {
-        "code": "REFERENCE",
-        "label": "参考",
-        "note": "休場中の直近取得値"
+        "code": "UNAVAILABLE",
+        "label": "利用不可",
+        "note": "USD/INRを今回取得できていません。"
       },
       "usdjpy": {
         "code": "REFERENCE",
@@ -2438,9 +2339,9 @@
         "note": "休場中の直近取得値"
       },
       "inrjpy": {
-        "code": "REFERENCE",
-        "label": "参考",
-        "note": "休場中の為替参考値から算出"
+        "code": "UNAVAILABLE",
+        "label": "利用不可",
+        "note": "USD/INRまたはUSD/JPYが利用不可です。"
       },
       "india_vix": {
         "code": "REFERENCE",
@@ -3225,12 +3126,6 @@
         "status": "ok",
         "rows": 232,
         "last_date": "2026-12-09"
-      },
-      {
-        "source": "NSE official daily index CSV",
-        "status": "ok",
-        "rows": 1,
-        "last_date": "2026-12-11"
       }
     ],
     "quality": {
@@ -3278,7 +3173,7 @@
   "execution_plan": {
     "version": "5.8-execution-2",
     "basis_date": "2026-12-11",
-    "generated_at_jst": "2026-12-12T06:31:22+09:00",
+    "generated_at_jst": "2026-12-12T06:49:32+09:00",
     "market_stage_code": "TRANCHE2",
     "market_stage_label": "第2弾相当・短期反転",
     "decision_gate_allow_rule": false,
@@ -3289,6 +3184,9 @@
       "decision_eligible": false,
       "final_status": "HOLD",
       "reasons": [
+        "NIFTYは今回取得できず、前回取得値を表示しています。",
+        "USD/INRは今回取得できず、前回取得値を表示しています。",
+        "主要3データが今回すべて更新できていないため、前兆・購入ルールを最新判断として確定しません。",
         "通常取引時間中ではないため、第1弾購入ルールは自動確定しません。"
       ],
       "personal_progress": "NOT_INCLUDED",
@@ -3324,7 +3222,7 @@
             "label": "Brent低下",
             "state": "unknown",
             "met": null,
-            "detail": "5営業日比較不能：NO_VERIFIED_SETTLEMENT_HISTORY。観測履歴の有無とは別です。",
+            "detail": "5営業日比較不能：CURRENT_QUOTE_NOT_ELIGIBLE。観測履歴の有無とは別です。",
             "source": "Brent 検証済み5営業日変化"
           }
         ]
