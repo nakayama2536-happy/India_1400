@@ -2788,6 +2788,19 @@
       "source": "NSE official daily index CSV",
       "source_url": "https://nsearchives.nseindia.com/content/indices/ind_close_all_10122026.csv",
       "close_consistency": "MATCH"
+    },
+    {
+      "date": "2026-12-11",
+      "open": 25590.35,
+      "high": 25953.9,
+      "low": 25549.9,
+      "close": 25921.8,
+      "volume": null,
+      "volume_status": "NOT_PROVIDED",
+      "volume_usable_for_analysis": false,
+      "source": "NSE official daily index CSV",
+      "source_url": "https://nsearchives.nseindia.com/content/indices/ind_close_all_11122026.csv",
+      "close_consistency": "MATCH"
     }
   ],
   "source_reports": [
@@ -2796,6 +2809,12 @@
       "status": "ok",
       "rows": 232,
       "last_date": "2026-12-09"
+    },
+    {
+      "source": "NSE official daily index CSV",
+      "status": "ok",
+      "rows": 1,
+      "last_date": "2026-12-11"
     }
   ]
 }
