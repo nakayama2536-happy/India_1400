@@ -19,13 +19,13 @@
   },
   "decision": {
     "mode": "SHADOW",
-    "phase": null,
-    "eligibility": "NOT_ELIGIBLE",
+    "phase": "PREVIEW",
+    "eligibility": "ELIGIBLE",
     "strategy_action": "WAIT",
     "reason_summary": [
-      "○ 25日線回復：25638 / MA25 25555",
-      "△ MACD悪化：Hist -76.26 → -93.12",
-      "△ 5日線割れ：25638 / MA5 25835"
+      "○ 25日線回復：25660 / MA25 25556",
+      "△ MACD悪化：Hist -76.26 → -91.69",
+      "△ 5日線割れ：25660 / MA5 25840"
     ],
     "passed_conditions": [
       {
@@ -34,7 +34,7 @@
         "label": "25日線回復",
         "status": "PASS",
         "impact": "POSITIVE",
-        "observed": "25638 / MA25 25555",
+        "observed": "25660 / MA25 25556",
         "source_group": "buy_condition"
       }
     ],
@@ -45,7 +45,7 @@
         "label": "調整・低位",
         "status": "PENDING",
         "impact": "NEUTRAL",
-        "observed": "RSI 57.3 / 25日線乖離 +0.3%",
+        "observed": "RSI 57.8 / 25日線乖離 +0.4%",
         "source_group": "buy_condition"
       },
       {
@@ -54,7 +54,7 @@
         "label": "RSI改善",
         "status": "PENDING",
         "impact": "NEUTRAL",
-        "observed": "59.1 → 57.3",
+        "observed": "59.1 → 57.8",
         "source_group": "buy_condition"
       },
       {
@@ -63,7 +63,7 @@
         "label": "MACD改善",
         "status": "PENDING",
         "impact": "NEUTRAL",
-        "observed": "Hist -76.26 → -93.12",
+        "observed": "Hist -76.26 → -91.69",
         "source_group": "buy_condition"
       },
       {
@@ -72,7 +72,7 @@
         "label": "5日線回復",
         "status": "PENDING",
         "impact": "NEUTRAL",
-        "observed": "25638 / MA5 25835",
+        "observed": "25660 / MA5 25840",
         "source_group": "buy_condition"
       }
     ],
@@ -83,7 +83,7 @@
         "label": "MACD悪化",
         "status": "WARN",
         "impact": "NEGATIVE",
-        "observed": "Hist -76.26 → -93.12",
+        "observed": "Hist -76.26 → -91.69",
         "source_group": "sell_condition"
       },
       {
@@ -92,7 +92,7 @@
         "label": "5日線割れ",
         "status": "WARN",
         "impact": "NEGATIVE",
-        "observed": "25638 / MA5 25835",
+        "observed": "25660 / MA5 25840",
         "source_group": "sell_condition"
       }
     ],
@@ -100,9 +100,9 @@
     "change_conditions": []
   },
   "timestamps": {
-    "market_as_of": "2026-12-11T12:49+09:00",
-    "fetched_at": "2026-12-11T12:50:39+09:00",
-    "calculated_at": "2026-12-11T12:50:39+09:00"
+    "market_as_of": "2026-12-11T14:04+09:00",
+    "fetched_at": "2026-12-11T14:04:35+09:00",
+    "calculated_at": "2026-12-11T14:04:35+09:00"
   },
   "market_specific": {
     "strategy_stage": "WAIT",
@@ -112,6 +112,6 @@
     "buy_condition_total": 5,
     "sell_condition_count": 2,
     "sell_condition_total": 4,
-    "external_data_state": "OK"
+    "external_data_state": "PARTIAL"
   }
 }
