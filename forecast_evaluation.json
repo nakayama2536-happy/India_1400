@@ -7363,9 +7363,9 @@
           "range_25_75_hit": true
         },
         "14": {
-          "status": "PENDING",
+          "status": "MISSING_DATA",
           "target_date": "2026-12-14",
-          "reason": "NOT_DUE"
+          "reason": "TARGET_CONFIRMED_CLOSE_MISSING_OR_CONFLICTING"
         }
       },
       "prior_evaluations": [
@@ -7436,6 +7436,89 @@
               "status": "PENDING",
               "target_date": "2026-11-27",
               "reason": "NOT_DUE"
+            },
+            "14": {
+              "status": "PENDING",
+              "target_date": "2026-12-14",
+              "reason": "NOT_DUE"
+            }
+          }
+        },
+        {
+          "forecast_id": "2026-11-23",
+          "snapshot_date_jst": "2026-11-23",
+          "generated_at_jst": "2026-11-23T14:04:34+09:00",
+          "price_as_of_jst": "2026-11-23T13:59:00+09:00",
+          "basis_date": "2026-11-23",
+          "basis_price": 25606.75,
+          "basis": "当日暫定テクニカル（同一時点）",
+          "basis_consistency": "OK",
+          "source_history_method_version": "5.3-history-2",
+          "source_forecast_method_version": "4.8-stat-1",
+          "forecast": {
+            "1": {
+              "label": "中立",
+              "median_return_pct": -0.08,
+              "q25_return_pct": -0.35,
+              "q75_return_pct": 0.18,
+              "median_price": 25585.75,
+              "q25_price": 25518.12,
+              "q75_price": 25653.04,
+              "historical_up_share_pct": 45.0,
+              "sample_count": 40,
+              "statistical_reference": "中"
+            },
+            "3": {
+              "label": "中立",
+              "median_return_pct": 0.02,
+              "q25_return_pct": -0.76,
+              "q75_return_pct": 0.59,
+              "median_price": 25610.95,
+              "q25_price": 25411.69,
+              "q75_price": 25758.47,
+              "historical_up_share_pct": 50.0,
+              "sample_count": 40,
+              "statistical_reference": "中"
+            },
+            "14": {
+              "label": "上向き",
+              "median_return_pct": 1.14,
+              "q25_return_pct": -0.7,
+              "q75_return_pct": 2.03,
+              "median_price": 25899.53,
+              "q25_price": 25427.99,
+              "q75_price": 26125.65,
+              "historical_up_share_pct": 70.0,
+              "sample_count": 40,
+              "statistical_reference": "中"
+            }
+          },
+          "results": {
+            "1": {
+              "status": "EVALUATED",
+              "target_date": "2026-11-25",
+              "actual_close": 25819.25,
+              "actual_return_pct": 0.83,
+              "actual_direction": "上向き",
+              "forecast_direction": "中立",
+              "direction_match": false,
+              "median_return_error_pct": 0.91,
+              "absolute_median_return_error_pct": 0.91,
+              "median_price_error_pct": 0.912,
+              "range_25_75_hit": false
+            },
+            "3": {
+              "status": "EVALUATED",
+              "target_date": "2026-11-27",
+              "actual_close": 25607.2,
+              "actual_return_pct": 0.002,
+              "actual_direction": "中立",
+              "forecast_direction": "中立",
+              "direction_match": true,
+              "median_return_error_pct": -0.018,
+              "absolute_median_return_error_pct": 0.018,
+              "median_price_error_pct": 0.015,
+              "range_25_75_hit": true
             },
             "14": {
               "status": "PENDING",
@@ -9260,16 +9343,93 @@
           "range_25_75_hit": false
         },
         "3": {
-          "status": "PENDING",
+          "status": "MISSING_DATA",
           "target_date": "2026-12-14",
-          "reason": "NOT_DUE"
+          "reason": "TARGET_CONFIRMED_CLOSE_MISSING_OR_CONFLICTING"
         },
         "14": {
           "status": "PENDING",
           "target_date": "2026-12-30",
           "reason": "NOT_DUE"
         }
-      }
+      },
+      "prior_evaluations": [
+        {
+          "forecast_id": "2026-12-09",
+          "snapshot_date_jst": "2026-12-09",
+          "generated_at_jst": "2026-12-09T14:04:35+09:00",
+          "price_as_of_jst": "2026-12-09T14:01:00+09:00",
+          "basis_date": "2026-12-09",
+          "basis_price": 25922.95,
+          "basis": "当日暫定テクニカル（同一時点）",
+          "basis_consistency": "OK",
+          "source_history_method_version": "5.3-history-2",
+          "source_forecast_method_version": "4.8-stat-1",
+          "forecast": {
+            "1": {
+              "label": "中立",
+              "median_return_pct": 0.07,
+              "q25_return_pct": -0.72,
+              "q75_return_pct": 0.59,
+              "median_price": 25940.69,
+              "q25_price": 25736.48,
+              "q75_price": 26075.73,
+              "historical_up_share_pct": 55.0,
+              "sample_count": 40,
+              "statistical_reference": "中"
+            },
+            "3": {
+              "label": "中立",
+              "median_return_pct": -0.06,
+              "q25_return_pct": -0.82,
+              "q75_return_pct": 1.03,
+              "median_price": 25906.61,
+              "q25_price": 25710.3,
+              "q75_price": 26189.58,
+              "historical_up_share_pct": 47.5,
+              "sample_count": 40,
+              "statistical_reference": "中"
+            },
+            "14": {
+              "label": "中立",
+              "median_return_pct": 0.4,
+              "q25_return_pct": -1.37,
+              "q75_return_pct": 2.57,
+              "median_price": 26026.99,
+              "q25_price": 25569.02,
+              "q75_price": 26589.4,
+              "historical_up_share_pct": 60.0,
+              "sample_count": 40,
+              "statistical_reference": "中"
+            }
+          },
+          "results": {
+            "1": {
+              "status": "EVALUATED",
+              "target_date": "2026-12-10",
+              "actual_close": 25719.45,
+              "actual_return_pct": -0.785,
+              "actual_direction": "下向き",
+              "forecast_direction": "中立",
+              "direction_match": false,
+              "median_return_error_pct": -0.855,
+              "absolute_median_return_error_pct": 0.855,
+              "median_price_error_pct": 0.853,
+              "range_25_75_hit": false
+            },
+            "3": {
+              "status": "PENDING",
+              "target_date": "2026-12-14",
+              "reason": "NOT_DUE"
+            },
+            "14": {
+              "status": "PENDING",
+              "target_date": "2026-12-30",
+              "reason": "NOT_DUE"
+            }
+          }
+        }
+      ]
     },
     {
       "forecast_id": "2026-12-10",
@@ -9397,9 +9557,9 @@
       },
       "results": {
         "1": {
-          "status": "PENDING",
+          "status": "MISSING_DATA",
           "target_date": "2026-12-14",
-          "reason": "NOT_DUE"
+          "reason": "TARGET_CONFIRMED_CLOSE_MISSING_OR_CONFLICTING"
         },
         "3": {
           "status": "PENDING",
@@ -9484,7 +9644,7 @@
   "summary": {
     "method_version": "5.6-eval-2",
     "forecast_count": 43,
-    "pending_count": 15,
+    "pending_count": 14,
     "horizons": {
       "1": {
         "evaluated_count": 41,
@@ -9518,20 +9678,20 @@
     "evaluation_states": {
       "1": {
         "EVALUATED": 41,
-        "PENDING": 2,
-        "MISSING_DATA": 0,
+        "PENDING": 1,
+        "MISSING_DATA": 1,
         "UNEVALUABLE": 0
       },
       "3": {
         "EVALUATED": 39,
-        "PENDING": 4,
-        "MISSING_DATA": 0,
+        "PENDING": 3,
+        "MISSING_DATA": 1,
         "UNEVALUABLE": 0
       },
       "14": {
         "EVALUATED": 28,
-        "PENDING": 13,
-        "MISSING_DATA": 0,
+        "PENDING": 12,
+        "MISSING_DATA": 1,
         "UNEVALUABLE": 2
       }
     },

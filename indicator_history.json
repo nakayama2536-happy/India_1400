@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at_jst": "2026-12-14T14:04:46+09:00",
+  "updated_at_jst": "2026-12-15T06:44:56+09:00",
   "series": {
     "usdinr": [
       {
@@ -446,6 +446,12 @@
         "value": 92.4495,
         "as_of_jst": "2026-12-14T14:04+09:00",
         "provider": "Google Finance"
+      },
+      {
+        "date": "2026-12-15",
+        "value": 92.1375,
+        "as_of_jst": "2026-12-15T06:44+09:00",
+        "provider": "Google Finance"
       }
     ],
     "brent": [
@@ -849,6 +855,12 @@
         "date": "2026-12-14",
         "value": 83.88,
         "as_of_jst": "2026-12-14T13:15+09:00",
+        "provider": "Google Finance"
+      },
+      {
+        "date": "2026-12-15",
+        "value": 83.27,
+        "as_of_jst": "2026-12-15T06:15+09:00",
         "provider": "Google Finance"
       }
     ],
