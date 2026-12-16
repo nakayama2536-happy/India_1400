@@ -1,260 +1,251 @@
 {
-  "generated_at_utc": "2026-10-28T11:10:46+00:00",
-  "generated_at_jst": "2026-10-28T20:10:46+09:00",
-  "status": "ok",
+  "generated_at_utc": "2026-12-16T01:01:40+00:00",
+  "generated_at_jst": "2026-12-16T10:01:40+09:00",
+  "status": "partial",
   "source": "Zero-cost provider priority: NIFTY current=Google Finance; NIFTY daily history=persistent local cache seeded from public GitHub mirrors + Tickjournal recent bridge, then self-maintained from Google previous/post-close values; official NSE sources are validation/gap-fill; USD/INR=Twelve Data free FX -> Google Finance; Brent=Google Finance; Yahoo Finance last-resort",
   "nifty": {
     "symbol": "^NSEI",
     "provider_symbol": "NIFTY_50:INDEXNSE",
     "provider": "Google Finance + NSE Indices",
-    "price": 22698.85,
-    "as_of_jst": "2026-10-28T19:01+09:00",
-    "previous_close": 22749.75,
-    "change_pct": -0.224,
-    "technical_close": 22698.85,
-    "technical_date": "2026-10-28",
-    "ma5": 22697.89,
-    "ma25": 22769.87,
-    "ma75": 23632.06,
-    "rsi14": 44.9,
-    "rsi14_prev": 46.0,
-    "macd": -139.707,
-    "macd_signal": -185.413,
-    "macd_hist": 45.707,
-    "macd_hist_prev": 50.802,
-    "ret5_pct": -0.49,
-    "ret20_pct": -0.36,
-    "vol20_annualized_pct": 14.2,
-    "price_vs_ma5_pct": 0.0,
-    "price_vs_ma25_pct": -0.31,
-    "price_vs_ma75_pct": -3.95,
+    "price": 25985.85,
+    "as_of_jst": "2026-12-15T16:55+09:00",
+    "previous_close": 25931.5,
+    "change_pct": 0.21,
+    "technical_close": 25931.5,
+    "technical_date": "2026-12-14",
+    "ma5": 25894.29,
+    "ma25": 25602.62,
+    "ma75": 24032.89,
+    "rsi14": 62.32,
+    "rsi14_prev": 62.17,
+    "macd": 406.161,
+    "macd_signal": 480.347,
+    "macd_hist": -74.186,
+    "macd_hist_prev": -74.987,
+    "ret5_pct": 0.04,
+    "ret20_pct": 3.13,
+    "vol20_annualized_pct": 15.53,
+    "price_vs_ma5_pct": 0.35,
+    "price_vs_ma25_pct": 1.5,
+    "price_vs_ma75_pct": 8.13,
     "technical_basis": "前営業日までの確定日足",
     "provisional": {
       "available": false,
       "basis": "休場・時間外のため14:00暫定テクニカルは使用しません。確定日足を参照します。",
-      "date": "2026-10-28"
+      "date": "2026-12-15"
     }
   },
   "usdinr": {
     "symbol": "INR=X",
     "provider_symbol": "USD-INR",
     "provider": "Google Finance",
-    "price": 95.153,
-    "as_of_jst": "2026-10-28T20:03+09:00",
+    "price": 92.016,
+    "as_of_jst": "2026-12-16T10:01+09:00",
     "change_5d_pct": null
   },
   "brent": {
     "symbol": "BZ=F",
     "provider_symbol": "BZW00:NYMEX",
     "provider": "Google Finance",
-    "price": 114.96,
-    "as_of_jst": "2026-10-28T19:55+09:00",
+    "price": 83.52,
+    "as_of_jst": "2026-12-15T16:15+09:00",
     "change_5d_pct": null,
     "formal_5d": {
       "code": "UNKNOWN",
       "change_pct": null,
-      "reason": "NO_VERIFIED_SETTLEMENT_HISTORY",
+      "reason": "CURRENT_QUOTE_NOT_ELIGIBLE",
       "method_version": "settlement-5session-1",
       "used_for_trading_rules": false
     }
   },
   "errors": [
-    "USD/JPY: Twelve Data: HTTP 401: authentication/access rejected; Google Finance: Google Finance valid price not found for USD-JPY within sanity range (50.0, 300.0); Yahoo Finance: HTTP 429; Retry-After=unspecified"
+    "NIFTY: Google/NSE Indices: Google Finance valid price not found for NIFTY_50:INDEXNSE within sanity range (5000.0, 100000.0); Yahoo Finance: HTTP 429; Retry-After=unspecified",
+    "USD/JPY: Twelve Data: HTTP 401: authentication/access rejected; Google Finance: Google Finance valid price not found for USD-JPY within sanity range (50.0, 300.0); Yahoo Finance: HTTP 429; Retry-After=unspecified",
+    "Brent: Google Finance: Google Finance valid price not found for BZW00:NYMEX within sanity range (10.0, 300.0); Yahoo Finance: HTTP 429; Retry-After=unspecified"
   ],
   "note": "v5.4 reliability: market-state-aware freshness; closed-day values remain reference data instead of aging into false stale warnings.",
   "india_vix": {
     "symbol": "^INDIAVIX",
     "provider": "Google Finance",
-    "price": 16.24,
-    "as_of_jst": "2026-10-28T19:13+09:00",
+    "price": 14.24,
+    "as_of_jst": "2026-12-15T19:19+09:00",
     "change_5d_pct": null,
-    "data_status": "fresh"
+    "data_status": "fallback"
   },
   "crosscheck": {
     "available": false,
-    "source": "NSE Indices Live Indices Watch"
+    "skipped": true,
+    "source": "NSE Indices Live Indices Watch",
+    "reason": "休場日またはNIFTY最新取得失敗のため省略"
   },
   "breadth": {
     "available": false,
-    "source": "NSE India NIFTY 50 constituent live data"
+    "skipped": true,
+    "source": "NSE India NIFTY 50 constituent live data",
+    "reason": "休場日またはNIFTY最新取得失敗のため省略"
   },
   "fii_dii": {
     "available": false,
-    "source": "NSE India FII/FPI & DII activity"
+    "skipped": true,
+    "source": "NSE India FII/FPI & DII activity",
+    "reason": "休場日またはNIFTY最新取得失敗のため省略"
   },
   "schema_version": 4,
   "optional_errors": [
-    "NIFTY official cross-check: <urlopen error [Errno -2] Name or service not known>",
-    "NSE session: HTTP Error 403: Forbidden"
+    "India VIX: HTTP 429; Retry-After=unspecified"
   ],
   "signals": {
-    "buy_setup_score": 10,
-    "sell_setup_score": 14,
-    "technical_buy_score": 10,
-    "technical_sell_score": 14,
-    "buy_setup_label": "弱い",
-    "sell_setup_label": "弱い",
-    "buy_factors": [
-      {
-        "points": 10,
-        "label": "5日線を上回る",
-        "detail": "価格 22699 / 5日線 22698"
-      }
-    ],
-    "sell_factors": [
-      {
-        "points": 14,
-        "label": "MACDヒストグラム悪化",
-        "detail": "50.80 → 45.71"
-      }
-    ],
-    "technical_basis_used": "確定日足テクニカル",
-    "definition": "0〜100は条件一致度であり、将来の上昇・下落確率ではありません。",
-    "backtest_scope": "検証タブはNIFTY日足だけで再現できるテクニカル中核スコアを検証します。",
-    "available": true,
+    "available": false,
     "decision_eligible": false,
-    "status": "fresh",
-    "display_note": "参考表示。データ品質ゲートにより売買判断は保留。"
+    "status": "not_updated",
+    "message": "NIFTYの最新取得に失敗したため、前兆スコアを今回は更新していません。",
+    "last_valid_score": {
+      "buy_setup_score": null,
+      "sell_setup_score": null,
+      "generated_at_jst": "2026-12-16T09:58:09+09:00"
+    },
+    "definition": "前回スコアは参考情報としてのみ保持し、最新判断には使用しません。"
   },
   "outlook_1m": {
     "available": true,
     "method_version": "4.7-stat-1",
     "window_years": 10,
-    "window_start": "2016-10-28",
-    "window_end": "2026-10-28",
-    "label": "中立",
+    "window_start": "2016-12-14",
+    "window_end": "2026-12-14",
+    "label": "やや上向き",
     "statistical_reference": "中",
     "sample_adequacy": "中",
-    "basis_date": "2026-10-28",
+    "basis_date": "2026-12-14",
     "horizon": "20営業日（約1か月）",
     "analog_count": 30,
-    "up_rate_pct": 56.7,
-    "mean_return_pct": 0.79,
-    "median_return_pct": 0.68,
-    "q25_return_pct": -2.61,
-    "q75_return_pct": 3.81,
-    "median_max_drawdown_pct": -2.8,
-    "median_similarity_distance": 0.79,
+    "up_rate_pct": 73.3,
+    "mean_return_pct": 1.44,
+    "median_return_pct": 1.8,
+    "q25_return_pct": -1.64,
+    "q75_return_pct": 2.65,
+    "median_max_drawdown_pct": -1.28,
+    "median_similarity_distance": 0.94,
     "method": "直近10年から、RSI・25日線乖離・25/75日線関係・MACDヒストグラム・5日騰落率・20日ボラティリティが近い局面を検索。",
     "warning": "過去類似局面の上昇割合は将来の上昇確率ではありません。平均より中央値・分布・最大下落を優先して確認してください。",
     "examples": [
       {
-        "date": "2019-08-26",
-        "distance": 0.382,
-        "return_20d_pct": 3.46,
-        "max_drawdown_20d_pct": -3.19
+        "date": "2022-09-05",
+        "distance": 0.476,
+        "return_20d_pct": -4.41,
+        "max_drawdown_20d_pct": -4.8
       },
       {
-        "date": "2016-12-19",
-        "distance": 0.383,
-        "return_20d_pct": 3.81,
-        "max_drawdown_20d_pct": -2.42
+        "date": "2020-09-01",
+        "distance": 0.599,
+        "return_20d_pct": -2.16,
+        "max_drawdown_20d_pct": -5.79
       },
       {
-        "date": "2019-09-16",
-        "distance": 0.45,
-        "return_20d_pct": 4.19,
-        "max_drawdown_20d_pct": -2.71
+        "date": "2020-08-17",
+        "distance": 0.653,
+        "return_20d_pct": 1.72,
+        "max_drawdown_20d_pct": 0.27
       },
       {
-        "date": "2022-07-05",
-        "distance": 0.485,
-        "return_20d_pct": 9.71,
-        "max_drawdown_20d_pct": 0.81
+        "date": "2022-09-15",
+        "distance": 0.673,
+        "return_20d_pct": -3.87,
+        "max_drawdown_20d_pct": -5.93
       },
       {
-        "date": "2016-12-06",
-        "distance": 0.621,
-        "return_20d_pct": 0.6,
-        "max_drawdown_20d_pct": -2.88
+        "date": "2021-10-07",
+        "distance": 0.698,
+        "return_20d_pct": 1.56,
+        "max_drawdown_20d_pct": -0.67
       },
       {
-        "date": "2023-03-29",
-        "distance": 0.63,
-        "return_20d_pct": 5.91,
-        "max_drawdown_20d_pct": 1.63
+        "date": "2024-01-09",
+        "distance": 0.711,
+        "return_20d_pct": 0.8,
+        "max_drawdown_20d_pct": -1.42
       },
       {
-        "date": "2018-11-22",
-        "distance": 0.631,
-        "return_20d_pct": 2.16,
-        "max_drawdown_20d_pct": -0.36
+        "date": "2024-01-29",
+        "distance": 0.726,
+        "return_20d_pct": 1.77,
+        "max_drawdown_20d_pct": -0.99
       },
       {
-        "date": "2025-03-17",
-        "distance": 0.648,
-        "return_20d_pct": 5.97,
-        "max_drawdown_20d_pct": -1.54
+        "date": "2020-12-22",
+        "distance": 0.788,
+        "return_20d_pct": 8.75,
+        "max_drawdown_20d_pct": 1.0
       },
       {
-        "date": "2025-01-30",
-        "distance": 0.665,
-        "return_20d_pct": -3.03,
-        "max_drawdown_20d_pct": -3.03
+        "date": "2020-07-15",
+        "distance": 0.806,
+        "return_20d_pct": 6.5,
+        "max_drawdown_20d_pct": 1.15
       },
       {
-        "date": "2016-12-29",
-        "distance": 0.665,
-        "return_20d_pct": 6.63,
-        "max_drawdown_20d_pct": 0.94
+        "date": "2020-09-11",
+        "distance": 0.819,
+        "return_20d_pct": 4.07,
+        "max_drawdown_20d_pct": -5.75
       }
     ],
-    "_data_status": "fresh"
+    "_data_status": "fallback",
+    "_message": "今回NIFTY履歴を更新できなかったため前回計算結果を表示"
   },
   "anomalies": {
     "available": true,
     "method_version": "4.7-stat-1",
     "window_years": 10,
-    "window_start": "2016-10-28",
-    "window_end": "2026-10-28",
-    "basis": "NIFTY 50 日足・直近10年（最終 2026-10-28）",
+    "window_start": "2016-12-14",
+    "window_end": "2026-12-14",
+    "basis": "NIFTY 50 日足・直近10年（最終 2026-12-14）",
     "baseline": {
       "sample_count": 2472,
-      "avg_return_pct": 0.04,
-      "up_rate_pct": 53.8,
+      "avg_return_pct": 0.05,
+      "up_rate_pct": 54.1,
       "monthly_sample_count": 121,
-      "monthly_avg_return_pct": 0.92
+      "monthly_avg_return_pct": 1.07
     },
     "weekday": [
       {
         "weekday": "月",
-        "sample_count": 491,
+        "sample_count": 493,
         "sample_adequacy": "高",
-        "avg_return_pct": -0.04,
-        "up_rate_pct": 57.4,
+        "avg_return_pct": -0.03,
+        "up_rate_pct": 57.8,
         "excess_vs_baseline_pct": -0.08
       },
       {
         "weekday": "火",
-        "sample_count": 496,
+        "sample_count": 493,
         "sample_adequacy": "高",
         "avg_return_pct": 0.13,
-        "up_rate_pct": 55.0,
-        "excess_vs_baseline_pct": 0.09
+        "up_rate_pct": 54.8,
+        "excess_vs_baseline_pct": 0.08
       },
       {
         "weekday": "水",
-        "sample_count": 498,
+        "sample_count": 497,
         "sample_adequacy": "高",
-        "avg_return_pct": 0.08,
-        "up_rate_pct": 52.8,
+        "avg_return_pct": 0.09,
+        "up_rate_pct": 53.1,
         "excess_vs_baseline_pct": 0.04
       },
       {
         "weekday": "木",
-        "sample_count": 496,
+        "sample_count": 497,
         "sample_adequacy": "高",
         "avg_return_pct": 0.01,
-        "up_rate_pct": 52.2,
+        "up_rate_pct": 52.7,
         "excess_vs_baseline_pct": -0.04
       },
       {
         "weekday": "金",
-        "sample_count": 487,
+        "sample_count": 488,
         "sample_adequacy": "高",
-        "avg_return_pct": 0.04,
-        "up_rate_pct": 51.7,
-        "excess_vs_baseline_pct": -0.0
+        "avg_return_pct": 0.05,
+        "up_rate_pct": 52.3,
+        "excess_vs_baseline_pct": 0.0
       }
     ],
     "month": [
@@ -265,7 +256,7 @@
         "avg_return_pct": -0.14,
         "median_return_pct": -0.43,
         "up_rate_pct": 20.0,
-        "excess_vs_baseline_pct": -1.06
+        "excess_vs_baseline_pct": -1.21
       },
       {
         "month": 2,
@@ -274,7 +265,7 @@
         "avg_return_pct": -1.17,
         "median_return_pct": -1.29,
         "up_rate_pct": 30.0,
-        "excess_vs_baseline_pct": -2.09
+        "excess_vs_baseline_pct": -2.24
       },
       {
         "month": 3,
@@ -283,7 +274,7 @@
         "avg_return_pct": -1.39,
         "median_return_pct": 1.34,
         "up_rate_pct": 70.0,
-        "excess_vs_baseline_pct": -2.3
+        "excess_vs_baseline_pct": -2.46
       },
       {
         "month": 4,
@@ -292,7 +283,7 @@
         "avg_return_pct": 3.71,
         "median_return_pct": 2.44,
         "up_rate_pct": 80.0,
-        "excess_vs_baseline_pct": 2.79
+        "excess_vs_baseline_pct": 2.64
       },
       {
         "month": 5,
@@ -301,7 +292,7 @@
         "avg_return_pct": 0.76,
         "median_return_pct": 0.73,
         "up_rate_pct": 50.0,
-        "excess_vs_baseline_pct": -0.15
+        "excess_vs_baseline_pct": -0.31
       },
       {
         "month": 6,
@@ -310,7 +301,7 @@
         "avg_return_pct": 1.58,
         "median_return_pct": 1.12,
         "up_rate_pct": 60.0,
-        "excess_vs_baseline_pct": 0.66
+        "excess_vs_baseline_pct": 0.51
       },
       {
         "month": 7,
@@ -319,7 +310,7 @@
         "avg_return_pct": 2.87,
         "median_return_pct": 3.43,
         "up_rate_pct": 80.0,
-        "excess_vs_baseline_pct": 1.96
+        "excess_vs_baseline_pct": 1.8
       },
       {
         "month": 8,
@@ -328,7 +319,7 @@
         "avg_return_pct": 1.14,
         "median_return_pct": 0.14,
         "up_rate_pct": 50.0,
-        "excess_vs_baseline_pct": 0.23
+        "excess_vs_baseline_pct": 0.07
       },
       {
         "month": 9,
@@ -337,34 +328,34 @@
         "avg_return_pct": -0.68,
         "median_return_pct": -0.24,
         "up_rate_pct": 50.0,
-        "excess_vs_baseline_pct": -1.6
+        "excess_vs_baseline_pct": -1.75
       },
       {
         "month": 10,
-        "sample_count": 11,
+        "sample_count": 10,
         "sample_adequacy": "不足",
-        "avg_return_pct": 0.84,
-        "median_return_pct": 0.35,
-        "up_rate_pct": 72.7,
-        "excess_vs_baseline_pct": -0.07
+        "avg_return_pct": 1.07,
+        "median_return_pct": 2.71,
+        "up_rate_pct": 70.0,
+        "excess_vs_baseline_pct": -0.0
       },
       {
         "month": 11,
         "sample_count": 10,
         "sample_adequacy": "不足",
-        "avg_return_pct": 1.92,
-        "median_return_pct": 1.69,
-        "up_rate_pct": 60.0,
-        "excess_vs_baseline_pct": 1.01
+        "avg_return_pct": 3.73,
+        "median_return_pct": 3.01,
+        "up_rate_pct": 70.0,
+        "excess_vs_baseline_pct": 2.66
       },
       {
         "month": 12,
-        "sample_count": 10,
+        "sample_count": 11,
         "sample_adequacy": "不足",
-        "avg_return_pct": 1.55,
-        "median_return_pct": 0.4,
-        "up_rate_pct": 50.0,
-        "excess_vs_baseline_pct": 0.63
+        "avg_return_pct": 1.33,
+        "median_return_pct": -0.13,
+        "up_rate_pct": 45.5,
+        "excess_vs_baseline_pct": 0.26
       }
     ],
     "month_definition": "月末終値から翌月末終値までの月次騰落率。日次平均ではありません。",
@@ -372,17 +363,17 @@
       "definition": "各月の最初3営業日と最後3営業日",
       "current_applicable": true,
       "turn_days": {
-        "sample_count": 721,
+        "sample_count": 725,
         "sample_adequacy": "高",
-        "avg_return_pct": 0.09,
-        "up_rate_pct": 53.4,
+        "avg_return_pct": 0.1,
+        "up_rate_pct": 53.5,
         "excess_vs_baseline_pct": 0.05
       },
       "other_days": {
-        "sample_count": 1751,
+        "sample_count": 1747,
         "sample_adequacy": "高",
-        "avg_return_pct": 0.02,
-        "up_rate_pct": 54.0,
+        "avg_return_pct": 0.03,
+        "up_rate_pct": 54.3,
         "excess_vs_baseline_pct": -0.02
       }
     },
@@ -390,54 +381,55 @@
       "definition": "3営業日連続下落後",
       "current_applicable": false,
       "next_1d": {
-        "sample_count": 288,
+        "sample_count": 289,
         "sample_adequacy": "高",
         "avg_return_pct": -0.07,
-        "up_rate_pct": 46.5,
-        "excess_vs_baseline_pct": -0.11
+        "up_rate_pct": 46.4,
+        "excess_vs_baseline_pct": -0.12
       },
       "next_20d": {
-        "sample_count": 288,
+        "sample_count": 289,
         "sample_adequacy": "高",
-        "avg_return_pct": 0.64,
-        "up_rate_pct": 63.9,
-        "excess_vs_baseline_pct": 0.59
+        "avg_return_pct": 0.74,
+        "up_rate_pct": 64.4,
+        "excess_vs_baseline_pct": 0.69
       }
     },
     "after_large_down": {
       "definition": "1日で-1.5%以下下落した後",
       "current_applicable": false,
       "next_1d": {
-        "sample_count": 114,
+        "sample_count": 112,
         "sample_adequacy": "高",
-        "avg_return_pct": 0.32,
-        "up_rate_pct": 62.3,
-        "excess_vs_baseline_pct": 0.28
+        "avg_return_pct": 0.35,
+        "up_rate_pct": 62.5,
+        "excess_vs_baseline_pct": 0.3
       },
       "next_20d": {
-        "sample_count": 114,
+        "sample_count": 112,
         "sample_adequacy": "高",
-        "avg_return_pct": 2.08,
-        "up_rate_pct": 66.7,
-        "excess_vs_baseline_pct": 2.03
+        "avg_return_pct": 2.21,
+        "up_rate_pct": 67.0,
+        "excess_vs_baseline_pct": 2.16
       }
     },
     "warning": "アノマリーは因果関係ではありません。直近10年に限定し、月別季節性は月次リターンで評価します。件数の少ない結果は参考度を下げてください。",
-    "_data_status": "fresh"
+    "_data_status": "fallback",
+    "_message": "今回NIFTY履歴を更新できなかったため前回計算結果を表示"
   },
   "score_backtest": {
     "available": true,
     "method_version": "4.7-stat-1",
     "window_years": 10,
-    "window_start": "2016-10-28",
-    "window_end": "2026-10-28",
-    "basis": "NIFTY 50 日足・直近10年、重複局面を5営業日間隔で間引き（最終 2026-10-28）",
+    "window_start": "2016-12-14",
+    "window_end": "2026-12-14",
+    "basis": "NIFTY 50 日足・直近10年、重複局面を5営業日間隔で間引き（最終 2026-12-14）",
     "baseline": {
       "sample_count": 2453,
-      "up_rate_pct": 63.1,
-      "down_rate_pct": 36.9,
-      "avg_return_20d_pct": 0.93,
-      "median_return_20d_pct": 1.09
+      "up_rate_pct": 63.8,
+      "down_rate_pct": 36.2,
+      "avg_return_20d_pct": 1.06,
+      "median_return_20d_pct": 1.18
     },
     "buy": [
       {
@@ -446,29 +438,13 @@
         "sample_adequacy": "中",
         "calibration": "WEAK_OR_CONTRADICTORY",
         "success_rate_20d_pct": 59.6,
-        "success_rate_lift_vs_baseline_pctpt": -3.5,
+        "success_rate_lift_vs_baseline_pctpt": -4.2,
         "avg_return_5d_pct": 0.05,
-        "avg_return_20d_pct": 0.35,
-        "median_return_20d_pct": 0.65,
+        "avg_return_20d_pct": 0.7,
+        "median_return_20d_pct": 1.46,
         "median_max_drawdown_20d_pct": -2.33,
-        "median_max_upside_20d_pct": 2.63,
+        "median_max_upside_20d_pct": 3.32,
         "recent_examples": [
-          {
-            "date": "2026-03-17",
-            "score": 58,
-            "return_5d_pct": -2.8359515969322957,
-            "return_20d_pct": 3.323417220958258,
-            "max_drawdown_20d_pct": -5.299783937594227,
-            "max_upside_20d_pct": 3.323417220958258
-          },
-          {
-            "date": "2026-03-24",
-            "score": 48,
-            "return_5d_pct": -0.869834674673986,
-            "return_20d_pct": 5.151359089401364,
-            "max_drawdown_20d_pct": -2.5357448368569013,
-            "max_upside_20d_pct": 7.263315933730197
-          },
           {
             "date": "2026-04-02",
             "score": 40,
@@ -492,21 +468,37 @@
             "return_20d_pct": -1.688597912750378,
             "max_drawdown_20d_pct": -3.926881441628316,
             "max_upside_20d_pct": 0.02441606706855559
+          },
+          {
+            "date": "2026-10-05",
+            "score": 54,
+            "return_5d_pct": -0.8529975726810246,
+            "return_20d_pct": 5.564434789355266,
+            "max_drawdown_20d_pct": -1.4362191458940687,
+            "max_upside_20d_pct": 5.564434789355266
+          },
+          {
+            "date": "2026-10-12",
+            "score": 38,
+            "return_5d_pct": 2.3502739974109454,
+            "return_20d_pct": 11.989706372256403,
+            "max_drawdown_20d_pct": 1.0582046070915174,
+            "max_upside_20d_pct": 11.989706372256403
           }
         ]
       },
       {
         "threshold": 55,
-        "sample_count": 6,
+        "sample_count": 5,
         "sample_adequacy": "不足",
         "calibration": "INSUFFICIENT",
-        "success_rate_20d_pct": 83.3,
-        "success_rate_lift_vs_baseline_pctpt": 20.2,
-        "avg_return_5d_pct": -1.2,
-        "avg_return_20d_pct": -0.59,
-        "median_return_20d_pct": 2.26,
-        "median_max_drawdown_20d_pct": -5.64,
-        "median_max_upside_20d_pct": 3.08,
+        "success_rate_20d_pct": 80.0,
+        "success_rate_lift_vs_baseline_pctpt": 16.2,
+        "avg_return_5d_pct": -1.91,
+        "avg_return_20d_pct": -0.78,
+        "median_return_20d_pct": 3.32,
+        "median_max_drawdown_20d_pct": -5.98,
+        "median_max_upside_20d_pct": 3.32,
         "recent_examples": [
           {
             "date": "2018-10-10",
@@ -568,33 +560,17 @@
     "sell": [
       {
         "threshold": 35,
-        "sample_count": 120,
+        "sample_count": 122,
         "sample_adequacy": "高",
         "calibration": "WEAK_OR_CONTRADICTORY",
-        "success_rate_20d_pct": 30.0,
-        "success_rate_lift_vs_baseline_pctpt": -6.9,
-        "avg_return_5d_pct": 0.26,
-        "avg_return_20d_pct": 1.41,
-        "median_return_20d_pct": 1.63,
-        "median_max_drawdown_20d_pct": -1.1,
-        "median_max_upside_20d_pct": 2.77,
+        "success_rate_20d_pct": 29.5,
+        "success_rate_lift_vs_baseline_pctpt": -6.7,
+        "avg_return_5d_pct": 0.29,
+        "avg_return_20d_pct": 1.44,
+        "median_return_20d_pct": 1.65,
+        "median_max_drawdown_20d_pct": -1.08,
+        "median_max_upside_20d_pct": 2.83,
         "recent_examples": [
-          {
-            "date": "2025-10-30",
-            "score": 40,
-            "return_5d_pct": -1.4898842059908324,
-            "return_20d_pct": 1.256286747160229,
-            "max_drawdown_20d_pct": -1.4898842059908324,
-            "max_upside_20d_pct": 1.3049770363457558
-          },
-          {
-            "date": "2025-11-18",
-            "score": 40,
-            "return_5d_pct": -0.09745253289746847,
-            "return_20d_pct": -0.19278233735559036,
-            "max_drawdown_20d_pct": -0.5868379258241463,
-            "max_upside_20d_pct": 1.179079160403007
-          },
           {
             "date": "2025-11-25",
             "score": 40,
@@ -618,30 +594,38 @@
             "return_20d_pct": 1.74475772335414,
             "max_drawdown_20d_pct": -1.183267122760845,
             "max_upside_20d_pct": 3.002862541862328
+          },
+          {
+            "date": "2026-11-05",
+            "score": 40,
+            "return_5d_pct": 3.108621406388834,
+            "return_20d_pct": 4.737005127034721,
+            "max_drawdown_20d_pct": 1.8331798211651318,
+            "max_upside_20d_pct": 6.57772470513438
+          },
+          {
+            "date": "2026-11-12",
+            "score": 48,
+            "return_5d_pct": 0.8496265714336593,
+            "return_20d_pct": 2.460339890155283,
+            "max_drawdown_20d_pct": -0.6128615952583738,
+            "max_upside_20d_pct": 3.364513317535822
           }
         ]
       },
       {
         "threshold": 55,
-        "sample_count": 10,
+        "sample_count": 11,
         "sample_adequacy": "不足",
         "calibration": "INSUFFICIENT",
-        "success_rate_20d_pct": 10.0,
-        "success_rate_lift_vs_baseline_pctpt": -26.9,
-        "avg_return_5d_pct": 0.68,
-        "avg_return_20d_pct": 2.57,
-        "median_return_20d_pct": 2.45,
-        "median_max_drawdown_20d_pct": -0.81,
-        "median_max_upside_20d_pct": 3.24,
+        "success_rate_20d_pct": 9.1,
+        "success_rate_lift_vs_baseline_pctpt": -27.1,
+        "avg_return_5d_pct": 0.86,
+        "avg_return_20d_pct": 2.62,
+        "median_return_20d_pct": 2.6,
+        "median_max_drawdown_20d_pct": -0.4,
+        "median_max_upside_20d_pct": 3.31,
         "recent_examples": [
-          {
-            "date": "2022-08-04",
-            "score": 58,
-            "return_5d_pct": 1.8188355770337283,
-            "return_20d_pct": 1.574042112530205,
-            "max_drawdown_20d_pct": -0.3975376826602095,
-            "max_upside_20d_pct": 3.3051432516396195
-          },
           {
             "date": "2023-12-07",
             "score": 58,
@@ -673,6 +657,14 @@
             "return_20d_pct": 0.1701935110411723,
             "max_drawdown_20d_pct": -2.1945790818926447,
             "max_upside_20d_pct": 1.9567158155632258
+          },
+          {
+            "date": "2026-11-13",
+            "score": 66,
+            "return_5d_pct": 2.610134304792733,
+            "return_20d_pct": 3.1307294297315824,
+            "max_drawdown_20d_pct": 0.33267977235398316,
+            "max_upside_20d_pct": 4.001901027270605
           }
         ]
       },
@@ -692,28 +684,32 @@
       }
     ],
     "warning": "テクニカル中核スコアのみの過去検証です。サンプル30未満は『不足』として扱い、現在の総合スコアの的中率とは解釈しません。",
-    "_data_status": "fresh"
+    "_data_status": "fallback",
+    "_message": "今回NIFTY履歴を更新できなかったため前回計算結果を表示"
   },
   "data_quality": {
-    "freshness": "EXPECTED_NONLIVE",
+    "freshness": "FALLBACK",
     "decision_gate": {
       "code": "HOLD",
       "label": "売買ルール判定保留",
       "allow_rule": false
     },
     "reasons": [
+      "NIFTYは今回取得できず、前回取得値を表示しています。",
+      "Brentは今回取得できず、前回取得値を表示しています。",
+      "主要3データが今回すべて更新できていないため、前兆・購入ルールを最新判断として確定しません。",
       "通常取引時間中ではないため、第1弾購入ルールは自動確定しません。"
     ],
     "core_sources": {
       "nifty": {
         "label": "NIFTY",
-        "status": "fresh",
-        "fetched_this_run": true,
+        "status": "fallback",
+        "fetched_this_run": false,
         "provider": "Google Finance + NSE Indices",
         "provider_symbol": "NIFTY_50:INDEXNSE",
-        "as_of_jst": "2026-10-28T19:01+09:00",
-        "age_minutes": 69.8,
-        "error": null
+        "as_of_jst": "2026-12-15T16:55+09:00",
+        "age_minutes": 1026.7,
+        "error": "Google/NSE Indices: Google Finance valid price not found for NIFTY_50:INDEXNSE within sanity range (5000.0, 100000.0); Yahoo Finance: HTTP 429; Retry-After=unspecified"
       },
       "usdinr": {
         "label": "USD/INR",
@@ -721,22 +717,22 @@
         "fetched_this_run": true,
         "provider": "Google Finance",
         "provider_symbol": "USD-INR",
-        "as_of_jst": "2026-10-28T20:03+09:00",
-        "age_minutes": 7.8,
+        "as_of_jst": "2026-12-16T10:01+09:00",
+        "age_minutes": 0.7,
         "error": null
       },
       "brent": {
         "label": "Brent",
-        "status": "fresh",
-        "fetched_this_run": true,
+        "status": "fallback",
+        "fetched_this_run": false,
         "provider": "Google Finance",
         "provider_symbol": "BZW00:NYMEX",
-        "as_of_jst": "2026-10-28T19:55+09:00",
-        "age_minutes": 15.8,
-        "error": null
+        "as_of_jst": "2026-12-15T16:15+09:00",
+        "age_minutes": 1066.7,
+        "error": "Google Finance: Google Finance valid price not found for BZW00:NYMEX within sanity range (10.0, 300.0); Yahoo Finance: HTTP 429; Retry-After=unspecified"
       }
     },
-    "all_core_fresh_this_run": true,
+    "all_core_fresh_this_run": false,
     "optional_context_available_count": 1,
     "official_holiday_calendar_loaded": true,
     "policy": "前回値は表示継続しても、今回取得に失敗した主要データを使って最新の売買判断を確定しない。",
@@ -745,111 +741,30 @@
     "external_data_warnings": []
   },
   "comparison": {
-    "available": true,
+    "available": false,
     "basis": "前回14:00保存値",
-    "previous_date_jst": "2026-10-27",
-    "previous_price_as_of_jst": "2026-10-27T13:57:00+09:00",
-    "values": {
-      "nifty_price": {
-        "current": 22698.85,
-        "previous": 22739.6,
-        "delta": -40.75,
-        "delta_pct": -0.179
-      },
-      "usdinr": {
-        "current": 95.153,
-        "previous": 95.2108,
-        "delta": -0.0578,
-        "delta_pct": -0.061
-      },
-      "brent": {
-        "current": 114.96,
-        "previous": 114.68,
-        "delta": 0.28,
-        "delta_pct": 0.244
-      },
-      "rsi14_confirmed": {
-        "current": 44.9,
-        "previous": 46.08,
-        "delta": -1.18,
-        "delta_pct": null
-      },
-      "rsi14_provisional": {
-        "current": 44.9,
-        "previous": 45.8,
-        "delta": -0.9,
-        "delta_pct": null
-      },
-      "macd_hist_confirmed": {
-        "current": 45.707,
-        "previous": 52.363,
-        "delta": -6.656,
-        "delta_pct": null
-      },
-      "macd_hist_provisional": {
-        "current": 45.707,
-        "previous": 50.154,
-        "delta": -4.447,
-        "delta_pct": null
-      }
-    }
+    "message": "主要データに前回値が含まれるため、今回の前回比較は保留しています。"
   },
-  "summary": "短期は5日線を上回っています。25日線・75日線より下です。RSIは44.9で中立圏です。過去類似局面の20営業日見通しは「中立」です。データ判定は「売買ルール判定保留」です。",
+  "summary": "短期は5日線を上回っています。25日線・75日線より上です。RSIは62.3で中立圏です。過去類似局面の20営業日見通しは「やや上向き」です。データ判定は「売買ルール判定保留」です。",
   "market_state": {
-    "code": "OUT_OF_HOURS",
-    "label": "取引時間外",
-    "detail": "NIFTY価格は 2026/10/28 19:01 JST 時点です。",
+    "code": "PREVIOUS_SESSION",
+    "label": "前営業日データ",
+    "detail": "NIFTY価格は 2026/12/15 16:55 JST 時点です。",
     "calendar_source": "NSE 2026 holiday calendar"
   },
   "app_version": "5.7",
   "core_fetch": {
     "nifty": {
-      "status": "fresh",
-      "fetched_this_run": true,
-      "as_of_jst": "2026-10-28T19:01+09:00",
-      "provider": "Google Finance + NSE Indices",
-      "provider_symbol": "NIFTY_50:INDEXNSE",
-      "technical_status": "fresh",
-      "technical_date": "2026-10-28",
-      "technical_error": null,
-      "history_source": "Tickjournal recent-history bridge + self-maintained Google close",
-      "history_cache_rows": 6516,
-      "history_cache_first_date": "2000-01-03",
-      "history_cache_last_date": "2026-10-28",
-      "history_bootstrap_reports": [],
-      "history_tickjournal_report": {
-        "source": "Tickjournal NIFTY 50 daily YTD",
-        "rows": 202,
-        "first_date": "2026-01-01",
-        "last_date": "2026-10-27"
-      },
-      "history_yahoo_html_report": {
-        "status": "error",
-        "error": "finance.yahoo.com: Yahoo history HTML too short (0 rows); uk.finance.yahoo.com: Yahoo history HTML too short (0 rows); ca.finance.yahoo.com: Yahoo history HTML too short (0 rows)"
-      },
-      "history_recent_contiguous": true,
-      "history_continuity": {
-        "latest": "2026-10-28",
-        "rows_120d": 84,
-        "max_gap_days": 4
-      },
-      "history_self_updates": [
-        {
-          "date": "2026-10-28",
-          "close": 22698.85,
-          "basis": "Google Finance post-close quote"
-        }
-      ],
-      "history_direct_error": null,
-      "history_archive_errors": [
-        "NSE Archives probe failed for recent trading days"
-      ],
-      "error": null
+      "status": "fallback",
+      "fetched_this_run": false,
+      "reused_previous_value": true,
+      "previous_as_of_jst": "2026-12-15T16:55+09:00",
+      "error": "Google/NSE Indices: Google Finance valid price not found for NIFTY_50:INDEXNSE within sanity range (5000.0, 100000.0); Yahoo Finance: HTTP 429; Retry-After=unspecified"
     },
     "usdinr": {
       "status": "fresh",
       "fetched_this_run": true,
-      "as_of_jst": "2026-10-28T20:03+09:00",
+      "as_of_jst": "2026-12-16T10:01+09:00",
       "provider": "Google Finance",
       "provider_symbol": "USD-INR",
       "error": null
@@ -858,16 +773,15 @@
       "status": "fallback",
       "fetched_this_run": false,
       "reused_previous_value": true,
-      "previous_as_of_jst": "2026-10-28T19:49+09:00",
+      "previous_as_of_jst": "2026-12-15T07:10+09:00",
       "error": "Twelve Data: HTTP 401: authentication/access rejected; Google Finance: Google Finance valid price not found for USD-JPY within sanity range (50.0, 300.0); Yahoo Finance: HTTP 429; Retry-After=unspecified"
     },
     "brent": {
-      "status": "fresh",
-      "fetched_this_run": true,
-      "as_of_jst": "2026-10-28T19:55+09:00",
-      "provider": "Google Finance",
-      "provider_symbol": "BZW00:NYMEX",
-      "error": null
+      "status": "fallback",
+      "fetched_this_run": false,
+      "reused_previous_value": true,
+      "previous_as_of_jst": "2026-12-15T16:15+09:00",
+      "error": "Google Finance: Google Finance valid price not found for BZW00:NYMEX within sanity range (10.0, 300.0); Yahoo Finance: HTTP 429; Retry-After=unspecified"
     }
   },
   "provider_symbols": {
@@ -887,19 +801,19 @@
       "series": {
         "usdinr": {
           "label": "USD/INR",
-          "observation_count": 34,
+          "observation_count": 76,
           "invalid_or_duplicate_count": 0,
           "first_date": "2026-09-20",
-          "latest_date": "2026-10-28",
-          "latest_as_of_jst": "2026-10-28T20:03:00+09:00",
-          "observed_reference_change_5obs_pct": 0.3694,
+          "latest_date": "2026-12-16",
+          "latest_as_of_jst": "2026-12-16T10:01:00+09:00",
+          "observed_reference_change_5obs_pct": -0.701,
           "reference_window": {
-            "start_date": "2026-10-22",
-            "start_as_of_jst": "2026-10-22T18:53:00+09:00",
-            "start_value": 94.8028,
-            "end_date": "2026-10-28",
-            "end_as_of_jst": "2026-10-28T20:03:00+09:00",
-            "end_value": 95.153,
+            "start_date": "2026-12-10",
+            "start_as_of_jst": "2026-12-10T14:01:00+09:00",
+            "start_value": 92.6656,
+            "end_date": "2026-12-16",
+            "end_as_of_jst": "2026-12-16T10:01:00+09:00",
+            "end_value": 92.016,
             "observation_count": 6
           },
           "ready_for_5obs_reference": true,
@@ -909,19 +823,19 @@
         },
         "usdjpy": {
           "label": "USD/JPY",
-          "observation_count": 27,
+          "observation_count": 67,
           "invalid_or_duplicate_count": 0,
           "first_date": "2026-09-29",
-          "latest_date": "2026-10-28",
-          "latest_as_of_jst": "2026-10-28T19:49:00+09:00",
-          "observed_reference_change_5obs_pct": 0.5534,
+          "latest_date": "2026-12-15",
+          "latest_as_of_jst": "2026-12-15T07:10:00+09:00",
+          "observed_reference_change_5obs_pct": 0.7556,
           "reference_window": {
-            "start_date": "2026-10-22",
-            "start_as_of_jst": "2026-10-22T18:28:00+09:00",
-            "start_value": 157.0195,
-            "end_date": "2026-10-28",
-            "end_as_of_jst": "2026-10-28T19:49:00+09:00",
-            "end_value": 157.8885,
+            "start_date": "2026-12-08",
+            "start_as_of_jst": "2026-12-08T13:52:00+09:00",
+            "start_value": 160.537,
+            "end_date": "2026-12-15",
+            "end_as_of_jst": "2026-12-15T07:10:00+09:00",
+            "end_value": 161.75,
             "observation_count": 6
           },
           "ready_for_5obs_reference": true,
@@ -931,19 +845,19 @@
         },
         "brent": {
           "label": "Brent",
-          "observation_count": 33,
+          "observation_count": 68,
           "invalid_or_duplicate_count": 0,
           "first_date": "2026-09-19",
-          "latest_date": "2026-10-28",
-          "latest_as_of_jst": "2026-10-28T19:55:00+09:00",
-          "observed_reference_change_5obs_pct": 2.3322,
+          "latest_date": "2026-12-15",
+          "latest_as_of_jst": "2026-12-15T16:15:00+09:00",
+          "observed_reference_change_5obs_pct": -5.5631,
           "reference_window": {
-            "start_date": "2026-10-22",
-            "start_as_of_jst": "2026-10-22T18:45:00+09:00",
-            "start_value": 112.34,
-            "end_date": "2026-10-28",
-            "end_as_of_jst": "2026-10-28T19:55:00+09:00",
-            "end_value": 114.96,
+            "start_date": "2026-12-09",
+            "start_as_of_jst": "2026-12-09T13:15:00+09:00",
+            "start_value": 88.44,
+            "end_date": "2026-12-15",
+            "end_as_of_jst": "2026-12-15T16:15:00+09:00",
+            "end_value": 83.52,
             "observation_count": 6
           },
           "ready_for_5obs_reference": true,
@@ -953,19 +867,19 @@
         },
         "india_vix": {
           "label": "India VIX",
-          "observation_count": 27,
+          "observation_count": 59,
           "invalid_or_duplicate_count": 0,
           "first_date": "2026-09-18",
-          "latest_date": "2026-10-28",
-          "latest_as_of_jst": "2026-10-28T19:13:00+09:00",
-          "observed_reference_change_5obs_pct": 3.5714,
+          "latest_date": "2026-12-15",
+          "latest_as_of_jst": "2026-12-15T19:19:00+09:00",
+          "observed_reference_change_5obs_pct": -1.3167,
           "reference_window": {
-            "start_date": "2026-10-21",
-            "start_as_of_jst": "2026-10-21T19:13:00+09:00",
-            "start_value": 15.68,
-            "end_date": "2026-10-28",
-            "end_as_of_jst": "2026-10-28T19:13:00+09:00",
-            "end_value": 16.24,
+            "start_date": "2026-12-08",
+            "start_as_of_jst": "2026-12-08T19:19:00+09:00",
+            "start_value": 14.43,
+            "end_date": "2026-12-15",
+            "end_as_of_jst": "2026-12-15T19:19:00+09:00",
+            "end_value": 14.24,
             "observation_count": 6
           },
           "ready_for_5obs_reference": true,
@@ -987,9 +901,9 @@
     "execution_plan_version": "5.8-execution-2"
   },
   "data_lineage": {
-    "fetched_at_jst": "2026-10-28T20:10:46+09:00",
+    "fetched_at_jst": "2026-12-16T10:01:40+09:00",
     "market_open": false,
-    "market_state": "OUT_OF_HOURS",
+    "market_state": "PREVIOUS_SESSION",
     "calendar_source": "NSE 2026 holiday calendar",
     "analytics_method_version": "4.8-stat-1",
     "analytics_window_years": 10,
@@ -997,20 +911,20 @@
       "nifty": {
         "source": "Google Finance + NSE Indices",
         "provider_symbol": "NIFTY_50:INDEXNSE",
-        "quote_time_jst": "2026-10-28T19:01+09:00",
-        "fetched_at_jst": "2026-10-28T20:10:46+09:00",
-        "data_age_minutes": 69.8,
-        "status": "fresh",
-        "fallback_used": false,
+        "quote_time_jst": "2026-12-15T16:55+09:00",
+        "fetched_at_jst": "2026-12-16T10:01:40+09:00",
+        "data_age_minutes": 1026.7,
+        "status": "fallback",
+        "fallback_used": true,
         "provisional": false,
         "market_open": false
       },
       "usdinr": {
         "source": "Google Finance",
         "provider_symbol": "USD-INR",
-        "quote_time_jst": "2026-10-28T20:03+09:00",
-        "fetched_at_jst": "2026-10-28T20:10:46+09:00",
-        "data_age_minutes": 7.8,
+        "quote_time_jst": "2026-12-16T10:01+09:00",
+        "fetched_at_jst": "2026-12-16T10:01:40+09:00",
+        "data_age_minutes": 0.7,
         "status": "fresh",
         "fallback_used": false,
         "provisional": false,
@@ -1019,61 +933,57 @@
       "brent": {
         "source": "Google Finance",
         "provider_symbol": "BZW00:NYMEX",
-        "quote_time_jst": "2026-10-28T19:55+09:00",
-        "fetched_at_jst": "2026-10-28T20:10:46+09:00",
-        "data_age_minutes": 15.8,
-        "status": "fresh",
-        "fallback_used": false,
+        "quote_time_jst": "2026-12-15T16:15+09:00",
+        "fetched_at_jst": "2026-12-16T10:01:40+09:00",
+        "data_age_minutes": 1066.7,
+        "status": "fallback",
+        "fallback_used": true,
         "provisional": false,
         "market_open": false
       }
     },
     "nifty_technicals": {
-      "technical_date": "2026-10-28",
-      "technical_status": "fresh",
+      "technical_date": "2026-12-14",
+      "technical_status": null,
       "technical_basis": "前営業日までの確定日足",
       "provisional_available": false
     },
     "history": {
-      "source": "Tickjournal recent-history bridge + self-maintained Google close",
-      "rows": 6516,
-      "first_date": "2000-01-03",
-      "last_date": "2026-10-28",
-      "recent_contiguous": true,
-      "continuity": {
-        "latest": "2026-10-28",
-        "rows_120d": 84,
-        "max_gap_days": 4
-      },
-      "ready_for_current_technicals": true
+      "source": null,
+      "rows": null,
+      "first_date": null,
+      "last_date": null,
+      "recent_contiguous": null,
+      "continuity": null,
+      "ready_for_current_technicals": false
     }
   },
   "technical_forecast": {
     "available": true,
     "method_version": "4.8-stat-1",
     "window_years": 10,
-    "basis_date": "2026-10-28",
-    "basis_price": 22698.85,
+    "basis_date": "2026-12-14",
+    "basis_price": 25931.5,
     "basis": "確定日足テクニカル（同一時点）",
     "analog_count": 40,
-    "median_similarity_distance": 0.79,
+    "median_similarity_distance": 0.95,
     "consensus": "中立混在",
     "horizons": {
       "1": {
         "trading_days": 1,
-        "label": "上向き",
+        "label": "中立",
         "sample_count": 40,
         "sample_adequacy": "中",
         "statistical_reference": "中",
-        "median_return_pct": 0.52,
-        "mean_return_pct": 0.13,
-        "q25_return_pct": -0.49,
-        "q75_return_pct": 0.89,
-        "historical_up_share_pct": 57.5,
-        "median_price": 22817.73,
-        "q25_price": 22588.17,
-        "q75_price": 22901.88,
-        "median_max_drawdown_pct": 0.52
+        "median_return_pct": -0.12,
+        "mean_return_pct": -0.26,
+        "q25_return_pct": -0.93,
+        "q75_return_pct": 0.56,
+        "historical_up_share_pct": 45.0,
+        "median_price": 25899.51,
+        "q25_price": 25691.53,
+        "q75_price": 26077.88,
+        "median_max_drawdown_pct": -0.12
       },
       "3": {
         "trading_days": 3,
@@ -1081,15 +991,15 @@
         "sample_count": 40,
         "sample_adequacy": "中",
         "statistical_reference": "中",
-        "median_return_pct": 0.06,
-        "mean_return_pct": 0.07,
-        "q25_return_pct": -1.32,
-        "q75_return_pct": 1.45,
-        "historical_up_share_pct": 50.0,
-        "median_price": 22712.91,
-        "q25_price": 22400.23,
-        "q75_price": 23028.63,
-        "median_max_drawdown_pct": -0.37
+        "median_return_pct": 0.15,
+        "mean_return_pct": -0.02,
+        "q25_return_pct": -1.18,
+        "q75_return_pct": 0.97,
+        "historical_up_share_pct": 52.5,
+        "median_price": 25971.0,
+        "q25_price": 25625.33,
+        "q75_price": 26183.56,
+        "median_max_drawdown_pct": -0.67
       },
       "14": {
         "trading_days": 14,
@@ -1097,15 +1007,15 @@
         "sample_count": 40,
         "sample_adequacy": "中",
         "statistical_reference": "中",
-        "median_return_pct": 0.65,
-        "mean_return_pct": 0.7,
-        "q25_return_pct": -2.17,
-        "q75_return_pct": 3.88,
-        "historical_up_share_pct": 52.5,
-        "median_price": 22846.45,
-        "q25_price": 22205.68,
-        "q75_price": 23579.52,
-        "median_max_drawdown_pct": -1.82
+        "median_return_pct": 0.72,
+        "mean_return_pct": 0.55,
+        "q25_return_pct": -1.76,
+        "q75_return_pct": 2.36,
+        "historical_up_share_pct": 60.0,
+        "median_price": 26119.26,
+        "q25_price": 25474.67,
+        "q75_price": 26544.46,
+        "median_max_drawdown_pct": -1.41
       }
     },
     "method": "直近10年の類似テクニカル局面を使い、1・3・14営業日後の分布を集計。",
@@ -1113,50 +1023,50 @@
     "_data_status": "fresh",
     "basis_consistency": "OK",
     "basis_snapshot_version": "5.2-basis-1",
-    "basis_source": "Tickjournal recent-history bridge + self-maintained Google close"
+    "basis_source": "nifty_daily_history.json"
   },
   "trade_guide": {
     "available": true,
     "decision_eligible": false,
     "action_code": "HOLD",
     "action_label": "判定保留",
-    "market_stage_code": "WAIT",
-    "market_stage_label": "待機",
+    "market_stage_code": "TRANCHE2",
+    "market_stage_label": "第2弾相当・短期反転",
     "technical_basis_used": "確定日足テクニカル（同一時点）",
-    "buy_condition_count": 1,
+    "buy_condition_count": 4,
     "buy_condition_total": 5,
-    "sell_condition_count": 1,
+    "sell_condition_count": 0,
     "sell_condition_total": 4,
     "buy_conditions": [
       {
         "key": "low_zone",
         "label": "調整・低位",
         "met": false,
-        "detail": "RSI 44.9 / 25日線乖離 -0.3%"
+        "detail": "RSI 62.3 / 25日線乖離 +1.3%"
       },
       {
         "key": "rsi_improving",
         "label": "RSI改善",
-        "met": false,
-        "detail": "46.0 → 44.9"
+        "met": true,
+        "detail": "62.2 → 62.3"
       },
       {
         "key": "macd_improving",
         "label": "MACD改善",
-        "met": false,
-        "detail": "Hist +50.80 → +45.71"
+        "met": true,
+        "detail": "Hist -74.99 → -74.19"
       },
       {
         "key": "above_ma5",
         "label": "5日線回復",
         "met": true,
-        "detail": "22699 / MA5 22698"
+        "detail": "25932 / MA5 25894"
       },
       {
         "key": "above_ma25",
         "label": "25日線回復",
-        "met": false,
-        "detail": "22699 / MA25 22770"
+        "met": true,
+        "detail": "25932 / MA25 25603"
       }
     ],
     "sell_conditions": [
@@ -1164,42 +1074,41 @@
         "key": "rsi_high",
         "label": "RSI高位",
         "met": false,
-        "detail": "RSI 44.9"
+        "detail": "RSI 62.3"
       },
       {
         "key": "ma25_extended",
         "label": "25日線上方乖離",
         "met": false,
-        "detail": "-0.3%"
+        "detail": "+1.3%"
       },
       {
         "key": "macd_worsening",
         "label": "MACD悪化",
-        "met": true,
-        "detail": "Hist +50.80 → +45.71"
+        "met": false,
+        "detail": "Hist -74.99 → -74.19"
       },
       {
         "key": "below_ma5",
         "label": "5日線割れ",
         "met": false,
-        "detail": "22699 / MA5 22698"
+        "detail": "25932 / MA5 25894"
       }
     ],
-    "external_risk": "CAUTION",
-    "external_risk_factors": [
-      "Brent 115.0"
-    ],
+    "external_risk": "NORMAL",
+    "external_risk_factors": [],
     "forecast_consensus": "中立混在",
     "forecast_14d_label": "中立",
-    "caution": true,
+    "caution": false,
     "reasons": [
-      "○ 5日線回復：22699 / MA5 22698",
-      "△ MACD悪化：Hist +50.80 → +45.71",
-      "△ 外部環境警戒：Brent 115.0"
+      "○ RSI改善：62.2 → 62.3",
+      "○ MACD改善：Hist -74.99 → -74.19",
+      "○ 5日線回復：25932 / MA5 25894",
+      "○ 25日線回復：25932 / MA25 25603"
     ],
     "rule_note": "3分割の市場段階を示す目安です。実際の注文は、既に実施した購入段階・資金配分・投信締切を確認して決定してください。",
-    "basis_date": "2026-10-28",
-    "basis_price": 22698.85,
+    "basis_date": "2026-12-14",
+    "basis_price": 25931.5,
     "basis_consistency": "OK",
     "basis_snapshot_version": "5.2-basis-1",
     "external_data_state": "OK",
@@ -1214,987 +1123,1005 @@
       "window_trading_days": 30,
       "price": [
         {
-          "date": "2026-09-15",
-          "close": 23118.6,
-          "ma5": 23412.22,
-          "ma25": 24014.56,
-          "ma75": 24007.84
+          "date": "2026-11-02",
+          "close": 23440.8,
+          "ma5": 22975.85,
+          "ma25": 22753.54,
+          "ma75": 23593.25
         },
         {
-          "date": "2026-09-16",
-          "close": 23217.6,
-          "ma5": 23328.72,
-          "ma25": 23964.4,
-          "ma75": 24005.64
+          "date": "2026-11-03",
+          "close": 23810.85,
+          "ma5": 23188.07,
+          "ma25": 22780.35,
+          "ma75": 23589.75
         },
         {
-          "date": "2026-09-17",
-          "close": 23270.6,
-          "ma5": 23296.54,
-          "ma25": 23917.79,
-          "ma75": 24002.81
+          "date": "2026-11-04",
+          "close": 23960.6,
+          "ma5": 23440.42,
+          "ma25": 22827.56,
+          "ma75": 23584.77
         },
         {
-          "date": "2026-09-18",
-          "close": 23346.4,
-          "ma5": 23270.26,
-          "ma25": 23875.81,
-          "ma75": 24002.02
+          "date": "2026-11-05",
+          "close": 24536.6,
+          "ma5": 23760.39,
+          "ma25": 22900.38,
+          "ma75": 23588.75
         },
         {
-          "date": "2026-09-21",
-          "close": 23414.3,
-          "ma5": 23273.5,
-          "ma25": 23837.74,
-          "ma75": 24001.99
+          "date": "2026-11-06",
+          "close": 25030.35,
+          "ma5": 24155.84,
+          "ma25": 22996.78,
+          "ma75": 23599.98
         },
         {
-          "date": "2026-09-22",
-          "close": 23329.0,
-          "ma5": 23315.58,
-          "ma25": 23799.39,
-          "ma75": 24001.48
+          "date": "2026-11-08",
+          "close": 24986.4,
+          "ma5": 24464.96,
+          "ma25": 23099.35,
+          "ma75": 23613.18
         },
         {
-          "date": "2026-09-23",
-          "close": 23446.8,
-          "ma5": 23361.42,
-          "ma25": 23771.07,
-          "ma75": 24005.8
+          "date": "2026-11-09",
+          "close": 25044.65,
+          "ma5": 24711.72,
+          "ma25": 23198.91,
+          "ma75": 23628.85
         },
         {
-          "date": "2026-09-24",
-          "close": 23063.1,
-          "ma5": 23319.92,
-          "ma25": 23730.46,
-          "ma75": 24003.41
+          "date": "2026-11-11",
+          "close": 25255.05,
+          "ma5": 24970.61,
+          "ma25": 23298.07,
+          "ma75": 23648.68
         },
         {
-          "date": "2026-09-25",
-          "close": 23140.5,
-          "ma5": 23278.74,
-          "ma25": 23686.81,
-          "ma75": 24002.42
+          "date": "2026-11-12",
+          "close": 25299.35,
+          "ma5": 25123.16,
+          "ma25": 23405.92,
+          "ma75": 23666.06
         },
         {
-          "date": "2026-09-28",
-          "close": 22780.25,
-          "ma5": 23151.93,
-          "ma25": 23627.94,
-          "ma75": 23997.34
+          "date": "2026-11-13",
+          "close": 25144.3,
+          "ma5": 25145.95,
+          "ma25": 23522.42,
+          "ma75": 23681.52
         },
         {
-          "date": "2026-09-29",
-          "close": 22716.2,
-          "ma5": 23029.37,
-          "ma25": 23567.82,
-          "ma75": 23985.25
+          "date": "2026-11-16",
+          "close": 25291.1,
+          "ma5": 25206.89,
+          "ma25": 23633.25,
+          "ma75": 23695.39
         },
         {
-          "date": "2026-09-30",
-          "close": 22620.45,
-          "ma5": 22864.1,
-          "ma25": 23499.26,
-          "ma75": 23968.8
+          "date": "2026-11-17",
+          "close": 25387.4,
+          "ma5": 25275.44,
+          "ma25": 23754.21,
+          "ma75": 23709.66
         },
         {
-          "date": "2026-10-01",
-          "close": 22421.95,
-          "ma5": 22735.87,
-          "ma25": 23427.83,
-          "ma75": 23947.91
+          "date": "2026-11-18",
+          "close": 25227.95,
+          "ma5": 25270.02,
+          "ma25": 23854.45,
+          "ma75": 23720.92
         },
         {
-          "date": "2026-10-05",
-          "close": 22555.75,
-          "ma5": 22618.92,
-          "ma25": 23366.42,
-          "ma75": 23927.51
+          "date": "2026-11-19",
+          "close": 25514.3,
+          "ma5": 25313.01,
+          "ma25": 23970.11,
+          "ma75": 23730.79
         },
         {
-          "date": "2026-10-06",
-          "close": 22776.1,
-          "ma5": 22618.09,
-          "ma25": 23310.44,
-          "ma75": 23908.95
+          "date": "2026-11-20",
+          "close": 25800.6,
+          "ma5": 25444.27,
+          "ma25": 24082.24,
+          "ma75": 23746.6
         },
         {
-          "date": "2026-10-07",
-          "close": 22603.05,
-          "ma5": 22595.46,
-          "ma25": 23251.35,
-          "ma75": 23890.15
+          "date": "2026-11-23",
+          "close": 25349.65,
+          "ma5": 25455.98,
+          "ma25": 24170.38,
+          "ma75": 23756.27
         },
         {
-          "date": "2026-10-08",
-          "close": 22231.8,
-          "ma5": 22517.73,
-          "ma25": 23178.39,
-          "ma75": 23865.2
+          "date": "2026-11-25",
+          "close": 25819.25,
+          "ma5": 25542.35,
+          "ma25": 24287.59,
+          "ma75": 23772.04
         },
         {
-          "date": "2026-10-09",
-          "close": 22520.45,
-          "ma5": 22537.43,
-          "ma25": 23122.63,
-          "ma75": 23847.82
+          "date": "2026-11-26",
+          "close": 25884.5,
+          "ma5": 25673.66,
+          "ma25": 24410.52,
+          "ma75": 23789.56
         },
         {
-          "date": "2026-10-12",
-          "close": 22363.35,
-          "ma5": 22498.95,
-          "ma25": 23062.22,
-          "ma75": 23825.71
+          "date": "2026-11-27",
+          "close": 25607.2,
+          "ma5": 25692.24,
+          "ma25": 24527.3,
+          "ma75": 23803.21
         },
         {
-          "date": "2026-10-13",
-          "close": 22721.95,
-          "ma5": 22488.12,
-          "ma25": 23015.19,
-          "ma75": 23807.92
+          "date": "2026-11-30",
+          "close": 26150.55,
+          "ma5": 25762.23,
+          "ma25": 24669.32,
+          "ma75": 23825.59
         },
         {
-          "date": "2026-10-14",
-          "close": 22622.7,
-          "ma5": 22492.05,
-          "ma25": 22968.94,
-          "ma75": 23790.27
+          "date": "2026-12-01",
+          "close": 25893.25,
+          "ma5": 25870.95,
+          "ma25": 24794.93,
+          "ma75": 23845.02
         },
         {
-          "date": "2026-10-15",
-          "close": 22997.35,
-          "ma5": 22645.16,
-          "ma25": 22943.43,
-          "ma75": 23778.69
+          "date": "2026-12-02",
+          "close": 25670.0,
+          "ma5": 25841.1,
+          "ma25": 24911.74,
+          "ma75": 23862.01
         },
         {
-          "date": "2026-10-16",
-          "close": 23146.15,
-          "ma5": 22770.3,
-          "ma25": 22932.01,
-          "ma75": 23767.23
+          "date": "2026-12-03",
+          "close": 25648.5,
+          "ma5": 25793.9,
+          "ma25": 25029.72,
+          "ma75": 23879.11
         },
         {
-          "date": "2026-10-19",
-          "close": 22888.95,
-          "ma5": 22875.42,
-          "ma25": 22908.46,
-          "ma75": 23750.07
+          "date": "2026-12-04",
+          "close": 25698.9,
+          "ma5": 25812.24,
+          "ma25": 25140.21,
+          "ma75": 23897.93
         },
         {
-          "date": "2026-10-21",
-          "close": 22811.35,
-          "ma5": 22893.3,
-          "ma25": 22884.99,
-          "ma75": 23730.61
+          "date": "2026-12-07",
+          "close": 25921.2,
+          "ma5": 25766.37,
+          "ma25": 25254.93,
+          "ma75": 23921.48
         },
         {
-          "date": "2026-10-22",
-          "close": 22687.65,
-          "ma5": 22906.29,
-          "ma25": 22867.75,
-          "ma75": 23707.37
+          "date": "2026-12-08",
+          "close": 25935.35,
+          "ma5": 25774.79,
+          "ma25": 25354.71,
+          "ma75": 23946.24
         },
         {
-          "date": "2026-10-23",
-          "close": 22600.0,
-          "ma5": 22826.82,
-          "ma25": 22843.05,
-          "ma75": 23683.39
+          "date": "2026-12-09",
+          "close": 25963.35,
+          "ma5": 25833.46,
+          "ma25": 25440.81,
+          "ma75": 23969.32
         },
         {
-          "date": "2026-10-26",
-          "close": 22753.2,
-          "ma5": 22748.23,
-          "ma25": 22822.35,
-          "ma75": 23668.34
+          "date": "2026-12-10",
+          "close": 25719.45,
+          "ma5": 25847.65,
+          "ma25": 25511.17,
+          "ma75": 23988.89
         },
         {
-          "date": "2026-10-27",
-          "close": 22749.75,
-          "ma5": 22720.39,
-          "ma25": 22798.48,
-          "ma75": 23652.16
+          "date": "2026-12-11",
+          "close": 25921.8,
+          "ma5": 25892.23,
+          "ma25": 25566.58,
+          "ma75": 24011.59
         },
         {
-          "date": "2026-10-28",
-          "close": 22698.85,
-          "ma5": 22697.89,
-          "ma25": 22769.87,
-          "ma75": 23632.06
+          "date": "2026-12-14",
+          "close": 25931.5,
+          "ma5": 25894.29,
+          "ma25": 25602.62,
+          "ma75": 24032.89
         }
       ],
       "rsi14": [
         {
-          "date": "2026-09-15",
-          "value": 22.23
+          "date": "2026-11-02",
+          "value": 61.03
         },
         {
-          "date": "2026-09-16",
-          "value": 27.31
+          "date": "2026-11-03",
+          "value": 66.59
         },
         {
-          "date": "2026-09-17",
-          "value": 29.95
+          "date": "2026-11-04",
+          "value": 68.55
         },
         {
-          "date": "2026-09-18",
-          "value": 33.66
+          "date": "2026-11-05",
+          "value": 74.69
         },
         {
-          "date": "2026-09-21",
-          "value": 36.89
+          "date": "2026-11-06",
+          "value": 78.55
         },
         {
-          "date": "2026-09-22",
-          "value": 34.61
+          "date": "2026-11-08",
+          "value": 77.42
         },
         {
-          "date": "2026-09-23",
-          "value": 40.11
+          "date": "2026-11-09",
+          "value": 77.88
         },
         {
-          "date": "2026-09-24",
-          "value": 30.97
+          "date": "2026-11-11",
+          "value": 79.49
         },
         {
-          "date": "2026-09-25",
-          "value": 34.23
+          "date": "2026-11-12",
+          "value": 79.82
         },
         {
-          "date": "2026-09-28",
-          "value": 27.69
+          "date": "2026-11-13",
+          "value": 75.22
         },
         {
-          "date": "2026-09-29",
-          "value": 26.71
+          "date": "2026-11-16",
+          "value": 76.59
         },
         {
-          "date": "2026-09-30",
-          "value": 25.27
+          "date": "2026-11-17",
+          "value": 77.48
         },
         {
-          "date": "2026-10-01",
-          "value": 22.57
+          "date": "2026-11-18",
+          "value": 72.59
         },
         {
-          "date": "2026-10-05",
-          "value": 28.15
+          "date": "2026-11-19",
+          "value": 75.57
         },
         {
-          "date": "2026-10-06",
-          "value": 36.31
+          "date": "2026-11-20",
+          "value": 78.13
         },
         {
-          "date": "2026-10-07",
-          "value": 33.13
+          "date": "2026-11-23",
+          "value": 66.34
         },
         {
-          "date": "2026-10-08",
-          "value": 27.55
+          "date": "2026-11-25",
+          "value": 71.21
         },
         {
-          "date": "2026-10-09",
-          "value": 36.5
+          "date": "2026-11-26",
+          "value": 71.82
         },
         {
-          "date": "2026-10-12",
-          "value": 34.04
+          "date": "2026-11-27",
+          "value": 65.47
         },
         {
-          "date": "2026-10-13",
-          "value": 43.43
+          "date": "2026-11-30",
+          "value": 70.9
         },
         {
-          "date": "2026-10-14",
-          "value": 41.66
+          "date": "2026-12-01",
+          "value": 65.64
         },
         {
-          "date": "2026-10-15",
-          "value": 49.94
+          "date": "2026-12-02",
+          "value": 61.38
         },
         {
-          "date": "2026-10-16",
-          "value": 52.81
+          "date": "2026-12-03",
+          "value": 60.97
         },
         {
-          "date": "2026-10-19",
-          "value": 47.72
+          "date": "2026-12-04",
+          "value": 61.62
         },
         {
-          "date": "2026-10-21",
-          "value": 46.27
+          "date": "2026-12-07",
+          "value": 64.42
         },
         {
-          "date": "2026-10-22",
-          "value": 43.98
+          "date": "2026-12-08",
+          "value": 64.6
         },
         {
-          "date": "2026-10-23",
-          "value": 42.38
+          "date": "2026-12-09",
+          "value": 64.97
         },
         {
-          "date": "2026-10-26",
-          "value": 46.08
+          "date": "2026-12-10",
+          "value": 59.14
         },
         {
-          "date": "2026-10-27",
-          "value": 46.0
+          "date": "2026-12-11",
+          "value": 62.17
         },
         {
-          "date": "2026-10-28",
-          "value": 44.9
+          "date": "2026-12-14",
+          "value": 62.32
         }
       ],
       "macd_hist": [
         {
-          "date": "2026-09-15",
-          "value": -91.964
+          "date": "2026-11-02",
+          "value": 100.722
         },
         {
-          "date": "2026-09-16",
-          "value": -87.731
+          "date": "2026-11-03",
+          "value": 139.447
         },
         {
-          "date": "2026-09-17",
-          "value": -75.578
+          "date": "2026-11-04",
+          "value": 166.82
         },
         {
-          "date": "2026-09-18",
-          "value": -57.469
+          "date": "2026-11-05",
+          "value": 212.463
         },
         {
-          "date": "2026-09-21",
-          "value": -36.951
+          "date": "2026-11-06",
+          "value": 261.433
         },
         {
-          "date": "2026-09-22",
-          "value": -25.69
+          "date": "2026-11-08",
+          "value": 275.01
         },
         {
-          "date": "2026-09-23",
-          "value": -7.802
+          "date": "2026-11-09",
+          "value": 271.587
         },
         {
-          "date": "2026-09-24",
-          "value": -18.685
+          "date": "2026-11-11",
+          "value": 266.779
         },
         {
-          "date": "2026-09-25",
-          "value": -17.562
+          "date": "2026-11-12",
+          "value": 250.147
         },
         {
-          "date": "2026-09-28",
-          "value": -36.862
+          "date": "2026-11-13",
+          "value": 213.683
         },
         {
-          "date": "2026-09-29",
-          "value": -48.964
+          "date": "2026-11-16",
+          "value": 185.477
         },
         {
-          "date": "2026-09-30",
-          "value": -57.832
+          "date": "2026-11-17",
+          "value": 160.28
         },
         {
-          "date": "2026-10-01",
-          "value": -70.633
+          "date": "2026-11-18",
+          "value": 121.604
         },
         {
-          "date": "2026-10-05",
-          "value": -63.861
+          "date": "2026-11-19",
+          "value": 104.678
         },
         {
-          "date": "2026-10-06",
-          "value": -39.507
+          "date": "2026-11-20",
+          "value": 102.031
         },
         {
-          "date": "2026-10-07",
-          "value": -30.425
+          "date": "2026-11-23",
+          "value": 61.191
         },
         {
-          "date": "2026-10-08",
-          "value": -43.971
+          "date": "2026-11-25",
+          "value": 57.16
         },
         {
-          "date": "2026-10-09",
-          "value": -28.776
+          "date": "2026-11-26",
+          "value": 50.478
         },
         {
-          "date": "2026-10-12",
-          "value": -24.744
+          "date": "2026-11-27",
+          "value": 20.507
         },
         {
-          "date": "2026-10-13",
-          "value": 5.046
+          "date": "2026-11-30",
+          "value": 29.837
         },
         {
-          "date": "2026-10-14",
-          "value": 20.189
+          "date": "2026-12-01",
+          "value": 12.146
         },
         {
-          "date": "2026-10-15",
-          "value": 55.555
+          "date": "2026-12-02",
+          "value": -19.407
         },
         {
-          "date": "2026-10-16",
-          "value": 87.203
+          "date": "2026-12-03",
+          "value": -45.076
         },
         {
-          "date": "2026-10-19",
-          "value": 88.753
+          "date": "2026-12-04",
+          "value": -61.02
         },
         {
-          "date": "2026-10-21",
-          "value": 82.615
+          "date": "2026-12-07",
+          "value": -58.924
         },
         {
-          "date": "2026-10-22",
-          "value": 68.851
+          "date": "2026-12-08",
+          "value": -58.779
         },
         {
-          "date": "2026-10-23",
-          "value": 53.172
+          "date": "2026-12-09",
+          "value": -58.847
         },
         {
-          "date": "2026-10-26",
-          "value": 52.363
+          "date": "2026-12-10",
+          "value": -76.263
         },
         {
-          "date": "2026-10-27",
-          "value": 50.802
+          "date": "2026-12-11",
+          "value": -74.987
         },
         {
-          "date": "2026-10-28",
-          "value": 45.707
+          "date": "2026-12-14",
+          "value": -74.186
         }
       ]
     },
     "external": {
       "usdinr": [
         {
-          "date": "2026-09-24",
-          "value": 95.9624,
-          "as_of_jst": "2026-09-24T18:33+09:00",
+          "date": "2026-11-12",
+          "value": 94.0814,
+          "as_of_jst": "2026-11-12T22:19+09:00",
           "provider": "Google Finance"
         },
         {
-          "date": "2026-09-25",
-          "value": 95.8256,
-          "as_of_jst": "2026-09-25T22:45+09:00",
+          "date": "2026-11-13",
+          "value": 94.2408,
+          "as_of_jst": "2026-11-13T21:54+09:00",
           "provider": "Google Finance"
         },
         {
-          "date": "2026-09-26",
-          "value": 95.8175,
-          "as_of_jst": "2026-09-26T15:27+09:00",
+          "date": "2026-11-14",
+          "value": 94.2864,
+          "as_of_jst": "2026-11-14T03:00+09:00",
           "provider": "Google Finance"
         },
         {
-          "date": "2026-09-28",
-          "value": 96.0058,
-          "as_of_jst": "2026-09-28T23:50+09:00",
+          "date": "2026-11-16",
+          "value": 93.9248,
+          "as_of_jst": "2026-11-16T22:14+09:00",
           "provider": "Google Finance"
         },
         {
-          "date": "2026-09-29",
-          "value": 95.9034,
-          "as_of_jst": "2026-09-29T20:06+09:00",
+          "date": "2026-11-17",
+          "value": 93.5185,
+          "as_of_jst": "2026-11-17T23:11+09:00",
           "provider": "Google Finance"
         },
         {
-          "date": "2026-09-30",
-          "value": 95.8734,
-          "as_of_jst": "2026-09-30T19:56+09:00",
+          "date": "2026-11-18",
+          "value": 93.416,
+          "as_of_jst": "2026-11-18T22:43+09:00",
           "provider": "Google Finance"
         },
         {
-          "date": "2026-10-01",
-          "value": 96.2618,
-          "as_of_jst": "2026-10-01T20:21+09:00",
+          "date": "2026-11-19",
+          "value": 93.2908,
+          "as_of_jst": "2026-11-19T23:10+09:00",
           "provider": "Google Finance"
         },
         {
-          "date": "2026-10-02",
-          "value": 96.1357,
-          "as_of_jst": "2026-10-02T19:54+09:00",
+          "date": "2026-11-20",
+          "value": 92.669,
+          "as_of_jst": "2026-11-20T22:52+09:00",
           "provider": "Google Finance"
         },
         {
-          "date": "2026-10-03",
-          "value": 96.1163,
-          "as_of_jst": "2026-10-03T01:19+09:00",
+          "date": "2026-11-21",
+          "value": 92.6602,
+          "as_of_jst": "2026-11-21T03:47+09:00",
           "provider": "Google Finance"
         },
         {
-          "date": "2026-10-04",
-          "value": 96.3255,
-          "as_of_jst": "2026-10-04T12:37+09:00",
+          "date": "2026-11-23",
+          "value": 92.9628,
+          "as_of_jst": "2026-11-23T14:02+09:00",
           "provider": "Google Finance"
         },
         {
-          "date": "2026-10-05",
-          "value": 96.3206,
-          "as_of_jst": "2026-10-05T21:03+09:00",
+          "date": "2026-11-24",
+          "value": 92.7759,
+          "as_of_jst": "2026-11-24T13:53+09:00",
           "provider": "Google Finance"
         },
         {
-          "date": "2026-10-06",
-          "value": 96.3997,
-          "as_of_jst": "2026-10-06T23:01+09:00",
+          "date": "2026-11-25",
+          "value": 92.6008,
+          "as_of_jst": "2026-11-25T14:02+09:00",
           "provider": "Google Finance"
         },
         {
-          "date": "2026-10-07",
-          "value": 96.8218,
-          "as_of_jst": "2026-10-07T22:34+09:00",
+          "date": "2026-11-26",
+          "value": 92.4768,
+          "as_of_jst": "2026-11-26T23:45+09:00",
           "provider": "Google Finance"
         },
         {
-          "date": "2026-10-08",
-          "value": 96.8474,
-          "as_of_jst": "2026-10-08T20:50+09:00",
+          "date": "2026-11-27",
+          "value": 92.9404,
+          "as_of_jst": "2026-11-27T23:50+09:00",
           "provider": "Google Finance"
         },
         {
-          "date": "2026-10-09",
-          "value": 96.7161,
-          "as_of_jst": "2026-10-09T20:44+09:00",
+          "date": "2026-11-28",
+          "value": 92.9285,
+          "as_of_jst": "2026-11-28T04:32+09:00",
           "provider": "Google Finance"
         },
         {
-          "date": "2026-10-10",
-          "value": 96.7755,
-          "as_of_jst": "2026-10-10T11:23+09:00",
+          "date": "2026-11-30",
+          "value": 92.753,
+          "as_of_jst": "2026-11-30T14:04+09:00",
           "provider": "Google Finance"
         },
         {
-          "date": "2026-10-12",
-          "value": 95.619,
-          "as_of_jst": "2026-10-12T21:51+09:00",
+          "date": "2026-12-01",
+          "value": 91.8662,
+          "as_of_jst": "2026-12-01T14:01+09:00",
           "provider": "Google Finance"
         },
         {
-          "date": "2026-10-13",
-          "value": 95.2227,
-          "as_of_jst": "2026-10-13T21:32+09:00",
+          "date": "2026-12-02",
+          "value": 93.1554,
+          "as_of_jst": "2026-12-02T17:09+09:00",
           "provider": "Google Finance"
         },
         {
-          "date": "2026-10-14",
-          "value": 95.1492,
-          "as_of_jst": "2026-10-14T18:54+09:00",
+          "date": "2026-12-03",
+          "value": 92.9598,
+          "as_of_jst": "2026-12-03T21:50+09:00",
           "provider": "Google Finance"
         },
         {
-          "date": "2026-10-15",
-          "value": 94.9942,
-          "as_of_jst": "2026-10-15T18:29+09:00",
+          "date": "2026-12-04",
+          "value": 92.9161,
+          "as_of_jst": "2026-12-04T14:45+09:00",
           "provider": "Google Finance"
         },
         {
-          "date": "2026-10-16",
-          "value": 94.8738,
-          "as_of_jst": "2026-10-16T23:53+09:00",
+          "date": "2026-12-05",
+          "value": 92.9813,
+          "as_of_jst": "2026-12-05T04:15+09:00",
           "provider": "Google Finance"
         },
         {
-          "date": "2026-10-19",
-          "value": 94.8818,
-          "as_of_jst": "2026-10-19T19:29+09:00",
+          "date": "2026-12-07",
+          "value": 92.8003,
+          "as_of_jst": "2026-12-07T13:53+09:00",
           "provider": "Google Finance"
         },
         {
-          "date": "2026-10-20",
-          "value": 94.8505,
-          "as_of_jst": "2026-10-20T18:40+09:00",
+          "date": "2026-12-08",
+          "value": 92.5747,
+          "as_of_jst": "2026-12-08T14:03+09:00",
           "provider": "Google Finance"
         },
         {
-          "date": "2026-10-21",
-          "value": 94.4465,
-          "as_of_jst": "2026-10-21T18:53+09:00",
+          "date": "2026-12-09",
+          "value": 92.461,
+          "as_of_jst": "2026-12-09T13:59+09:00",
           "provider": "Google Finance"
         },
         {
-          "date": "2026-10-22",
-          "value": 94.8028,
-          "as_of_jst": "2026-10-22T18:53+09:00",
+          "date": "2026-12-10",
+          "value": 92.6656,
+          "as_of_jst": "2026-12-10T14:01+09:00",
           "provider": "Google Finance"
         },
         {
-          "date": "2026-10-23",
-          "value": 94.9006,
-          "as_of_jst": "2026-10-23T18:44+09:00",
+          "date": "2026-12-11",
+          "value": 92.597,
+          "as_of_jst": "2026-12-11T14:03+09:00",
           "provider": "Google Finance"
         },
         {
-          "date": "2026-10-24",
-          "value": 94.9026,
-          "as_of_jst": "2026-10-24T00:21+09:00",
+          "date": "2026-12-12",
+          "value": 92.3994,
+          "as_of_jst": "2026-12-12T03:29+09:00",
           "provider": "Google Finance"
         },
         {
-          "date": "2026-10-26",
-          "value": 95.1826,
-          "as_of_jst": "2026-10-26T19:48+09:00",
+          "date": "2026-12-14",
+          "value": 92.4495,
+          "as_of_jst": "2026-12-14T14:04+09:00",
           "provider": "Google Finance"
         },
         {
-          "date": "2026-10-27",
-          "value": 95.1276,
-          "as_of_jst": "2026-10-27T19:11+09:00",
+          "date": "2026-12-15",
+          "value": 92.1685,
+          "as_of_jst": "2026-12-15T07:10+09:00",
           "provider": "Google Finance"
         },
         {
-          "date": "2026-10-28",
-          "value": 95.153,
-          "as_of_jst": "2026-10-28T20:03+09:00",
+          "date": "2026-12-16",
+          "value": 92.016,
+          "as_of_jst": "2026-12-16T10:01+09:00",
           "provider": "Google Finance"
         }
       ],
       "brent": [
         {
-          "date": "2026-09-23",
-          "value": 97.1,
-          "as_of_jst": "2026-09-23T23:57+09:00",
+          "date": "2026-11-04",
+          "value": 117.7,
+          "as_of_jst": "2026-11-04T10:27+09:00",
           "provider": "Google Finance"
         },
         {
-          "date": "2026-09-24",
-          "value": 100.11,
-          "as_of_jst": "2026-09-24T18:34+09:00",
+          "date": "2026-11-12",
+          "value": 93.54,
+          "as_of_jst": "2026-11-12T22:03+09:00",
           "provider": "Google Finance"
         },
         {
-          "date": "2026-09-25",
-          "value": 98.82,
-          "as_of_jst": "2026-09-25T22:33+09:00",
+          "date": "2026-11-13",
+          "value": 96.13,
+          "as_of_jst": "2026-11-13T21:36+09:00",
           "provider": "Google Finance"
         },
         {
-          "date": "2026-09-26",
-          "value": 97.47,
-          "as_of_jst": "2026-09-26T06:50+09:00",
+          "date": "2026-11-14",
+          "value": 95.67,
+          "as_of_jst": "2026-11-14T02:52+09:00",
           "provider": "Google Finance"
         },
         {
-          "date": "2026-09-28",
-          "value": 99.76,
-          "as_of_jst": "2026-09-28T23:40+09:00",
+          "date": "2026-11-16",
+          "value": 94.84,
+          "as_of_jst": "2026-11-16T22:12+09:00",
           "provider": "Google Finance"
         },
         {
-          "date": "2026-09-29",
-          "value": 97.03,
-          "as_of_jst": "2026-09-29T19:51+09:00",
+          "date": "2026-11-17",
+          "value": 93.97,
+          "as_of_jst": "2026-11-17T22:59+09:00",
           "provider": "Google Finance"
         },
         {
-          "date": "2026-09-30",
-          "value": 97.47,
-          "as_of_jst": "2026-09-30T19:50+09:00",
+          "date": "2026-11-18",
+          "value": 92.77,
+          "as_of_jst": "2026-11-18T22:28+09:00",
           "provider": "Google Finance"
         },
         {
-          "date": "2026-10-01",
-          "value": 100.59,
-          "as_of_jst": "2026-10-01T20:00+09:00",
+          "date": "2026-11-19",
+          "value": 92.83,
+          "as_of_jst": "2026-11-19T23:01+09:00",
           "provider": "Google Finance"
         },
         {
-          "date": "2026-10-02",
-          "value": 99.86,
-          "as_of_jst": "2026-10-02T19:46+09:00",
+          "date": "2026-11-20",
+          "value": 91.34,
+          "as_of_jst": "2026-11-20T22:33+09:00",
           "provider": "Google Finance"
         },
         {
-          "date": "2026-10-03",
-          "value": 102.7,
-          "as_of_jst": "2026-10-03T06:50+09:00",
+          "date": "2026-11-21",
+          "value": 91.82,
+          "as_of_jst": "2026-11-21T03:29+09:00",
           "provider": "Google Finance"
         },
         {
-          "date": "2026-10-05",
-          "value": 102.42,
-          "as_of_jst": "2026-10-05T20:54+09:00",
+          "date": "2026-11-23",
+          "value": 92.57,
+          "as_of_jst": "2026-11-23T13:49+09:00",
           "provider": "Google Finance"
         },
         {
-          "date": "2026-10-06",
-          "value": 98.21,
-          "as_of_jst": "2026-10-06T22:49+09:00",
+          "date": "2026-11-24",
+          "value": 88.73,
+          "as_of_jst": "2026-11-24T13:49+09:00",
           "provider": "Google Finance"
         },
         {
-          "date": "2026-10-07",
-          "value": 102.1,
-          "as_of_jst": "2026-10-07T22:29+09:00",
+          "date": "2026-11-25",
+          "value": 93.17,
+          "as_of_jst": "2026-11-25T23:49+09:00",
           "provider": "Google Finance"
         },
         {
-          "date": "2026-10-08",
-          "value": 104.46,
-          "as_of_jst": "2026-10-08T20:41+09:00",
+          "date": "2026-11-26",
+          "value": 96.15,
+          "as_of_jst": "2026-11-26T23:35+09:00",
           "provider": "Google Finance"
         },
         {
-          "date": "2026-10-09",
-          "value": 102.71,
-          "as_of_jst": "2026-10-09T20:28+09:00",
+          "date": "2026-11-27",
+          "value": 95.43,
+          "as_of_jst": "2026-11-27T23:34+09:00",
           "provider": "Google Finance"
         },
         {
-          "date": "2026-10-10",
-          "value": 104.43,
-          "as_of_jst": "2026-10-10T06:50+09:00",
+          "date": "2026-11-28",
+          "value": 95.32,
+          "as_of_jst": "2026-11-28T04:25+09:00",
           "provider": "Google Finance"
         },
         {
-          "date": "2026-10-12",
-          "value": 106.79,
-          "as_of_jst": "2026-10-12T21:39+09:00",
+          "date": "2026-11-30",
+          "value": 96.33,
+          "as_of_jst": "2026-11-30T13:42+09:00",
           "provider": "Google Finance"
         },
         {
-          "date": "2026-10-13",
-          "value": 104.6,
-          "as_of_jst": "2026-10-13T21:20+09:00",
+          "date": "2026-12-01",
+          "value": 95.82,
+          "as_of_jst": "2026-12-01T10:24+09:00",
           "provider": "Google Finance"
         },
         {
-          "date": "2026-10-14",
-          "value": 105.88,
-          "as_of_jst": "2026-10-14T18:47+09:00",
+          "date": "2026-12-02",
+          "value": 95.82,
+          "as_of_jst": "2026-12-02T00:21+09:00",
           "provider": "Google Finance"
         },
         {
-          "date": "2026-10-15",
-          "value": 104.07,
-          "as_of_jst": "2026-10-15T18:21+09:00",
+          "date": "2026-12-03",
+          "value": 91.16,
+          "as_of_jst": "2026-12-03T21:15+09:00",
           "provider": "Google Finance"
         },
         {
-          "date": "2026-10-16",
-          "value": 105.83,
-          "as_of_jst": "2026-10-16T23:49+09:00",
+          "date": "2026-12-04",
+          "value": 89.34,
+          "as_of_jst": "2026-12-04T14:15+09:00",
           "provider": "Google Finance"
         },
         {
-          "date": "2026-10-19",
-          "value": 108.62,
-          "as_of_jst": "2026-10-19T19:16+09:00",
+          "date": "2026-12-05",
+          "value": 88.82,
+          "as_of_jst": "2026-12-05T03:15+09:00",
           "provider": "Google Finance"
         },
         {
-          "date": "2026-10-20",
-          "value": 111.54,
-          "as_of_jst": "2026-10-20T18:36+09:00",
+          "date": "2026-12-07",
+          "value": 90.05,
+          "as_of_jst": "2026-12-07T13:15+09:00",
           "provider": "Google Finance"
         },
         {
-          "date": "2026-10-21",
-          "value": 110.13,
-          "as_of_jst": "2026-10-21T18:45+09:00",
+          "date": "2026-12-08",
+          "value": 87.34,
+          "as_of_jst": "2026-12-08T13:15+09:00",
           "provider": "Google Finance"
         },
         {
-          "date": "2026-10-22",
-          "value": 112.34,
-          "as_of_jst": "2026-10-22T18:45+09:00",
+          "date": "2026-12-09",
+          "value": 88.44,
+          "as_of_jst": "2026-12-09T13:15+09:00",
           "provider": "Google Finance"
         },
         {
-          "date": "2026-10-23",
-          "value": 114.48,
-          "as_of_jst": "2026-10-23T18:38+09:00",
+          "date": "2026-12-10",
+          "value": 87.76,
+          "as_of_jst": "2026-12-10T13:15+09:00",
           "provider": "Google Finance"
         },
         {
-          "date": "2026-10-24",
-          "value": 116.31,
-          "as_of_jst": "2026-10-24T00:14+09:00",
+          "date": "2026-12-11",
+          "value": 86.32,
+          "as_of_jst": "2026-12-11T12:15+09:00",
           "provider": "Google Finance"
         },
         {
-          "date": "2026-10-26",
-          "value": 115.04,
-          "as_of_jst": "2026-10-26T19:41+09:00",
+          "date": "2026-12-12",
+          "value": 82.74,
+          "as_of_jst": "2026-12-12T07:15+09:00",
           "provider": "Google Finance"
         },
         {
-          "date": "2026-10-27",
-          "value": 115.94,
-          "as_of_jst": "2026-10-27T19:02+09:00",
+          "date": "2026-12-14",
+          "value": 83.88,
+          "as_of_jst": "2026-12-14T13:15+09:00",
           "provider": "Google Finance"
         },
         {
-          "date": "2026-10-28",
-          "value": 114.96,
-          "as_of_jst": "2026-10-28T19:55+09:00",
+          "date": "2026-12-15",
+          "value": 83.52,
+          "as_of_jst": "2026-12-15T16:15+09:00",
           "provider": "Google Finance"
         }
       ],
       "india_vix": [
         {
-          "date": "2026-09-18",
-          "value": 11.38,
-          "as_of_jst": "2026-09-18T19:13+09:00",
+          "date": "2026-11-02",
+          "value": 15.5,
+          "as_of_jst": "2026-11-02T19:13+09:00",
           "provider": "Google Finance"
         },
         {
-          "date": "2026-09-21",
-          "value": 11.25,
-          "as_of_jst": "2026-09-21T19:12+09:00",
+          "date": "2026-11-03",
+          "value": 15.72,
+          "as_of_jst": "2026-11-03T19:14+09:00",
           "provider": "Google Finance"
         },
         {
-          "date": "2026-09-22",
-          "value": 11.0,
-          "as_of_jst": "2026-09-22T19:12+09:00",
+          "date": "2026-11-04",
+          "value": 15.27,
+          "as_of_jst": "2026-11-04T19:13+09:00",
           "provider": "Google Finance"
         },
         {
-          "date": "2026-09-23",
-          "value": 10.34,
-          "as_of_jst": "2026-09-23T19:12+09:00",
+          "date": "2026-11-05",
+          "value": 15.58,
+          "as_of_jst": "2026-11-05T19:13+09:00",
           "provider": "Google Finance"
         },
         {
-          "date": "2026-09-24",
-          "value": 12.69,
-          "as_of_jst": "2026-09-24T19:13+09:00",
+          "date": "2026-11-06",
+          "value": 17.46,
+          "as_of_jst": "2026-11-06T19:13+09:00",
           "provider": "Google Finance"
         },
         {
-          "date": "2026-09-25",
-          "value": 12.16,
-          "as_of_jst": "2026-09-25T19:12+09:00",
+          "date": "2026-11-09",
+          "value": 17.42,
+          "as_of_jst": "2026-11-09T19:14+09:00",
           "provider": "Google Finance"
         },
         {
-          "date": "2026-09-28",
-          "value": 13.64,
-          "as_of_jst": "2026-09-28T19:12+09:00",
+          "date": "2026-11-11",
+          "value": 17.56,
+          "as_of_jst": "2026-11-11T19:13+09:00",
           "provider": "Google Finance"
         },
         {
-          "date": "2026-09-29",
-          "value": 13.41,
-          "as_of_jst": "2026-09-29T19:13+09:00",
+          "date": "2026-11-12",
+          "value": 16.62,
+          "as_of_jst": "2026-11-12T19:13+09:00",
           "provider": "Google Finance"
         },
         {
-          "date": "2026-09-30",
-          "value": 13.49,
-          "as_of_jst": "2026-09-30T19:13+09:00",
+          "date": "2026-11-13",
+          "value": 15.5,
+          "as_of_jst": "2026-11-13T19:13+09:00",
           "provider": "Google Finance"
         },
         {
-          "date": "2026-10-01",
-          "value": 14.45,
-          "as_of_jst": "2026-10-01T19:13+09:00",
+          "date": "2026-11-16",
+          "value": 15.7,
+          "as_of_jst": "2026-11-16T19:13+09:00",
           "provider": "Google Finance"
         },
         {
-          "date": "2026-10-05",
-          "value": 14.78,
-          "as_of_jst": "2026-10-05T19:12+09:00",
+          "date": "2026-11-17",
+          "value": 15.52,
+          "as_of_jst": "2026-11-17T19:14+09:00",
           "provider": "Google Finance"
         },
         {
-          "date": "2026-10-06",
-          "value": 13.61,
-          "as_of_jst": "2026-10-06T19:13+09:00",
+          "date": "2026-11-18",
+          "value": 15.52,
+          "as_of_jst": "2026-11-18T19:02+09:00",
           "provider": "Google Finance"
         },
         {
-          "date": "2026-10-07",
-          "value": 13.88,
-          "as_of_jst": "2026-10-07T19:12+09:00",
+          "date": "2026-11-19",
+          "value": 16.11,
+          "as_of_jst": "2026-11-19T19:13+09:00",
           "provider": "Google Finance"
         },
         {
-          "date": "2026-10-08",
-          "value": 15.28,
-          "as_of_jst": "2026-10-08T19:12+09:00",
+          "date": "2026-11-20",
+          "value": 17.32,
+          "as_of_jst": "2026-11-20T19:13+09:00",
           "provider": "Google Finance"
         },
         {
-          "date": "2026-10-09",
-          "value": 14.38,
-          "as_of_jst": "2026-10-09T19:13+09:00",
+          "date": "2026-11-23",
+          "value": 17.7,
+          "as_of_jst": "2026-11-23T19:14+09:00",
           "provider": "Google Finance"
         },
         {
-          "date": "2026-10-12",
-          "value": 15.25,
-          "as_of_jst": "2026-10-12T19:13+09:00",
+          "date": "2026-11-25",
+          "value": 17.7,
+          "as_of_jst": "2026-11-25T19:00+09:00",
           "provider": "Google Finance"
         },
         {
-          "date": "2026-10-13",
-          "value": 14.12,
-          "as_of_jst": "2026-10-13T19:14+09:00",
+          "date": "2026-11-26",
+          "value": 16.84,
+          "as_of_jst": "2026-11-26T19:13+09:00",
           "provider": "Google Finance"
         },
         {
-          "date": "2026-10-14",
-          "value": 14.62,
-          "as_of_jst": "2026-10-14T19:13+09:00",
+          "date": "2026-11-27",
+          "value": 16.54,
+          "as_of_jst": "2026-11-27T19:13+09:00",
           "provider": "Google Finance"
         },
         {
-          "date": "2026-10-15",
-          "value": 14.02,
-          "as_of_jst": "2026-10-15T19:13+09:00",
+          "date": "2026-11-30",
+          "value": 16.16,
+          "as_of_jst": "2026-11-30T19:13+09:00",
           "provider": "Google Finance"
         },
         {
-          "date": "2026-10-16",
-          "value": 14.02,
-          "as_of_jst": "2026-10-16T19:00+09:00",
+          "date": "2026-12-01",
+          "value": 15.77,
+          "as_of_jst": "2026-12-01T19:14+09:00",
           "provider": "Google Finance"
         },
         {
-          "date": "2026-10-19",
-          "value": 14.77,
-          "as_of_jst": "2026-10-19T19:14+09:00",
+          "date": "2026-12-02",
+          "value": 16.2,
+          "as_of_jst": "2026-12-02T17:14+09:00",
           "provider": "Google Finance"
         },
         {
-          "date": "2026-10-21",
-          "value": 15.68,
-          "as_of_jst": "2026-10-21T19:13+09:00",
+          "date": "2026-12-03",
+          "value": 15.31,
+          "as_of_jst": "2026-12-03T19:13+09:00",
           "provider": "Google Finance"
         },
         {
-          "date": "2026-10-22",
-          "value": 15.76,
-          "as_of_jst": "2026-10-22T19:13+09:00",
+          "date": "2026-12-04",
+          "value": 15.06,
+          "as_of_jst": "2026-12-04T19:14+09:00",
           "provider": "Google Finance"
         },
         {
-          "date": "2026-10-23",
-          "value": 16.86,
-          "as_of_jst": "2026-10-23T19:13+09:00",
+          "date": "2026-12-07",
+          "value": 15.06,
+          "as_of_jst": "2026-12-07T19:14+09:00",
           "provider": "Google Finance"
         },
         {
-          "date": "2026-10-26",
-          "value": 17.16,
-          "as_of_jst": "2026-10-26T19:13+09:00",
+          "date": "2026-12-08",
+          "value": 14.43,
+          "as_of_jst": "2026-12-08T19:19+09:00",
           "provider": "Google Finance"
         },
         {
-          "date": "2026-10-27",
-          "value": 16.4,
-          "as_of_jst": "2026-10-27T19:14+09:00",
+          "date": "2026-12-09",
+          "value": 14.43,
+          "as_of_jst": "2026-12-09T19:06+09:00",
           "provider": "Google Finance"
         },
         {
-          "date": "2026-10-28",
-          "value": 16.24,
-          "as_of_jst": "2026-10-28T19:13+09:00",
+          "date": "2026-12-10",
+          "value": 14.52,
+          "as_of_jst": "2026-12-10T19:18+09:00",
+          "provider": "Google Finance"
+        },
+        {
+          "date": "2026-12-11",
+          "value": 14.84,
+          "as_of_jst": "2026-12-11T19:18+09:00",
+          "provider": "Google Finance"
+        },
+        {
+          "date": "2026-12-14",
+          "value": 14.84,
+          "as_of_jst": "2026-12-14T14:04+09:00",
+          "provider": "Google Finance"
+        },
+        {
+          "date": "2026-12-15",
+          "value": 14.24,
+          "as_of_jst": "2026-12-15T19:19+09:00",
           "provider": "Google Finance"
         }
       ]
@@ -2204,23 +2131,23 @@
   "source_summary": {
     "nifty_current": {
       "provider": "Google Finance + NSE Indices",
-      "as_of_jst": "2026-10-28T19:01+09:00"
+      "as_of_jst": "2026-12-15T16:55+09:00"
     },
     "nifty_history": {
-      "provider": "Tickjournal recent-history bridge + self-maintained Google close",
-      "last_date": "2026-10-28",
-      "rows": 6516
+      "provider": null,
+      "last_date": null,
+      "rows": null
     }
   },
   "reference_data": {
     "version": "5.1-ref-2",
-    "generated_at_jst": "2026-10-28T20:10:46+09:00",
+    "generated_at_jst": "2026-12-16T10:01:40+09:00",
     "items": [
       {
         "key": "generated",
         "label": "判定生成",
         "role": "生成時刻",
-        "as_of_jst": "2026-10-28T20:10:46+09:00",
+        "as_of_jst": "2026-12-16T10:01:40+09:00",
         "date": null,
         "provider": "GitHub Actions",
         "age_minutes": 0,
@@ -2233,49 +2160,49 @@
         "key": "nifty_current",
         "label": "NIFTY現在値",
         "role": "判断主体",
-        "as_of_jst": "2026-10-28T19:01+09:00",
+        "as_of_jst": "2026-12-15T16:55+09:00",
         "date": null,
         "provider": "Google Finance + NSE Indices",
-        "age_minutes": 69,
-        "freshness": "参考",
+        "age_minutes": 1026,
+        "freshness": "利用不可",
         "basis": "現在値",
-        "freshness_code": "REFERENCE",
-        "status_note": "直近セッションの取得値"
+        "freshness_code": "UNAVAILABLE",
+        "status_note": "NIFTY現在値を今回取得できていません。"
       },
       {
         "key": "nifty_confirmed",
         "label": "NIFTY確定日足",
         "role": "基準履歴",
         "as_of_jst": null,
-        "date": "2026-10-28",
-        "provider": "Tickjournal recent-history bridge + self-maintained Google close",
+        "date": "2026-12-14",
+        "provider": null,
         "age_minutes": null,
         "freshness": "最新",
         "basis": "移動平均・RSI・MACDの確定基準",
         "freshness_code": "LATEST",
-        "status_note": "最新確定日足 2026-10-28"
+        "status_note": "最新確定日足 2026-12-14"
       },
       {
         "key": "usdinr",
         "label": "USD/INR",
         "role": "外部参考",
-        "as_of_jst": "2026-10-28T20:03+09:00",
+        "as_of_jst": "2026-12-16T10:01+09:00",
         "date": null,
         "provider": "Google Finance",
-        "age_minutes": 7,
+        "age_minutes": 0,
         "freshness": "最新",
         "basis": null,
         "freshness_code": "LATEST",
-        "status_note": "7分前"
+        "status_note": "0分前"
       },
       {
         "key": "usdjpy",
         "label": "USD/JPY",
         "role": "円換算参考",
-        "as_of_jst": "2026-10-28T19:49+09:00",
+        "as_of_jst": "2026-12-15T07:10+09:00",
         "date": null,
         "provider": "Google Finance",
-        "age_minutes": 21,
+        "age_minutes": 1611,
         "freshness": "利用不可",
         "basis": null,
         "freshness_code": "UNAVAILABLE",
@@ -2285,10 +2212,10 @@
         "key": "inrjpy",
         "label": "INR/JPY",
         "role": "円換算参考",
-        "as_of_jst": "2026-10-28T19:49+09:00",
+        "as_of_jst": "2026-12-15T07:10+09:00",
         "date": null,
         "provider": "Derived: USD/JPY ÷ USD/INR",
-        "age_minutes": 21,
+        "age_minutes": 1611,
         "freshness": "利用不可",
         "basis": "円換算参考。2つの為替レートのうち古い時刻を基準時刻として表示。",
         "freshness_code": "UNAVAILABLE",
@@ -2298,36 +2225,36 @@
         "key": "brent",
         "label": "Brent",
         "role": "外部参考",
-        "as_of_jst": "2026-10-28T19:55+09:00",
+        "as_of_jst": "2026-12-15T16:15+09:00",
         "date": null,
         "provider": "Google Finance",
-        "age_minutes": 15,
-        "freshness": "最新",
+        "age_minutes": 1066,
+        "freshness": "利用不可",
         "basis": null,
-        "freshness_code": "LATEST",
-        "status_note": "15分前"
+        "freshness_code": "UNAVAILABLE",
+        "status_note": "Brentを今回取得できていません。"
       },
       {
         "key": "india_vix",
         "label": "India VIX",
         "role": "外部参考",
-        "as_of_jst": "2026-10-28T19:13+09:00",
+        "as_of_jst": "2026-12-15T19:19+09:00",
         "date": null,
         "provider": "Google Finance",
-        "age_minutes": 57,
-        "freshness": "最新",
+        "age_minutes": 882,
+        "freshness": "利用不可",
         "basis": null,
-        "freshness_code": "LATEST",
-        "status_note": "57分前"
+        "freshness_code": "UNAVAILABLE",
+        "status_note": "India VIXを今回取得できていません。"
       }
     ],
     "note": "時刻はすべてJST。NIFTYを判断主体、USD/JPY・INR/JPYを円換算参考、USD/INR・原油・VIXを外部参考として表示します。",
     "prediction_basis": {
-      "date": "2026-10-28",
-      "price": 22698.85,
+      "date": "2026-12-14",
+      "price": 25931.5,
       "type": "confirmed",
       "label": "確定日足テクニカル（同一時点）",
-      "source": "Tickjournal recent-history bridge + self-maintained Google close",
+      "source": "nifty_daily_history.json",
       "quote_as_of_jst": null,
       "consistency": "OK"
     },
@@ -2344,39 +2271,39 @@
     "version": "5.2-basis-1",
     "type": "confirmed",
     "label": "確定日足テクニカル（同一時点）",
-    "date": "2026-10-28",
-    "price": 22698.85,
+    "date": "2026-12-14",
+    "price": 25931.5,
     "quote_as_of_jst": null,
-    "source": "Tickjournal recent-history bridge + self-maintained Google close",
-    "ma5": 22697.89,
-    "ma25": 22769.87,
-    "ma75": 23632.06,
-    "rsi14": 44.9,
+    "source": "nifty_daily_history.json",
+    "ma5": 25894.29,
+    "ma25": 25602.62,
+    "ma75": 24032.89,
+    "rsi14": 62.32,
     "rsi_method": "Wilder smoothed RSI14 (initial 14-difference mean)",
-    "macd_hist": 45.707,
-    "ret5_pct": -0.49,
-    "vol20_annualized_pct": 14.2,
+    "macd_hist": -74.186,
+    "ret5_pct": 0.04,
+    "vol20_annualized_pct": 15.53,
     "consistency": "price / MA / RSI / MACD / forecast all use this snapshot"
   },
   "history_1400": {
     "version": "5.3-history-2",
     "saved": false,
     "replaced_existing": false,
-    "record_count": 15,
-    "date_jst": "2026-10-28",
-    "current_date_has_record": true,
-    "current_date_selected_price_as_of_jst": "2026-10-28T14:00:00+09:00",
+    "record_count": 46,
+    "date_jst": "2026-12-16",
+    "current_date_has_record": false,
+    "current_date_selected_price_as_of_jst": null,
     "message": "14:00保存時間帯外です。"
   },
   "operational_state": {
     "version": "5.4-status-2",
     "code": "CONFIRMED",
     "label": "確定済",
-    "detail": "2026-10-28 の確定日足を利用できます。",
-    "raw_code": "OUT_OF_HOURS",
-    "raw_label": "取引時間外",
+    "detail": "最新確定日足 2026-12-14 を利用しています。",
+    "raw_code": "PREVIOUS_SESSION",
+    "raw_label": "前営業日データ",
     "regular_trading_day": true,
-    "technical_date": "2026-10-28"
+    "technical_date": "2026-12-14"
   },
   "quality_state": {
     "version": "5.4-status-2",
@@ -2384,14 +2311,14 @@
     "label": "一部参考",
     "data": {
       "nifty_current": {
-        "code": "REFERENCE",
-        "label": "参考",
-        "note": "直近セッションの取得値"
+        "code": "UNAVAILABLE",
+        "label": "利用不可",
+        "note": "NIFTY現在値を今回取得できていません。"
       },
       "nifty_confirmed": {
         "code": "LATEST",
         "label": "最新",
-        "note": "最新確定日足 2026-10-28"
+        "note": "最新確定日足 2026-12-14"
       },
       "nifty_provisional": {
         "code": "UNAVAILABLE",
@@ -2401,7 +2328,7 @@
       "usdinr": {
         "code": "LATEST",
         "label": "最新",
-        "note": "7分前"
+        "note": "0分前"
       },
       "usdjpy": {
         "code": "UNAVAILABLE",
@@ -2409,9 +2336,9 @@
         "note": "USD/JPYを今回取得できていません。"
       },
       "brent": {
-        "code": "LATEST",
-        "label": "最新",
-        "note": "15分前"
+        "code": "UNAVAILABLE",
+        "label": "利用不可",
+        "note": "Brentを今回取得できていません。"
       },
       "inrjpy": {
         "code": "UNAVAILABLE",
@@ -2419,68 +2346,68 @@
         "note": "USD/INRまたはUSD/JPYが利用不可です。"
       },
       "india_vix": {
-        "code": "LATEST",
-        "label": "最新",
-        "note": "57分前"
+        "code": "UNAVAILABLE",
+        "label": "利用不可",
+        "note": "India VIXを今回取得できていません。"
       }
     },
     "principle": "NIFTY判断主体、円換算FX、その他外部参考を分離し、最新・参考・古い・利用不可の4分類で表示。"
   },
   "forecast_verification": {
     "method_version": "5.6-eval-2",
-    "forecast_count": 12,
-    "pending_count": 12,
+    "forecast_count": 43,
+    "pending_count": 13,
     "horizons": {
       "1": {
-        "evaluated_count": 11,
-        "sample_adequacy": "低",
-        "median_absolute_return_error_pct": 0.824,
-        "mean_absolute_return_error_pct": 0.706,
-        "median_price_error_pct": 0.82,
-        "range_25_75_hit_pct": 36.4,
-        "direction_match_pct": 45.5
+        "evaluated_count": 42,
+        "sample_adequacy": "中",
+        "median_absolute_return_error_pct": 0.883,
+        "mean_absolute_return_error_pct": 0.967,
+        "median_price_error_pct": 0.883,
+        "range_25_75_hit_pct": 21.4,
+        "direction_match_pct": 14.3
       },
       "3": {
-        "evaluated_count": 9,
-        "sample_adequacy": "不足",
-        "median_absolute_return_error_pct": 1.062,
-        "mean_absolute_return_error_pct": 1.296,
-        "median_price_error_pct": 1.064,
-        "range_25_75_hit_pct": 66.7,
-        "direction_match_pct": 33.3
+        "evaluated_count": 40,
+        "sample_adequacy": "中",
+        "median_absolute_return_error_pct": 1.21,
+        "mean_absolute_return_error_pct": 1.666,
+        "median_price_error_pct": 1.208,
+        "range_25_75_hit_pct": 50.0,
+        "direction_match_pct": 30.0
       },
       "14": {
-        "evaluated_count": 0,
-        "sample_adequacy": "不足",
-        "median_absolute_return_error_pct": null,
-        "mean_absolute_return_error_pct": null,
-        "median_price_error_pct": null,
-        "range_25_75_hit_pct": null,
-        "direction_match_pct": null
+        "evaluated_count": 29,
+        "sample_adequacy": "低",
+        "median_absolute_return_error_pct": 4.838,
+        "mean_absolute_return_error_pct": 5.584,
+        "median_price_error_pct": 4.842,
+        "range_25_75_hit_pct": 27.6,
+        "direction_match_pct": 55.2
       }
     },
     "note": "誤差・レンジ内率・方向一致率は過去予測の検証指標であり、将来の上昇確率ではありません。",
     "evaluation_states": {
       "1": {
-        "EVALUATED": 11,
-        "PENDING": 1,
-        "MISSING_DATA": 0,
+        "EVALUATED": 42,
+        "PENDING": 0,
+        "MISSING_DATA": 1,
         "UNEVALUABLE": 0
       },
       "3": {
-        "EVALUATED": 9,
-        "PENDING": 3,
-        "MISSING_DATA": 0,
+        "EVALUATED": 40,
+        "PENDING": 2,
+        "MISSING_DATA": 1,
         "UNEVALUABLE": 0
       },
       "14": {
-        "EVALUATED": 0,
-        "PENDING": 12,
-        "MISSING_DATA": 0,
-        "UNEVALUABLE": 0
+        "EVALUATED": 29,
+        "PENDING": 11,
+        "MISSING_DATA": 1,
+        "UNEVALUABLE": 2
       }
     },
-    "history_record_count": 15,
+    "history_record_count": 46,
     "excluded_history_records": [
       {
         "snapshot_date_jst": "2026-10-05",
@@ -2496,31 +2423,31 @@
       }
     ],
     "latest_evaluated": {
-      "forecast_id": "2026-10-27",
-      "snapshot_date_jst": "2026-10-27",
+      "forecast_id": "2026-12-11",
+      "snapshot_date_jst": "2026-12-11",
       "results": {
         "1": {
           "status": "EVALUATED",
-          "target_date": "2026-10-28",
-          "actual_close": 22698.85,
-          "actual_return_pct": -0.179,
-          "actual_direction": "下向き",
+          "target_date": "2026-12-14",
+          "actual_close": 25931.5,
+          "actual_return_pct": 1.058,
+          "actual_direction": "上向き",
           "forecast_direction": "中立",
           "direction_match": false,
-          "median_return_error_pct": -0.169,
-          "absolute_median_return_error_pct": 0.169,
-          "median_price_error_pct": 0.166,
-          "range_25_75_hit": true
+          "median_return_error_pct": 0.718,
+          "absolute_median_return_error_pct": 0.718,
+          "median_price_error_pct": 0.723,
+          "range_25_75_hit": false
         },
         "3": {
           "status": "PENDING",
-          "target_date": "2026-10-30",
+          "target_date": "2026-12-16",
           "reason": "NOT_DUE"
         },
         "14": {
-          "status": "PENDING",
-          "target_date": "2026-11-17",
-          "reason": "NOT_DUE"
+          "status": "UNEVALUABLE",
+          "target_date": null,
+          "reason": "CALENDAR_OR_BASIS_UNVERIFIED"
         }
       }
     }
@@ -2530,362 +2457,10 @@
     "method_version": "5.7-candle-4",
     "type": "daily_candlestick",
     "display_trading_days": 60,
-    "latest_ohlc_date": "2026-10-27",
-    "latest_confirmed_date": "2026-10-28",
-    "lag_calendar_days": 1,
+    "latest_ohlc_date": "2026-12-14",
+    "latest_confirmed_date": "2026-12-14",
+    "lag_calendar_days": 0,
     "candles": [
-      {
-        "date": "2026-07-31",
-        "open": 24361.45,
-        "high": 24429.4,
-        "low": 24299.7,
-        "close": 24383.6,
-        "ma5": 24186.45,
-        "ma25": 24115.44,
-        "ma75": 23939.79,
-        "source": "Tickjournal NIFTY 50 daily YTD"
-      },
-      {
-        "date": "2026-08-03",
-        "open": 24572.7,
-        "high": 24774.3,
-        "low": 24515.15,
-        "close": 24774.3,
-        "ma5": 24342.12,
-        "ma25": 24148.56,
-        "ma75": 23947.03,
-        "source": "Tickjournal NIFTY 50 daily YTD"
-      },
-      {
-        "date": "2026-08-04",
-        "open": 24703.9,
-        "high": 24703.9,
-        "low": 24427.95,
-        "close": 24614.9,
-        "ma5": 24468.03,
-        "ma25": 24178.52,
-        "ma75": 23952.6,
-        "source": "Tickjournal NIFTY 50 daily YTD"
-      },
-      {
-        "date": "2026-08-05",
-        "open": 24669.2,
-        "high": 24677.6,
-        "low": 24497.95,
-        "close": 24624.65,
-        "ma5": 24542.92,
-        "ma25": 24203.28,
-        "ma75": 23956.22,
-        "source": "Tickjournal NIFTY 50 daily YTD"
-      },
-      {
-        "date": "2026-08-06",
-        "open": 24641.0,
-        "high": 24677.05,
-        "low": 24604.15,
-        "close": 24636.0,
-        "ma5": 24606.69,
-        "ma25": 24221.69,
-        "ma75": 23959.83,
-        "source": "Tickjournal NIFTY 50 daily YTD"
-      },
-      {
-        "date": "2026-08-07",
-        "open": 24538.9,
-        "high": 24630.4,
-        "low": 24522.75,
-        "close": 24570.65,
-        "ma5": 24644.1,
-        "ma25": 24233.67,
-        "ma75": 23959.75,
-        "source": "Tickjournal NIFTY 50 daily YTD"
-      },
-      {
-        "date": "2026-08-10",
-        "open": 24581.25,
-        "high": 24620.95,
-        "low": 24511.1,
-        "close": 24583.8,
-        "ma5": 24606.0,
-        "ma25": 24239.8,
-        "ma75": 23962.49,
-        "source": "Tickjournal NIFTY 50 daily YTD"
-      },
-      {
-        "date": "2026-08-11",
-        "open": 24575.1,
-        "high": 24576.85,
-        "low": 24429.25,
-        "close": 24471.7,
-        "ma5": 24577.36,
-        "ma25": 24242.72,
-        "ma75": 23966.48,
-        "source": "Tickjournal NIFTY 50 daily YTD"
-      },
-      {
-        "date": "2026-08-12",
-        "open": 24472.45,
-        "high": 24473.3,
-        "low": 24265.95,
-        "close": 24435.95,
-        "ma5": 24539.62,
-        "ma25": 24264.88,
-        "ma75": 23973.65,
-        "source": "Tickjournal NIFTY 50 daily YTD"
-      },
-      {
-        "date": "2026-08-13",
-        "open": 24431.6,
-        "high": 24431.6,
-        "low": 24311.4,
-        "close": 24395.85,
-        "ma5": 24491.59,
-        "ma25": 24282.2,
-        "ma75": 23977.69,
-        "source": "Tickjournal NIFTY 50 daily YTD"
-      },
-      {
-        "date": "2026-08-14",
-        "open": 24361.9,
-        "high": 24405.2,
-        "low": 24296.8,
-        "close": 24366.0,
-        "ma5": 24450.66,
-        "ma25": 24288.57,
-        "ma75": 23982.63,
-        "source": "Tickjournal NIFTY 50 daily YTD"
-      },
-      {
-        "date": "2026-08-17",
-        "open": 24343.45,
-        "high": 24360.1,
-        "low": 24226.95,
-        "close": 24287.65,
-        "ma5": 24391.43,
-        "ma25": 24291.63,
-        "ma75": 23984.1,
-        "source": "Tickjournal NIFTY 50 daily YTD"
-      },
-      {
-        "date": "2026-08-18",
-        "open": 24223.85,
-        "high": 24269.65,
-        "low": 24154.9,
-        "close": 24154.9,
-        "ma5": 24328.07,
-        "ma25": 24295.75,
-        "ma75": 23986.19,
-        "source": "Tickjournal NIFTY 50 daily YTD"
-      },
-      {
-        "date": "2026-08-19",
-        "open": 24152.05,
-        "high": 24172.85,
-        "low": 24025.65,
-        "close": 24078.3,
-        "ma5": 24256.54,
-        "ma25": 24295.74,
-        "ma75": 23985.65,
-        "source": "Tickjournal NIFTY 50 daily YTD"
-      },
-      {
-        "date": "2026-08-20",
-        "open": 24225.45,
-        "high": 24265.15,
-        "low": 24184.55,
-        "close": 24231.85,
-        "ma5": 24223.74,
-        "ma25": 24302.1,
-        "ma75": 23988.3,
-        "source": "Tickjournal NIFTY 50 daily YTD"
-      },
-      {
-        "date": "2026-08-21",
-        "open": 24284.05,
-        "high": 24284.05,
-        "low": 24206.8,
-        "close": 24252.0,
-        "ma5": 24200.94,
-        "ma25": 24298.81,
-        "ma75": 23987.25,
-        "source": "Tickjournal NIFTY 50 daily YTD"
-      },
-      {
-        "date": "2026-08-24",
-        "open": 24285.05,
-        "high": 24313.0,
-        "low": 24144.3,
-        "close": 24219.05,
-        "ma5": 24187.22,
-        "ma25": 24298.03,
-        "ma75": 23985.81,
-        "source": "Tickjournal NIFTY 50 daily YTD"
-      },
-      {
-        "date": "2026-08-25",
-        "open": 24175.75,
-        "high": 24334.55,
-        "low": 24115.45,
-        "close": 24334.55,
-        "ma5": 24223.15,
-        "ma25": 24303.91,
-        "ma75": 23987.93,
-        "source": "Tickjournal NIFTY 50 daily YTD"
-      },
-      {
-        "date": "2026-08-26",
-        "open": 24341.95,
-        "high": 24378.6,
-        "low": 24207.75,
-        "close": 24207.75,
-        "ma5": 24249.04,
-        "ma25": 24312.37,
-        "ma75": 23993.15,
-        "source": "Tickjournal NIFTY 50 daily YTD"
-      },
-      {
-        "date": "2026-08-27",
-        "open": 24277.6,
-        "high": 24297.45,
-        "low": 24090.85,
-        "close": 24090.85,
-        "ma5": 24220.84,
-        "ma25": 24321.22,
-        "ma75": 24002.63,
-        "source": "Tickjournal NIFTY 50 daily YTD"
-      },
-      {
-        "date": "2026-08-28",
-        "open": 24122.6,
-        "high": 24188.3,
-        "low": 24076.85,
-        "close": 24175.65,
-        "ma5": 24205.57,
-        "ma25": 24337.54,
-        "ma75": 24012.81,
-        "source": "Tickjournal NIFTY 50 daily YTD"
-      },
-      {
-        "date": "2026-08-31",
-        "open": 24117.55,
-        "high": 24128.7,
-        "low": 23993.6,
-        "close": 24080.4,
-        "ma5": 24177.84,
-        "ma25": 24340.92,
-        "ma75": 24018.02,
-        "source": "Tickjournal NIFTY 50 daily YTD"
-      },
-      {
-        "date": "2026-09-01",
-        "open": 24077.55,
-        "high": 24143.15,
-        "low": 23952.55,
-        "close": 24055.8,
-        "ma5": 24122.09,
-        "ma25": 24343.74,
-        "ma75": 24023.52,
-        "source": "Tickjournal NIFTY 50 daily YTD"
-      },
-      {
-        "date": "2026-09-02",
-        "open": 23858.0,
-        "high": 23914.45,
-        "low": 23786.8,
-        "close": 23914.45,
-        "ma5": 24063.43,
-        "ma25": 24330.31,
-        "ma75": 24027.04,
-        "source": "Tickjournal NIFTY 50 daily YTD"
-      },
-      {
-        "date": "2026-09-03",
-        "open": 23997.95,
-        "high": 24025.4,
-        "low": 23873.45,
-        "close": 23873.45,
-        "ma5": 24019.95,
-        "ma25": 24312.56,
-        "ma75": 24030.45,
-        "source": "Tickjournal NIFTY 50 daily YTD"
-      },
-      {
-        "date": "2026-09-04",
-        "open": 23910.9,
-        "high": 24005.75,
-        "low": 23895.85,
-        "close": 23897.7,
-        "ma5": 23964.36,
-        "ma25": 24293.13,
-        "ma75": 24033.63,
-        "source": "Tickjournal NIFTY 50 daily YTD"
-      },
-      {
-        "date": "2026-09-07",
-        "open": 23883.15,
-        "high": 23890.0,
-        "low": 23737.9,
-        "close": 23779.15,
-        "ma5": 23904.11,
-        "ma25": 24253.32,
-        "ma75": 24035.29,
-        "source": "Tickjournal NIFTY 50 daily YTD"
-      },
-      {
-        "date": "2026-09-08",
-        "open": 23743.1,
-        "high": 23758.95,
-        "low": 23623.1,
-        "close": 23635.1,
-        "ma5": 23819.97,
-        "ma25": 24214.13,
-        "ma75": 24034.17,
-        "source": "Tickjournal NIFTY 50 daily YTD"
-      },
-      {
-        "date": "2026-09-09",
-        "open": 23522.05,
-        "high": 23571.55,
-        "low": 23431.5,
-        "close": 23431.5,
-        "ma5": 23723.38,
-        "ma25": 24166.4,
-        "ma75": 24026.17,
-        "source": "Tickjournal NIFTY 50 daily YTD"
-      },
-      {
-        "date": "2026-09-10",
-        "open": 23446.6,
-        "high": 23494.95,
-        "low": 23380.1,
-        "close": 23477.8,
-        "ma5": 23644.25,
-        "ma25": 24120.07,
-        "ma75": 24020.35,
-        "source": "Tickjournal NIFTY 50 daily YTD"
-      },
-      {
-        "date": "2026-09-11",
-        "open": 23270.3,
-        "high": 23448.1,
-        "low": 23231.4,
-        "close": 23398.1,
-        "ma5": 23544.33,
-        "ma25": 24073.17,
-        "ma75": 24013.57,
-        "source": "Tickjournal NIFTY 50 daily YTD"
-      },
-      {
-        "date": "2026-09-15",
-        "open": 23576.15,
-        "high": 23592.85,
-        "low": 23118.6,
-        "close": 23118.6,
-        "ma5": 23412.22,
-        "ma25": 24014.56,
-        "ma75": 24007.84,
-        "source": "Tickjournal NIFTY 50 daily YTD"
-      },
       {
         "date": "2026-09-16",
         "open": 23201.6,
@@ -3193,29 +2768,372 @@
         "ma25": 22798.48,
         "ma75": 23652.16,
         "source": "Tickjournal NIFTY 50 daily YTD"
+      },
+      {
+        "date": "2026-10-28",
+        "open": 22678.0,
+        "high": 22778.05,
+        "low": 22497.7,
+        "close": 22698.85,
+        "ma5": 22697.89,
+        "ma25": 22769.87,
+        "ma75": 23632.06,
+        "source": "Tickjournal NIFTY 50 daily YTD"
+      },
+      {
+        "date": "2026-10-29",
+        "open": 22690.65,
+        "high": 22961.95,
+        "low": 22656.75,
+        "close": 22936.75,
+        "ma5": 22747.71,
+        "ma25": 22754.18,
+        "ma75": 23615.07,
+        "source": "Tickjournal NIFTY 50 daily YTD"
+      },
+      {
+        "date": "2026-10-30",
+        "open": 22964.5,
+        "high": 23118.1,
+        "low": 22905.1,
+        "close": 23053.1,
+        "ma5": 22838.33,
+        "ma25": 22738.43,
+        "ma75": 23601.75,
+        "source": "Tickjournal NIFTY 50 daily YTD"
+      },
+      {
+        "date": "2026-11-02",
+        "open": 23222.3,
+        "high": 23440.8,
+        "low": 23207.05,
+        "close": 23440.8,
+        "ma5": 22975.85,
+        "ma25": 22753.54,
+        "ma75": 23593.25,
+        "source": "Tickjournal NIFTY 50 daily YTD"
+      },
+      {
+        "date": "2026-11-03",
+        "open": 23582.25,
+        "high": 23810.85,
+        "low": 23482.8,
+        "close": 23810.85,
+        "ma5": 23188.07,
+        "ma25": 22780.35,
+        "ma75": 23589.75,
+        "source": "Tickjournal NIFTY 50 daily YTD"
+      },
+      {
+        "date": "2026-11-04",
+        "open": 23742.25,
+        "high": 23960.6,
+        "low": 23696.15,
+        "close": 23960.6,
+        "ma5": 23440.42,
+        "ma25": 22827.56,
+        "ma75": 23584.77,
+        "source": "Tickjournal NIFTY 50 daily YTD"
+      },
+      {
+        "date": "2026-11-05",
+        "open": 24378.05,
+        "high": 24579.9,
+        "low": 24296.3,
+        "close": 24536.6,
+        "ma5": 23760.39,
+        "ma25": 22900.38,
+        "ma75": 23588.75,
+        "source": "Tickjournal NIFTY 50 daily YTD"
+      },
+      {
+        "date": "2026-11-06",
+        "open": 24538.2,
+        "high": 25030.35,
+        "low": 24388.05,
+        "close": 25030.35,
+        "ma5": 24155.84,
+        "ma25": 22996.78,
+        "ma75": 23599.98,
+        "source": "Tickjournal NIFTY 50 daily YTD"
+      },
+      {
+        "date": "2026-11-09",
+        "open": 25076.4,
+        "high": 25084.05,
+        "low": 24838.75,
+        "close": 25044.65,
+        "ma5": 24476.61,
+        "ma25": 23101.68,
+        "ma75": 23613.96,
+        "source": "Tickjournal NIFTY 50 daily YTD"
+      },
+      {
+        "date": "2026-11-11",
+        "open": 25337.8,
+        "high": 25424.35,
+        "low": 25095.35,
+        "close": 25255.05,
+        "ma5": 24765.45,
+        "ma25": 23209.66,
+        "ma75": 23632.43,
+        "source": "Tickjournal NIFTY 50 daily YTD"
+      },
+      {
+        "date": "2026-11-12",
+        "open": 25213.5,
+        "high": 25384.8,
+        "low": 25142.95,
+        "close": 25299.35,
+        "ma5": 25033.2,
+        "ma25": 23310.59,
+        "ma75": 23652.86,
+        "source": "Tickjournal NIFTY 50 daily YTD"
+      },
+      {
+        "date": "2026-11-13",
+        "open": 25209.85,
+        "high": 25246.35,
+        "low": 25054.4,
+        "close": 25144.3,
+        "ma5": 25154.74,
+        "ma25": 23412.24,
+        "ma75": 23668.17,
+        "source": "Tickjournal NIFTY 50 daily YTD"
+      },
+      {
+        "date": "2026-11-16",
+        "open": 25206.15,
+        "high": 25337.6,
+        "low": 25172.1,
+        "close": 25291.1,
+        "ma5": 25206.89,
+        "ma25": 23534.61,
+        "ma75": 23685.58,
+        "source": "Tickjournal NIFTY 50 daily YTD"
+      },
+      {
+        "date": "2026-11-17",
+        "open": 25277.3,
+        "high": 25501.35,
+        "low": 25267.3,
+        "close": 25387.4,
+        "ma5": 25275.44,
+        "ma25": 23649.29,
+        "ma75": 23700.74,
+        "source": "Tickjournal NIFTY 50 daily YTD"
+      },
+      {
+        "date": "2026-11-18",
+        "open": 25323.15,
+        "high": 25390.8,
+        "low": 25141.8,
+        "close": 25227.95,
+        "ma5": 25270.02,
+        "ma25": 23763.87,
+        "ma75": 23712.89,
+        "source": "Tickjournal NIFTY 50 daily YTD"
+      },
+      {
+        "date": "2026-11-19",
+        "open": 25186.8,
+        "high": 25514.3,
+        "low": 25104.8,
+        "close": 25514.3,
+        "ma5": 25313.01,
+        "ma25": 23875.56,
+        "ma75": 23727.96,
+        "source": "Tickjournal NIFTY 50 daily YTD"
+      },
+      {
+        "date": "2026-11-20",
+        "open": 25368.0,
+        "high": 25808.8,
+        "low": 25345.2,
+        "close": 25800.6,
+        "ma5": 25444.27,
+        "ma25": 24002.68,
+        "ma75": 23741.65,
+        "source": "Tickjournal NIFTY 50 daily YTD"
+      },
+      {
+        "date": "2026-11-23",
+        "open": 25929.15,
+        "high": 25992.6,
+        "low": 25343.85,
+        "close": 25349.65,
+        "ma5": 25455.98,
+        "ma25": 24096.77,
+        "ma75": 23751.44,
+        "source": "Tickjournal NIFTY 50 daily YTD"
+      },
+      {
+        "date": "2026-11-25",
+        "open": 25658.35,
+        "high": 25951.65,
+        "low": 25619.0,
+        "close": 25819.25,
+        "ma5": 25542.35,
+        "ma25": 24203.7,
+        "ma75": 23767.37,
+        "source": "Tickjournal NIFTY 50 daily YTD"
+      },
+      {
+        "date": "2026-11-26",
+        "open": 25873.2,
+        "high": 25974.95,
+        "low": 25733.5,
+        "close": 25884.5,
+        "ma5": 25673.66,
+        "ma25": 24323.52,
+        "ma75": 23784.02,
+        "source": "Tickjournal NIFTY 50 daily YTD"
+      },
+      {
+        "date": "2026-11-27",
+        "open": 25839.25,
+        "high": 25909.15,
+        "low": 25565.9,
+        "close": 25607.2,
+        "ma5": 25692.24,
+        "ma25": 24435.35,
+        "ma75": 23797.84,
+        "source": "Tickjournal NIFTY 50 daily YTD"
+      },
+      {
+        "date": "2026-11-30",
+        "open": 25785.7,
+        "high": 26150.55,
+        "low": 25729.65,
+        "close": 26150.55,
+        "ma5": 25762.23,
+        "ma25": 24573.87,
+        "ma75": 23818.73,
+        "source": "Tickjournal NIFTY 50 daily YTD"
+      },
+      {
+        "date": "2026-12-01",
+        "open": 26032.95,
+        "high": 26077.15,
+        "low": 25864.35,
+        "close": 25893.25,
+        "ma5": 25870.95,
+        "ma25": 24705.6,
+        "ma75": 23837.68,
+        "source": "Tickjournal NIFTY 50 daily YTD"
+      },
+      {
+        "date": "2026-12-02",
+        "open": 25800.7,
+        "high": 25813.85,
+        "low": 25536.8,
+        "close": 25670.0,
+        "ma5": 25841.1,
+        "ma25": 24822.27,
+        "ma75": 23854.14,
+        "source": "Tickjournal NIFTY 50 daily YTD"
+      },
+      {
+        "date": "2026-12-03",
+        "open": 25779.85,
+        "high": 25820.0,
+        "low": 25480.75,
+        "close": 25648.5,
+        "ma5": 25793.9,
+        "ma25": 24938.22,
+        "ma75": 23870.84,
+        "source": "Tickjournal NIFTY 50 daily YTD"
+      },
+      {
+        "date": "2026-12-04",
+        "open": 25677.65,
+        "high": 25802.65,
+        "low": 25457.15,
+        "close": 25698.9,
+        "ma5": 25812.24,
+        "ma25": 25058.22,
+        "ma75": 23888.61,
+        "source": "Tickjournal NIFTY 50 daily YTD"
+      },
+      {
+        "date": "2026-12-07",
+        "open": 25726.9,
+        "high": 25921.2,
+        "low": 25677.0,
+        "close": 25921.2,
+        "ma5": 25766.37,
+        "ma25": 25177.6,
+        "ma75": 23910.39,
+        "source": "Tickjournal NIFTY 50 daily YTD"
+      },
+      {
+        "date": "2026-12-08",
+        "open": 25885.15,
+        "high": 26142.05,
+        "low": 25873.95,
+        "close": 25935.35,
+        "ma5": 25774.79,
+        "ma25": 25292.89,
+        "ma75": 23934.13,
+        "source": "Tickjournal NIFTY 50 daily YTD"
+      },
+      {
+        "date": "2026-12-09",
+        "open": 25937.9,
+        "high": 26041.85,
+        "low": 25840.2,
+        "close": 25963.35,
+        "ma5": 25833.46,
+        "ma25": 25393.79,
+        "ma75": 23959.26,
+        "source": "Tickjournal NIFTY 50 daily YTD"
+      },
+      {
+        "date": "2026-12-10",
+        "open": 25891.15,
+        "high": 26008.25,
+        "low": 25704.4,
+        "close": 25719.45,
+        "ma5": 25847.65,
+        "ma25": 25470.14,
+        "ma75": 23979.1,
+        "source": "Tickjournal NIFTY 50 daily YTD"
+      },
+      {
+        "date": "2026-12-11",
+        "open": 25590.35,
+        "high": 25953.9,
+        "low": 25549.9,
+        "close": 25921.8,
+        "ma5": 25892.23,
+        "ma25": 25548.58,
+        "ma75": 24001.36,
+        "source": "Tickjournal NIFTY 50 daily YTD"
+      },
+      {
+        "date": "2026-12-14",
+        "open": 25989.15,
+        "high": 26046.4,
+        "low": 25798.1,
+        "close": 25931.5,
+        "ma5": 25894.29,
+        "ma25": 25604.38,
+        "ma75": 24024.19,
+        "source": "NSE official daily index CSV"
       }
     ],
     "source_reports": [
       {
         "source": "Tickjournal",
         "status": "ok",
-        "rows": 202,
-        "last_date": "2026-10-27"
-      },
-      {
-        "source": "NSE official daily index CSV",
-        "status": "error",
-        "date": "2026-10-28",
-        "error": "HTTP Error 404: Not Found"
-      },
-      {
-        "source": "Yahoo Finance",
-        "status": "error",
-        "error": "HTTP 429; Retry-After=unspecified"
+        "rows": 234,
+        "last_date": "2026-12-11"
       }
     ],
     "quality": {
-      "rejected_dates": [],
+      "rejected_dates": [
+        "2026-11-08"
+      ],
       "close_mismatch_dates": [],
       "volume_usable_for_analysis": false,
       "volume_note": "0は未提供として扱います。指数・構成銘柄・ETFの出来高を同一視しません。"
@@ -3226,22 +3144,22 @@
     "symbol": "JPY=X",
     "provider_symbol": "USD-JPY",
     "provider": "Google Finance",
-    "price": 157.8885,
-    "as_of_jst": "2026-10-28T19:49+09:00",
+    "price": 161.75,
+    "as_of_jst": "2026-12-15T07:10+09:00",
     "change_5d_pct": null
   },
   "inrjpy": {
     "symbol": "INR/JPY",
     "provider": "Derived: USD/JPY ÷ USD/INR",
-    "price": 1.65931,
-    "as_of_jst": "2026-10-28T19:49+09:00",
+    "price": 1.75785,
+    "as_of_jst": "2026-12-15T07:10+09:00",
     "change_5d_pct": null,
     "basis": "円換算参考。2つの為替レートのうち古い時刻を基準時刻として表示。"
   },
   "yen_effect": {
     "available": false,
     "horizon": "5営業日概算",
-    "stock_return_pct": -0.49,
+    "stock_return_pct": 0.04,
     "fx_return_pct": null,
     "combined_return_pct": null,
     "fx_contribution_pt": null,
@@ -3250,15 +3168,16 @@
   },
   "sector_context": {
     "available": false,
+    "skipped": true,
     "source": "NSE Indices Live Indices Watch",
-    "reason": "公式指数データを取得できませんでした。"
+    "reason": "休場日またはNIFTY最新取得失敗のため省略"
   },
   "execution_plan": {
     "version": "5.8-execution-2",
-    "basis_date": "2026-10-28",
-    "generated_at_jst": "2026-10-28T20:10:46+09:00",
-    "market_stage_code": "WAIT",
-    "market_stage_label": "待機",
+    "basis_date": "2026-12-14",
+    "generated_at_jst": "2026-12-16T10:01:40+09:00",
+    "market_stage_code": "TRANCHE2",
+    "market_stage_label": "第2弾相当・短期反転",
     "decision_gate_allow_rule": false,
     "mode": "decision_support",
     "qualification": {
@@ -3267,6 +3186,9 @@
       "decision_eligible": false,
       "final_status": "HOLD",
       "reasons": [
+        "NIFTYは今回取得できず、前回取得値を表示しています。",
+        "Brentは今回取得できず、前回取得値を表示しています。",
+        "主要3データが今回すべて更新できていないため、前兆・購入ルールを最新判断として確定しません。",
         "通常取引時間中ではないため、第1弾購入ルールは自動確定しません。"
       ],
       "personal_progress": "NOT_INCLUDED",
@@ -3283,10 +3205,10 @@
         "conditions": [
           {
             "key": "nifty_recovery_zone",
-            "label": "NIFTY 22,600～22,700 回復",
+            "label": "NIFTY 25,800～25,900 回復",
             "state": "met",
             "met": true,
-            "detail": "現在 22,699 / MA5 22,698を100pt幅で丸めた回復ゾーン",
+            "detail": "現在 25,932 / MA5 25,894を100pt幅で丸めた回復ゾーン",
             "source": "NIFTY/MA5"
           },
           {
@@ -3294,7 +3216,7 @@
             "label": "USD/INR 96未満",
             "state": "met",
             "met": true,
-            "detail": "現在 95.1530",
+            "detail": "現在 92.0160",
             "source": "USD/INR"
           },
           {
@@ -3302,7 +3224,7 @@
             "label": "Brent低下",
             "state": "unknown",
             "met": null,
-            "detail": "5営業日比較不能：NO_VERIFIED_SETTLEMENT_HISTORY。観測履歴の有無とは別です。",
+            "detail": "5営業日比較不能：CURRENT_QUOTE_NOT_ELIGIBLE。観測履歴の有無とは別です。",
             "source": "Brent 検証済み5営業日変化"
           }
         ]
@@ -3310,32 +3232,32 @@
       {
         "stage": 2,
         "label": "第2弾・短期反転",
-        "status": "WAIT",
-        "next_condition": "RSI改善",
-        "hold_reason": "未達：RSI改善 / MACD改善",
+        "status": "READY",
+        "next_condition": "条件充足",
+        "hold_reason": "表示条件はすべて充足",
         "conditions": [
           {
             "key": "above_ma5",
             "label": "5日線回復",
             "state": "met",
             "met": true,
-            "detail": "現在 22,699 / MA5 22,698",
+            "detail": "現在 25,932 / MA5 25,894",
             "source": "NIFTY technical"
           },
           {
             "key": "rsi_improving",
             "label": "RSI改善",
-            "state": "pending",
-            "met": false,
-            "detail": "46.0 → 44.9",
+            "state": "met",
+            "met": true,
+            "detail": "62.2 → 62.3",
             "source": "NIFTY RSI14"
           },
           {
             "key": "macd_improving",
             "label": "MACD改善",
-            "state": "pending",
-            "met": false,
-            "detail": "Hist +50.80 → +45.71",
+            "state": "met",
+            "met": true,
+            "detail": "Hist -74.99 → -74.19",
             "source": "NIFTY MACD histogram"
           }
         ]
@@ -3344,15 +3266,15 @@
         "stage": 3,
         "label": "第3弾・中期回復",
         "status": "WAIT",
-        "next_condition": "25日線回復",
-        "hold_reason": "未達：25日線回復",
+        "next_condition": "MACDヒストグラム0以上",
+        "hold_reason": "未達：MACDヒストグラム0以上",
         "conditions": [
           {
             "key": "above_ma25",
             "label": "25日線回復",
-            "state": "pending",
-            "met": false,
-            "detail": "現在 22,699 / MA25 22,770",
+            "state": "met",
+            "met": true,
+            "detail": "現在 25,932 / MA25 25,603",
             "source": "NIFTY technical"
           },
           {
@@ -3360,15 +3282,15 @@
             "label": "5日線維持",
             "state": "met",
             "met": true,
-            "detail": "現在 22,699 / MA5 22,698",
+            "detail": "現在 25,932 / MA5 25,894",
             "source": "NIFTY technical"
           },
           {
             "key": "macd_positive",
             "label": "MACDヒストグラム0以上",
-            "state": "met",
-            "met": true,
-            "detail": "Hist +45.71",
+            "state": "pending",
+            "met": false,
+            "detail": "Hist -74.19",
             "source": "NIFTY MACD histogram"
           }
         ]
@@ -3385,22 +3307,17 @@
   },
   "acquisition_status": {
     "version": "acquisition-status-1",
-    "date_jst": "2026-10-28",
-    "code": "CAPTURED",
-    "label": "取得済み",
-    "detail": "14:00代表値を保存済み（外部冗長）。",
+    "date_jst": "2026-12-16",
+    "code": "WAITING_WINDOW",
+    "label": "取得前",
+    "detail": "14:00定点の保存時間帯前です。",
     "window_jst": "13:45-14:20",
-    "record_count": 15,
-    "same_date_row_count": 1,
-    "selected_price_as_of_jst": "2026-10-28T14:00:00+09:00",
-    "selected_generated_at_jst": "2026-10-28T14:04:20+09:00",
-    "selection_quality": "EXCELLENT",
-    "capture_origin": {
-      "code": "EXTERNAL_TRIGGER",
-      "label": "外部冗長",
-      "event": "workflow_dispatch",
-      "schedule_expression": null
-    },
+    "record_count": 46,
+    "same_date_row_count": 0,
+    "selected_price_as_of_jst": null,
+    "selected_generated_at_jst": null,
+    "selection_quality": null,
+    "capture_origin": null,
     "synthetic_backfill": false,
     "affects_trading_rules": false,
     "principle": "14:00定点取得の運用状態のみ。売買条件・データ品質ゲートには接続しません。"
