@@ -4,8 +4,8 @@
   "market": "INDIA",
   "adapter_status": "PARALLEL_SHADOW",
   "market_state": {
-    "state": "OPEN",
-    "legacy_code": "LIVE"
+    "state": "CONFIRMED",
+    "legacy_code": "CONFIRMED"
   },
   "incident": {
     "level": "WARNING",
@@ -19,14 +19,14 @@
   },
   "decision": {
     "mode": "SHADOW",
-    "phase": "POSTCHECK",
+    "phase": null,
     "eligibility": "NOT_ELIGIBLE",
     "strategy_action": "TRANCHE2",
     "reason_summary": [
-      "○ RSI改善：62.3 → 63.2",
-      "○ MACD改善：Hist -74.19 → -70.70",
-      "○ 5日線回復：25986 / MA5 25904",
-      "○ 25日線回復：25986 / MA25 25643"
+      "○ RSI改善：62.2 → 62.3",
+      "○ MACD改善：Hist -74.99 → -74.19",
+      "○ 5日線回復：25932 / MA5 25894",
+      "○ 25日線回復：25932 / MA25 25603"
     ],
     "passed_conditions": [
       {
@@ -35,7 +35,7 @@
         "label": "RSI改善",
         "status": "PASS",
         "impact": "POSITIVE",
-        "observed": "62.3 → 63.2",
+        "observed": "62.2 → 62.3",
         "source_group": "buy_condition"
       },
       {
@@ -44,7 +44,7 @@
         "label": "MACD改善",
         "status": "PASS",
         "impact": "POSITIVE",
-        "observed": "Hist -74.19 → -70.70",
+        "observed": "Hist -74.99 → -74.19",
         "source_group": "buy_condition"
       },
       {
@@ -53,7 +53,7 @@
         "label": "5日線回復",
         "status": "PASS",
         "impact": "POSITIVE",
-        "observed": "25986 / MA5 25904",
+        "observed": "25932 / MA5 25894",
         "source_group": "buy_condition"
       },
       {
@@ -62,7 +62,7 @@
         "label": "25日線回復",
         "status": "PASS",
         "impact": "POSITIVE",
-        "observed": "25986 / MA25 25643",
+        "observed": "25932 / MA25 25603",
         "source_group": "buy_condition"
       }
     ],
@@ -73,7 +73,7 @@
         "label": "調整・低位",
         "status": "PENDING",
         "impact": "NEUTRAL",
-        "observed": "RSI 63.2 / 25日線乖離 +1.3%",
+        "observed": "RSI 62.3 / 25日線乖離 +1.3%",
         "source_group": "buy_condition"
       }
     ],
@@ -83,17 +83,17 @@
   },
   "timestamps": {
     "market_as_of": "2026-12-15T16:55+09:00",
-    "fetched_at": "2026-12-15T16:56:42+09:00",
-    "calculated_at": "2026-12-15T16:56:42+09:00"
+    "fetched_at": "2026-12-16T09:47:56+09:00",
+    "calculated_at": "2026-12-16T09:47:56+09:00"
   },
   "market_specific": {
     "strategy_stage": "TRANCHE2",
     "strategy_stage_label": "第2弾相当・短期反転",
-    "decision_gate": "READY",
+    "decision_gate": "HOLD",
     "buy_condition_count": 4,
     "buy_condition_total": 5,
     "sell_condition_count": 0,
     "sell_condition_total": 4,
-    "external_data_state": "PARTIAL"
+    "external_data_state": "OK"
   }
 }
