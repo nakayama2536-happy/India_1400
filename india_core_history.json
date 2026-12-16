@@ -3,7 +3,7 @@
   "fund_key": "eastspring_india_core",
   "source": "保存履歴＋銀行CSV/Yahoo/SBI＋公式最新値",
   "source_url": "https://fs.bk.mufg.jp/webasp/mufg/fund/detail/chart/csv/m08320920.csv",
-  "updated_at_jst": "2026-10-28T19:52:11+09:00",
+  "updated_at_jst": "2026-12-15T20:42:24+09:00",
   "records": [
     {
       "date": "2022-07-29",
@@ -9303,6 +9303,230 @@
       "nav_yen": 15079,
       "change_yen": 106,
       "net_assets_million_yen": 13970,
+      "source": "イーストスプリング公式"
+    },
+    {
+      "date": "2026-10-29",
+      "nav_yen": 15096,
+      "change_yen": 17,
+      "net_assets_million_yen": 13990,
+      "source": "イーストスプリング公式"
+    },
+    {
+      "date": "2026-10-30",
+      "nav_yen": 15135,
+      "change_yen": 39,
+      "net_assets_million_yen": 14040,
+      "source": "イーストスプリング公式"
+    },
+    {
+      "date": "2026-11-02",
+      "nav_yen": 15190,
+      "change_yen": 55,
+      "net_assets_million_yen": 14100,
+      "source": "イーストスプリング公式"
+    },
+    {
+      "date": "2026-11-04",
+      "nav_yen": 15745,
+      "change_yen": 555,
+      "net_assets_million_yen": 14600,
+      "source": "イーストスプリング公式"
+    },
+    {
+      "date": "2026-11-05",
+      "nav_yen": 15852,
+      "change_yen": 107,
+      "net_assets_million_yen": 14700,
+      "source": "イーストスプリング公式"
+    },
+    {
+      "date": "2026-11-06",
+      "nav_yen": 16096,
+      "change_yen": 244,
+      "net_assets_million_yen": 14910,
+      "source": "イーストスプリング公式"
+    },
+    {
+      "date": "2026-11-09",
+      "nav_yen": 16386,
+      "change_yen": 290,
+      "net_assets_million_yen": 15180,
+      "source": "イーストスプリング公式"
+    },
+    {
+      "date": "2026-11-10",
+      "nav_yen": 16366,
+      "change_yen": -20,
+      "net_assets_million_yen": 15160,
+      "source": "イーストスプリング公式"
+    },
+    {
+      "date": "2026-11-11",
+      "nav_yen": 16439,
+      "change_yen": 73,
+      "net_assets_million_yen": 15230,
+      "source": "イーストスプリング公式"
+    },
+    {
+      "date": "2026-11-12",
+      "nav_yen": 16773,
+      "change_yen": 334,
+      "net_assets_million_yen": 15540,
+      "source": "イーストスプリング公式"
+    },
+    {
+      "date": "2026-11-13",
+      "nav_yen": 16804,
+      "change_yen": 31,
+      "net_assets_million_yen": 15550,
+      "source": "イーストスプリング公式"
+    },
+    {
+      "date": "2026-11-16",
+      "nav_yen": 16648,
+      "change_yen": -156,
+      "net_assets_million_yen": 15400,
+      "source": "イーストスプリング公式"
+    },
+    {
+      "date": "2026-11-17",
+      "nav_yen": 16635,
+      "change_yen": -13,
+      "net_assets_million_yen": 15380,
+      "source": "イーストスプリング公式"
+    },
+    {
+      "date": "2026-11-18",
+      "nav_yen": 16790,
+      "change_yen": 155,
+      "net_assets_million_yen": 15510,
+      "source": "イーストスプリング公式"
+    },
+    {
+      "date": "2026-11-19",
+      "nav_yen": 16689,
+      "change_yen": -101,
+      "net_assets_million_yen": 15390,
+      "source": "イーストスプリング公式"
+    },
+    {
+      "date": "2026-11-20",
+      "nav_yen": 16903,
+      "change_yen": 214,
+      "net_assets_million_yen": 15580,
+      "source": "イーストスプリング公式"
+    },
+    {
+      "date": "2026-11-24",
+      "nav_yen": 16819,
+      "change_yen": -84,
+      "net_assets_million_yen": 15510,
+      "source": "イーストスプリング公式"
+    },
+    {
+      "date": "2026-11-25",
+      "nav_yen": 16860,
+      "change_yen": 41,
+      "net_assets_million_yen": 15540,
+      "source": "イーストスプリング公式"
+    },
+    {
+      "date": "2026-11-26",
+      "nav_yen": 17093,
+      "change_yen": 233,
+      "net_assets_million_yen": 15750,
+      "source": "イーストスプリング公式"
+    },
+    {
+      "date": "2026-11-27",
+      "nav_yen": 17116,
+      "change_yen": 23,
+      "net_assets_million_yen": 15730,
+      "source": "イーストスプリング公式"
+    },
+    {
+      "date": "2026-11-30",
+      "nav_yen": 16977,
+      "change_yen": -139,
+      "net_assets_million_yen": 15590,
+      "source": "イーストスプリング公式"
+    },
+    {
+      "date": "2026-12-01",
+      "nav_yen": 17316,
+      "change_yen": 339,
+      "net_assets_million_yen": 15890,
+      "source": "イーストスプリング公式"
+    },
+    {
+      "date": "2026-12-02",
+      "nav_yen": 17447,
+      "change_yen": 131,
+      "net_assets_million_yen": 15990,
+      "source": "イーストスプリング公式"
+    },
+    {
+      "date": "2026-12-03",
+      "nav_yen": 17197,
+      "change_yen": -250,
+      "net_assets_million_yen": 15760,
+      "source": "イーストスプリング公式"
+    },
+    {
+      "date": "2026-12-04",
+      "nav_yen": 17212,
+      "change_yen": 15,
+      "net_assets_million_yen": 15750,
+      "source": "イーストスプリング公式"
+    },
+    {
+      "date": "2026-12-07",
+      "nav_yen": 17143,
+      "change_yen": -69,
+      "net_assets_million_yen": 15680,
+      "source": "イーストスプリング公式"
+    },
+    {
+      "date": "2026-12-08",
+      "nav_yen": 17235,
+      "change_yen": 92,
+      "net_assets_million_yen": 15770,
+      "source": "イーストスプリング公式"
+    },
+    {
+      "date": "2026-12-09",
+      "nav_yen": 17364,
+      "change_yen": 129,
+      "net_assets_million_yen": 15880,
+      "source": "イーストスプリング公式"
+    },
+    {
+      "date": "2026-12-10",
+      "nav_yen": 17388,
+      "change_yen": 24,
+      "net_assets_million_yen": 15890,
+      "source": "イーストスプリング公式"
+    },
+    {
+      "date": "2026-12-11",
+      "nav_yen": 17260,
+      "change_yen": -128,
+      "net_assets_million_yen": 15760,
+      "source": "イーストスプリング公式"
+    },
+    {
+      "date": "2026-12-14",
+      "nav_yen": 17340,
+      "change_yen": 80,
+      "net_assets_million_yen": 15830,
+      "source": "イーストスプリング公式"
+    },
+    {
+      "date": "2026-12-15",
+      "nav_yen": 17517,
+      "change_yen": 177,
+      "net_assets_million_yen": 15990,
       "source": "イーストスプリング公式"
     }
   ]
