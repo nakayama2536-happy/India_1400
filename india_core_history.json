@@ -3,7 +3,7 @@
   "fund_key": "eastspring_india_core",
   "source": "保存履歴＋銀行CSV/Yahoo/SBI＋公式最新値",
   "source_url": "https://fs.bk.mufg.jp/webasp/mufg/fund/detail/chart/csv/m08320920.csv",
-  "updated_at_jst": "2026-12-17T07:21:48+09:00",
+  "updated_at_jst": "2026-12-17T20:18:21+09:00",
   "records": [
     {
       "date": "2022-07-29",
@@ -9533,6 +9533,13 @@
       "date": "2026-12-16",
       "nav_yen": 17493,
       "change_yen": -24,
+      "net_assets_million_yen": 15960,
+      "source": "イーストスプリング公式"
+    },
+    {
+      "date": "2026-12-17",
+      "nav_yen": 17499,
+      "change_yen": 6,
       "net_assets_million_yen": 15960,
       "source": "イーストスプリング公式"
     }
