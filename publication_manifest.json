@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "market": "INDIA",
-  "publication_id": "in-4668c341ea4ab554bc07",
+  "publication_id": "in-56ffc109ec470c5c1ff2",
   "source_state": "READY",
   "bundle_contract": "deep-dive/0.1",
   "files": [
@@ -11,10 +11,10 @@
       "purpose": "市場・判定・テクニカル・予測・品質",
       "type": "json",
       "status": "OK",
-      "sha256": "a0f7fc15fad2d8a5ec10ed725ffefaecb7192a4acab5dd9f3fb3e7610bc86f69",
+      "sha256": "d73d7c1fb2e558430a76d592622ca4a417366801a6e626861582a92094f6943d",
       "bytes": 99033,
       "required_for_bundle": true,
-      "as_of": "2026-12-18T14:02:40+09:00",
+      "as_of": "2026-12-18T14:04:18+09:00",
       "rows": null,
       "revision": null
     },
@@ -37,10 +37,10 @@
       "purpose": "外部指標履歴",
       "type": "json",
       "status": "OK",
-      "sha256": "7efa7835f89aa179ae2b246805af24af0e07e63648d1ac25ad5c2c2385a4e333",
+      "sha256": "688a85dd0e427aa3cdb5d7446d0e01b8f3c5b522c4653dff65e63811ffdd2302",
       "bytes": 50901,
       "required_for_bundle": true,
-      "as_of": "2026-12-18T14:02:40+09:00",
+      "as_of": "2026-12-18T14:04:18+09:00",
       "rows": null,
       "revision": null
     },
@@ -89,7 +89,7 @@
       "purpose": "共通仕様スナップショット",
       "type": "json",
       "status": "OK",
-      "sha256": "48c3603bba7f99032099f11609756dd7260165bb404cf21151ad4606d62720b4",
+      "sha256": "982534e097674a223435d87fee49ddb00ccafe9e7e3eda118e6067e386092e49",
       "bytes": 2659,
       "required_for_bundle": true,
       "as_of": "2026-12-15T16:55+09:00",
