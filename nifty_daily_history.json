@@ -2,8 +2,8 @@
   "schema_version": 1,
   "index": "NIFTY 50",
   "basis": "Official NSE price-index daily close cache for technicals/backtests",
-  "source": "Tickjournal recent-history bridge",
-  "updated_at_jst": "2026-12-15T16:56:52+09:00",
+  "source": "NSE official archive (quote-independent confirmed close)",
+  "updated_at_jst": "2026-12-30T21:21:07+09:00",
   "records": [
     {
       "date": "2000-01-03",
@@ -26196,6 +26196,46 @@
     {
       "date": "2026-12-14",
       "close": 25931.5
+    },
+    {
+      "date": "2026-12-15",
+      "close": 25900.6
+    },
+    {
+      "date": "2026-12-16",
+      "close": 25666.7
+    },
+    {
+      "date": "2026-12-17",
+      "close": 25660.25
+    },
+    {
+      "date": "2026-12-18",
+      "close": 25728.55
+    },
+    {
+      "date": "2026-12-21",
+      "close": 25562.55
+    },
+    {
+      "date": "2026-12-22",
+      "close": 25465.2
+    },
+    {
+      "date": "2026-12-23",
+      "close": 25526.0
+    },
+    {
+      "date": "2026-12-24",
+      "close": 25280.4
+    },
+    {
+      "date": "2026-12-28",
+      "close": 25390.65
+    },
+    {
+      "date": "2026-12-29",
+      "close": 25274.85
     }
   ]
 }
