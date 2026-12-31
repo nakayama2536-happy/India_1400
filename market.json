@@ -1,6 +1,6 @@
 {
-  "generated_at_utc": "2026-12-31T12:45:36+00:00",
-  "generated_at_jst": "2026-12-31T21:45:36+09:00",
+  "generated_at_utc": "2026-12-31T12:56:02+00:00",
+  "generated_at_jst": "2026-12-31T21:56:02+09:00",
   "status": "fallback",
   "source": "Zero-cost provider priority: NIFTY current=Google Finance; NIFTY daily history=persistent local cache seeded from public GitHub mirrors + Tickjournal recent bridge, then self-maintained from Google previous/post-close values; official NSE sources are validation/gap-fill; USD/INR=Twelve Data free FX -> Google Finance; Brent=Google Finance; Yahoo Finance last-resort",
   "nifty": {
@@ -103,7 +103,7 @@
     "last_valid_score": {
       "buy_setup_score": null,
       "sell_setup_score": null,
-      "generated_at_jst": "2026-12-31T14:05:13+09:00"
+      "generated_at_jst": "2026-12-31T21:45:36+09:00"
     },
     "definition": "前回スコアは参考情報としてのみ保持し、最新判断には使用しません。"
   },
@@ -710,7 +710,7 @@
         "provider": "Google Finance + NSE Indices",
         "provider_symbol": "NIFTY_50:INDEXNSE",
         "as_of_jst": "2026-12-15T16:55+09:00",
-        "age_minutes": 23330.6,
+        "age_minutes": 23341.0,
         "error": "Google/NSE Indices: Google Finance session verification required; Yahoo Finance: HTTP 429; Retry-After=unspecified"
       },
       "usdinr": {
@@ -720,7 +720,7 @@
         "provider": "Google Finance",
         "provider_symbol": "USD-INR",
         "as_of_jst": "2026-12-17T00:52+09:00",
-        "age_minutes": 21413.6,
+        "age_minutes": 21424.0,
         "error": "Twelve Data: HTTP 401: authentication/access rejected; Google Finance: Google Finance session verification required; Yahoo Finance: HTTP 429; Retry-After=unspecified"
       },
       "brent": {
@@ -730,7 +730,7 @@
         "provider": "Google Finance",
         "provider_symbol": "BZW00:NYMEX",
         "as_of_jst": "2026-12-17T00:15+09:00",
-        "age_minutes": 21450.6,
+        "age_minutes": 21461.0,
         "error": "Google Finance: Google Finance session verification required; Yahoo Finance: HTTP 429; Retry-After=unspecified"
       }
     },
@@ -907,7 +907,7 @@
     "execution_plan_version": "5.8-execution-2"
   },
   "data_lineage": {
-    "fetched_at_jst": "2026-12-31T21:45:36+09:00",
+    "fetched_at_jst": "2026-12-31T21:56:02+09:00",
     "market_open": false,
     "market_state": "PREVIOUS_SESSION",
     "calendar_source": "NSE 2026 holiday calendar",
@@ -918,8 +918,8 @@
         "source": "Google Finance + NSE Indices",
         "provider_symbol": "NIFTY_50:INDEXNSE",
         "quote_time_jst": "2026-12-15T16:55+09:00",
-        "fetched_at_jst": "2026-12-31T21:45:36+09:00",
-        "data_age_minutes": 23330.6,
+        "fetched_at_jst": "2026-12-31T21:56:02+09:00",
+        "data_age_minutes": 23341.0,
         "status": "fallback",
         "fallback_used": true,
         "provisional": false,
@@ -929,8 +929,8 @@
         "source": "Google Finance",
         "provider_symbol": "USD-INR",
         "quote_time_jst": "2026-12-17T00:52+09:00",
-        "fetched_at_jst": "2026-12-31T21:45:36+09:00",
-        "data_age_minutes": 21413.6,
+        "fetched_at_jst": "2026-12-31T21:56:02+09:00",
+        "data_age_minutes": 21424.0,
         "status": "fallback",
         "fallback_used": true,
         "provisional": false,
@@ -940,8 +940,8 @@
         "source": "Google Finance",
         "provider_symbol": "BZW00:NYMEX",
         "quote_time_jst": "2026-12-17T00:15+09:00",
-        "fetched_at_jst": "2026-12-31T21:45:36+09:00",
-        "data_age_minutes": 21450.6,
+        "fetched_at_jst": "2026-12-31T21:56:02+09:00",
+        "data_age_minutes": 21461.0,
         "status": "fallback",
         "fallback_used": true,
         "provisional": false,
@@ -2145,13 +2145,13 @@
   },
   "reference_data": {
     "version": "5.1-ref-2",
-    "generated_at_jst": "2026-12-31T21:45:36+09:00",
+    "generated_at_jst": "2026-12-31T21:56:02+09:00",
     "items": [
       {
         "key": "generated",
         "label": "判定生成",
         "role": "生成時刻",
-        "as_of_jst": "2026-12-31T21:45:36+09:00",
+        "as_of_jst": "2026-12-31T21:56:02+09:00",
         "date": null,
         "provider": "GitHub Actions",
         "age_minutes": 0,
@@ -2167,7 +2167,7 @@
         "as_of_jst": "2026-12-15T16:55+09:00",
         "date": null,
         "provider": "Google Finance + NSE Indices",
-        "age_minutes": 23330,
+        "age_minutes": 23341,
         "freshness": "利用不可",
         "basis": "現在値",
         "freshness_code": "UNAVAILABLE",
@@ -2193,7 +2193,7 @@
         "as_of_jst": "2026-12-17T00:52+09:00",
         "date": null,
         "provider": "Google Finance",
-        "age_minutes": 21413,
+        "age_minutes": 21424,
         "freshness": "利用不可",
         "basis": null,
         "freshness_code": "UNAVAILABLE",
@@ -2206,7 +2206,7 @@
         "as_of_jst": "2026-12-17T00:52+09:00",
         "date": null,
         "provider": "Google Finance",
-        "age_minutes": 21413,
+        "age_minutes": 21424,
         "freshness": "利用不可",
         "basis": null,
         "freshness_code": "UNAVAILABLE",
@@ -2219,7 +2219,7 @@
         "as_of_jst": "2026-12-17T00:52+09:00",
         "date": null,
         "provider": "Derived: USD/JPY ÷ USD/INR",
-        "age_minutes": 21413,
+        "age_minutes": 21424,
         "freshness": "利用不可",
         "basis": "円換算参考。2つの為替レートのうち古い時刻を基準時刻として表示。",
         "freshness_code": "UNAVAILABLE",
@@ -2232,7 +2232,7 @@
         "as_of_jst": "2026-12-17T00:15+09:00",
         "date": null,
         "provider": "Google Finance",
-        "age_minutes": 21450,
+        "age_minutes": 21461,
         "freshness": "利用不可",
         "basis": null,
         "freshness_code": "UNAVAILABLE",
@@ -2245,7 +2245,7 @@
         "as_of_jst": "2026-12-15T19:19+09:00",
         "date": null,
         "provider": "Google Finance",
-        "age_minutes": 23186,
+        "age_minutes": 23197,
         "freshness": "利用不可",
         "basis": null,
         "freshness_code": "UNAVAILABLE",
@@ -3198,7 +3198,7 @@
   "execution_plan": {
     "version": "5.8-execution-2",
     "basis_date": "2026-12-30",
-    "generated_at_jst": "2026-12-31T21:45:36+09:00",
+    "generated_at_jst": "2026-12-31T21:56:02+09:00",
     "market_stage_code": "WAIT",
     "market_stage_label": "待機",
     "decision_gate_allow_rule": false,
