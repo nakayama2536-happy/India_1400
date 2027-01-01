@@ -3,7 +3,7 @@
   "index": "NIFTY 50",
   "basis": "Official NSE price-index daily close cache for technicals/backtests",
   "source": "NSE official archive (quote-independent confirmed close)",
-  "updated_at_jst": "2026-12-31T14:05:13+09:00",
+  "updated_at_jst": "2027-01-01T14:05:12+09:00",
   "records": [
     {
       "date": "2000-01-03",
@@ -26240,6 +26240,10 @@
     {
       "date": "2026-12-30",
       "close": 25078.65
+    },
+    {
+      "date": "2026-12-31",
+      "close": 25309.9
     }
   ]
 }
